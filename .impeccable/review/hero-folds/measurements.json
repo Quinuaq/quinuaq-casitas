@@ -1,0 +1,1416 @@
+{
+  "scope": "Hero and immediate booking controls only",
+  "views": [
+    {
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "page": {
+          "height": 5275,
+          "screens": 5.9,
+          "words": 363,
+          "img": 8,
+          "video": 0,
+          "canvas": 0,
+          "svg": 11,
+          "sections": 8,
+          "horizontalOverflow": 0,
+          "overflowCulprits": [],
+          "uiFragments": 0,
+          "uiAbuse": false,
+          "realPictures": 3,
+          "videoCount": 0,
+          "uiPictures": 0,
+          "pictureSamples": [
+            "atardecer-quinuaq.png",
+            "detalles-quinuaq.jpg",
+            "terraza-quinuaq.jpg"
+          ],
+          "blendText": 0,
+          "sideScrollers": 0,
+          "brokenImages": [],
+          "emoji": []
+        },
+        "hero": {
+          "text": "Tu refugio en Quinua.",
+          "words": 4,
+          "chars": 21,
+          "lines": 2,
+          "size": 90,
+          "vw": 6.3,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.03,
+          "leading": 0.98,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.43,
+          "top": 520,
+          "tag": "h1",
+          "kind": "heading"
+        },
+        "h1": {
+          "text": "Tu refugio en Quinua.",
+          "words": 4,
+          "lines": 2,
+          "size": 90,
+          "font": "Cormorant Garamond"
+        },
+        "headings": [
+          {
+            "text": "Tu refugio en Quinua.",
+            "words": 4,
+            "chars": 21,
+            "lines": 2,
+            "size": 90,
+            "vw": 6.3,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 0.98,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.43,
+            "top": 520,
+            "tag": "h1",
+            "kind": "heading"
+          },
+          {
+            "text": "Tu próxima escapada.",
+            "words": 3,
+            "chars": 20,
+            "lines": 2,
+            "size": 32,
+            "vw": 2.2,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": 0,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.15,
+            "top": 761,
+            "tag": "p",
+            "kind": "statement"
+          },
+          {
+            "text": "El campo. Tu propio ritmo.",
+            "words": 5,
+            "chars": 26,
+            "lines": 2,
+            "size": 67.7,
+            "vw": 4.7,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.48,
+            "top": 1033,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "¿Quién viene contigo?",
+            "words": 3,
+            "chars": 21,
+            "lines": 1,
+            "size": 67.7,
+            "vw": 4.7,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.37,
+            "top": 1480,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Casita Betsy",
+            "words": 2,
+            "chars": 12,
+            "lines": 1,
+            "size": 32,
+            "vw": 2.2,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "right",
+            "widthRatio": 0.36,
+            "top": 1770,
+            "tag": "h3",
+            "kind": "heading"
+          },
+          {
+            "text": "Casita Kallen",
+            "words": 2,
+            "chars": 13,
+            "lines": 1,
+            "size": 32,
+            "vw": 2.2,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "right",
+            "widthRatio": 0.36,
+            "top": 1907,
+            "tag": "h3",
+            "kind": "heading"
+          },
+          {
+            "text": "Habitación Matrimonial",
+            "words": 2,
+            "chars": 22,
+            "lines": 1,
+            "size": 32,
+            "vw": 2.2,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "right",
+            "widthRatio": 0.36,
+            "top": 2044,
+            "tag": "h3",
+            "kind": "heading"
+          },
+          {
+            "text": "Sin prisa. Sin agenda.",
+            "words": 4,
+            "chars": 22,
+            "lines": 2,
+            "size": 86.4,
+            "vw": 6,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "right",
+            "widthRatio": 0.35,
+            "top": 2510,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Del descanso a la buena mesa.",
+            "words": 6,
+            "chars": 29,
+            "lines": 2,
+            "size": 67.7,
+            "vw": 4.7,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.35,
+            "top": 3254,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Hospitalidad con propósito.",
+            "words": 3,
+            "chars": 27,
+            "lines": 2,
+            "size": 67.7,
+            "vw": 4.7,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "right",
+            "widthRatio": 0.35,
+            "top": 3907,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Quédate un poco más.",
+            "words": 4,
+            "chars": 20,
+            "lines": 2,
+            "size": 86.4,
+            "vw": 6,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.35,
+            "top": 4482,
+            "tag": "h2",
+            "kind": "heading"
+          }
+        ],
+        "headingSummary": {
+          "count": 11,
+          "maxLines": 2,
+          "over2Lines": 0,
+          "statements": 1,
+          "centered": 0,
+          "medianWords": 3,
+          "mixedFontHeadings": 0
+        },
+        "type": {
+          "families": [
+            {
+              "family": "Manrope",
+              "share": 0.89,
+              "mono": false
+            },
+            {
+              "family": "Cormorant Garamond",
+              "share": 0.11,
+              "mono": false
+            }
+          ],
+          "familyCount": 2,
+          "sizes": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            32,
+            68,
+            86,
+            90
+          ],
+          "sizeCount": 10,
+          "notLoaded": [],
+          "body": {
+            "font": "Manrope",
+            "size": 17,
+            "leading": 1.65,
+            "weight": 400,
+            "tracking": 0,
+            "contrast": 10.6
+          },
+          "measureChars": 65,
+          "max": {
+            "size": 90,
+            "vw": 6.3,
+            "font": "Cormorant Garamond",
+            "text": "Tu refugioen Quinua."
+          },
+          "monoShare": 0,
+          "monoProseShare": 0,
+          "monoFamilies": [],
+          "monoSamples": [],
+          "microLabels": 0,
+          "microLabelShare": 0,
+          "microSamples": [],
+          "upperShare": 0,
+          "centerShare": 0.02,
+          "smallText": 0
+        },
+        "eyebrows": [],
+        "numbered": [],
+        "color": {
+          "bodyBg": "#08140e",
+          "bodyBgHsl": {
+            "h": 150,
+            "s": 0.43,
+            "l": 0.05
+          },
+          "dark": true,
+          "sectionBgs": [
+            {
+              "color": "#f1f1ed",
+              "top": 0,
+              "hsl": {
+                "h": 60,
+                "s": 0.12,
+                "l": 0.94
+              }
+            },
+            {
+              "color": "#183d32",
+              "top": 2372,
+              "hsl": {
+                "h": 162,
+                "s": 0.44,
+                "l": 0.17
+              }
+            },
+            {
+              "color": "#102c25",
+              "top": 4827,
+              "hsl": {
+                "h": 165,
+                "s": 0.47,
+                "l": 0.12
+              }
+            }
+          ],
+          "textColors": [
+            {
+              "color": "#183d32",
+              "share": 0.69
+            },
+            {
+              "color": "#f1f1ed",
+              "share": 0.3
+            },
+            {
+              "color": "#ffffff",
+              "share": 0.01
+            }
+          ],
+          "button": {
+            "bg": "#183d32",
+            "hsl": {
+              "h": 162,
+              "s": 0.44,
+              "l": 0.17
+            },
+            "fg": "#f1f1ed"
+          },
+          "lowContrast": []
+        },
+        "buttons": {
+          "count": 9,
+          "inHero": 4,
+          "radius": 0,
+          "height": 55,
+          "withShadow": 0,
+          "withGradient": 0,
+          "mono": 0,
+          "upper": 0,
+          "heroLabels": [
+            "Saltar al contenido",
+            "Reservar",
+            "Explorar las casitas",
+            "Elegir casita"
+          ]
+        },
+        "surfaces": {
+          "shadowStatic": 0,
+          "shadowOverlay": 0,
+          "shadowSamples": [],
+          "gradients": 0,
+          "scrims": 0,
+          "gradientSamples": [],
+          "gradientText": 0,
+          "hairlines": 0,
+          "hairlineSamples": [],
+          "outlinedBoxes": 0,
+          "dashed": 0,
+          "blurred": 0,
+          "roundedBoxes": 0,
+          "boxRadius": 0,
+          "squareMedia": 6,
+          "roundedMedia": 0,
+          "mediaRadius": 0,
+          "textShadow": 0,
+          "cardRows": [
+            {
+              "count": 3,
+              "iconTopped": false,
+              "rounded": false,
+              "top": 1739
+            }
+          ]
+        },
+        "heroMedia": [
+          {
+            "type": "img",
+            "ratio": 0.39
+          }
+        ],
+        "nav": {
+          "links": 6,
+          "fixed": false,
+          "height": 88,
+          "floatingPill": false,
+          "blur": false
+        },
+        "fontsLoaded": [
+          "cormorant garamond",
+          "manrope"
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "metrics": {
+        "viewport": {
+          "w": 768,
+          "h": 1024
+        },
+        "page": {
+          "height": 5761,
+          "screens": 5.6,
+          "words": 347,
+          "img": 8,
+          "video": 0,
+          "canvas": 0,
+          "svg": 11,
+          "sections": 8,
+          "horizontalOverflow": 0,
+          "overflowCulprits": [],
+          "uiFragments": 0,
+          "uiAbuse": false,
+          "realPictures": 3,
+          "videoCount": 0,
+          "uiPictures": 0,
+          "pictureSamples": [
+            "atardecer-quinuaq.png",
+            "detalles-quinuaq.jpg",
+            "terraza-quinuaq.jpg"
+          ],
+          "blendText": 0,
+          "sideScrollers": 0,
+          "brokenImages": [],
+          "emoji": []
+        },
+        "hero": {
+          "text": "Tu refugio en Quinua.",
+          "words": 4,
+          "chars": 21,
+          "lines": 2,
+          "size": 64,
+          "vw": 8.3,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.03,
+          "leading": 0.98,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.42,
+          "top": 590,
+          "tag": "h1",
+          "kind": "heading"
+        },
+        "h1": {
+          "text": "Tu refugio en Quinua.",
+          "words": 4,
+          "lines": 2,
+          "size": 64,
+          "font": "Cormorant Garamond"
+        },
+        "headings": [
+          {
+            "text": "Tu refugio en Quinua.",
+            "words": 4,
+            "chars": 21,
+            "lines": 2,
+            "size": 64,
+            "vw": 8.3,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 0.98,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.42,
+            "top": 590,
+            "tag": "h1",
+            "kind": "heading"
+          },
+          {
+            "text": "El campo. Tu propio ritmo.",
+            "words": 5,
+            "chars": 26,
+            "lines": 2,
+            "size": 44,
+            "vw": 5.7,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.5,
+            "top": 1172,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "¿Quién viene contigo?",
+            "words": 3,
+            "chars": 21,
+            "lines": 1,
+            "size": 44,
+            "vw": 5.7,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.46,
+            "top": 1606,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Casita Betsy",
+            "words": 2,
+            "chars": 12,
+            "lines": 1,
+            "size": 30,
+            "vw": 3.9,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "right",
+            "widthRatio": 0.28,
+            "top": 1962,
+            "tag": "h3",
+            "kind": "heading"
+          },
+          {
+            "text": "Casita Kallen",
+            "words": 2,
+            "chars": 13,
+            "lines": 1,
+            "size": 30,
+            "vw": 3.9,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "right",
+            "widthRatio": 0.28,
+            "top": 2095,
+            "tag": "h3",
+            "kind": "heading"
+          },
+          {
+            "text": "Habitación Matrimonial",
+            "words": 2,
+            "chars": 22,
+            "lines": 2,
+            "size": 30,
+            "vw": 3.9,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "right",
+            "widthRatio": 0.28,
+            "top": 2218,
+            "tag": "h3",
+            "kind": "heading"
+          },
+          {
+            "text": "Sin prisa. Sin agenda.",
+            "words": 4,
+            "chars": 22,
+            "lines": 2,
+            "size": 54,
+            "vw": 7,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "right",
+            "widthRatio": 0.39,
+            "top": 2745,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Del descanso a la buena mesa.",
+            "words": 6,
+            "chars": 29,
+            "lines": 2,
+            "size": 44,
+            "vw": 5.7,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.34,
+            "top": 3468,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Hospitalidad con propósito.",
+            "words": 3,
+            "chars": 27,
+            "lines": 2,
+            "size": 44,
+            "vw": 5.7,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "right",
+            "widthRatio": 0.34,
+            "top": 4119,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Quédate un poco más.",
+            "words": 4,
+            "chars": 20,
+            "lines": 2,
+            "size": 64,
+            "vw": 8.3,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.65,
+            "top": 4697,
+            "tag": "h2",
+            "kind": "heading"
+          }
+        ],
+        "headingSummary": {
+          "count": 10,
+          "maxLines": 2,
+          "over2Lines": 0,
+          "statements": 0,
+          "centered": 0,
+          "medianWords": 3,
+          "mixedFontHeadings": 0
+        },
+        "type": {
+          "families": [
+            {
+              "family": "Manrope",
+              "share": 0.9,
+              "mono": false
+            },
+            {
+              "family": "Cormorant Garamond",
+              "share": 0.1,
+              "mono": false
+            }
+          ],
+          "familyCount": 2,
+          "sizes": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            30,
+            44,
+            54,
+            64
+          ],
+          "sizeCount": 9,
+          "notLoaded": [],
+          "body": {
+            "font": "Manrope",
+            "size": 17,
+            "leading": 1.65,
+            "weight": 400,
+            "tracking": 0,
+            "contrast": 10.6
+          },
+          "measureChars": 45,
+          "max": {
+            "size": 64,
+            "vw": 8.3,
+            "font": "Cormorant Garamond",
+            "text": "Tu refugioen Quinua."
+          },
+          "monoShare": 0,
+          "monoProseShare": 0,
+          "monoFamilies": [],
+          "monoSamples": [],
+          "microLabels": 0,
+          "microLabelShare": 0,
+          "microSamples": [],
+          "upperShare": 0,
+          "centerShare": 0.02,
+          "smallText": 0
+        },
+        "eyebrows": [],
+        "numbered": [],
+        "color": {
+          "bodyBg": "#08140e",
+          "bodyBgHsl": {
+            "h": 150,
+            "s": 0.43,
+            "l": 0.05
+          },
+          "dark": true,
+          "sectionBgs": [
+            {
+              "color": "#f1f1ed",
+              "top": 0,
+              "hsl": {
+                "h": 60,
+                "s": 0.12,
+                "l": 0.94
+              }
+            },
+            {
+              "color": "#183d32",
+              "top": 2587,
+              "hsl": {
+                "h": 162,
+                "s": 0.44,
+                "l": 0.17
+              }
+            },
+            {
+              "color": "#102c25",
+              "top": 5114,
+              "hsl": {
+                "h": 165,
+                "s": 0.47,
+                "l": 0.12
+              }
+            }
+          ],
+          "textColors": [
+            {
+              "color": "#183d32",
+              "share": 0.68
+            },
+            {
+              "color": "#f1f1ed",
+              "share": 0.31
+            },
+            {
+              "color": "#ffffff",
+              "share": 0.01
+            }
+          ],
+          "button": {
+            "bg": "#183d32",
+            "hsl": {
+              "h": 162,
+              "s": 0.44,
+              "l": 0.17
+            },
+            "fg": "#f1f1ed"
+          },
+          "lowContrast": []
+        },
+        "buttons": {
+          "count": 9,
+          "inHero": 4,
+          "radius": 0,
+          "height": 55,
+          "withShadow": 0,
+          "withGradient": 0,
+          "mono": 0,
+          "upper": 0,
+          "heroLabels": [
+            "Saltar al contenido",
+            "Reservar",
+            "Explorar las casitas",
+            "Elegir casita"
+          ]
+        },
+        "surfaces": {
+          "shadowStatic": 0,
+          "shadowOverlay": 0,
+          "shadowSamples": [],
+          "gradients": 0,
+          "scrims": 0,
+          "gradientSamples": [],
+          "gradientText": 0,
+          "hairlines": 0,
+          "hairlineSamples": [],
+          "outlinedBoxes": 0,
+          "dashed": 0,
+          "blurred": 0,
+          "roundedBoxes": 0,
+          "boxRadius": 0,
+          "squareMedia": 6,
+          "roundedMedia": 0,
+          "mediaRadius": 0,
+          "textShadow": 0,
+          "cardRows": [
+            {
+              "count": 3,
+              "iconTopped": false,
+              "rounded": false,
+              "top": 1932
+            }
+          ]
+        },
+        "heroMedia": [
+          {
+            "type": "img",
+            "ratio": 0.38
+          }
+        ],
+        "nav": {
+          "links": 3,
+          "fixed": false,
+          "height": 88,
+          "floatingPill": false,
+          "blur": false
+        },
+        "fontsLoaded": [
+          "cormorant garamond",
+          "manrope"
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "page": {
+          "height": 7120,
+          "screens": 8.4,
+          "words": 346,
+          "img": 8,
+          "video": 0,
+          "canvas": 0,
+          "svg": 11,
+          "sections": 8,
+          "horizontalOverflow": 0,
+          "overflowCulprits": [],
+          "uiFragments": 0,
+          "uiAbuse": false,
+          "realPictures": 3,
+          "videoCount": 0,
+          "uiPictures": 0,
+          "pictureSamples": [
+            "atardecer-quinuaq.png",
+            "detalles-quinuaq.jpg",
+            "terraza-quinuaq.jpg"
+          ],
+          "blendText": 0,
+          "sideScrollers": 0,
+          "brokenImages": [],
+          "emoji": []
+        },
+        "hero": {
+          "text": "Tu refugio en Quinua.",
+          "words": 4,
+          "chars": 21,
+          "lines": 2,
+          "size": 58,
+          "vw": 14.9,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.03,
+          "leading": 0.98,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "center",
+          "widthRatio": 0.9,
+          "top": 409,
+          "tag": "h1",
+          "kind": "heading"
+        },
+        "h1": {
+          "text": "Tu refugio en Quinua.",
+          "words": 4,
+          "lines": 2,
+          "size": 58,
+          "font": "Cormorant Garamond"
+        },
+        "headings": [
+          {
+            "text": "Tu refugio en Quinua.",
+            "words": 4,
+            "chars": 21,
+            "lines": 2,
+            "size": 58,
+            "vw": 14.9,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 0.98,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 409,
+            "tag": "h1",
+            "kind": "heading"
+          },
+          {
+            "text": "El campo. Tu propio ritmo.",
+            "words": 5,
+            "chars": 26,
+            "lines": 2,
+            "size": 44,
+            "vw": 11.3,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 1148,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "¿Quién viene contigo?",
+            "words": 3,
+            "chars": 21,
+            "lines": 1,
+            "size": 44,
+            "vw": 11.3,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 1857,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Casita Betsy",
+            "words": 2,
+            "chars": 12,
+            "lines": 1,
+            "size": 30,
+            "vw": 7.7,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.53,
+            "top": 2661,
+            "tag": "h3",
+            "kind": "heading"
+          },
+          {
+            "text": "Casita Kallen",
+            "words": 2,
+            "chars": 13,
+            "lines": 1,
+            "size": 30,
+            "vw": 7.7,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.52,
+            "top": 2788,
+            "tag": "h3",
+            "kind": "heading"
+          },
+          {
+            "text": "Habitación Matrimonial",
+            "words": 2,
+            "chars": 22,
+            "lines": 2,
+            "size": 30,
+            "vw": 7.7,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.53,
+            "top": 2908,
+            "tag": "h3",
+            "kind": "heading"
+          },
+          {
+            "text": "Sin prisa. Sin agenda.",
+            "words": 4,
+            "chars": 22,
+            "lines": 2,
+            "size": 64,
+            "vw": 16.4,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 3698,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Del descanso a la buena mesa.",
+            "words": 6,
+            "chars": 29,
+            "lines": 2,
+            "size": 44,
+            "vw": 11.3,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 4140,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Hospitalidad con propósito.",
+            "words": 3,
+            "chars": 27,
+            "lines": 2,
+            "size": 44,
+            "vw": 11.3,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 5373,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Quédate un poco más.",
+            "words": 4,
+            "chars": 20,
+            "lines": 2,
+            "size": 60,
+            "vw": 15.4,
+            "font": "Cormorant Garamond",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1.05,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 5800,
+            "tag": "h2",
+            "kind": "heading"
+          }
+        ],
+        "headingSummary": {
+          "count": 10,
+          "maxLines": 2,
+          "over2Lines": 0,
+          "statements": 0,
+          "centered": 0,
+          "medianWords": 3,
+          "mixedFontHeadings": 0
+        },
+        "type": {
+          "families": [
+            {
+              "family": "Manrope",
+              "share": 0.89,
+              "mono": false
+            },
+            {
+              "family": "Cormorant Garamond",
+              "share": 0.11,
+              "mono": false
+            }
+          ],
+          "familyCount": 2,
+          "sizes": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            30,
+            44,
+            58,
+            60,
+            64
+          ],
+          "sizeCount": 10,
+          "notLoaded": [],
+          "body": {
+            "font": "Manrope",
+            "size": 16,
+            "leading": 1.65,
+            "weight": 400,
+            "tracking": 0,
+            "contrast": 10.6
+          },
+          "measureChars": 44,
+          "max": {
+            "size": 64,
+            "vw": 16.4,
+            "font": "Cormorant Garamond",
+            "text": "Sin prisa.Sin agenda."
+          },
+          "monoShare": 0,
+          "monoProseShare": 0,
+          "monoFamilies": [],
+          "monoSamples": [],
+          "microLabels": 0,
+          "microLabelShare": 0,
+          "microSamples": [],
+          "upperShare": 0,
+          "centerShare": 0.02,
+          "smallText": 0
+        },
+        "eyebrows": [],
+        "numbered": [],
+        "color": {
+          "bodyBg": "#08140e",
+          "bodyBgHsl": {
+            "h": 150,
+            "s": 0.43,
+            "l": 0.05
+          },
+          "dark": true,
+          "sectionBgs": [
+            {
+              "color": "#f1f1ed",
+              "top": 0,
+              "hsl": {
+                "h": 60,
+                "s": 0.12,
+                "l": 0.94
+              }
+            },
+            {
+              "color": "#183d32",
+              "top": 3224,
+              "hsl": {
+                "h": 162,
+                "s": 0.44,
+                "l": 0.17
+              }
+            },
+            {
+              "color": "#102c25",
+              "top": 6213,
+              "hsl": {
+                "h": 165,
+                "s": 0.47,
+                "l": 0.12
+              }
+            }
+          ],
+          "textColors": [
+            {
+              "color": "#183d32",
+              "share": 0.67
+            },
+            {
+              "color": "#f1f1ed",
+              "share": 0.32
+            },
+            {
+              "color": "#ffffff",
+              "share": 0.01
+            }
+          ],
+          "button": {
+            "bg": "#183d32",
+            "hsl": {
+              "h": 162,
+              "s": 0.44,
+              "l": 0.17
+            },
+            "fg": "#f1f1ed"
+          },
+          "lowContrast": []
+        },
+        "buttons": {
+          "count": 9,
+          "inHero": 3,
+          "radius": 0,
+          "height": 48,
+          "withShadow": 0,
+          "withGradient": 0,
+          "mono": 0,
+          "upper": 0,
+          "heroLabels": [
+            "Saltar al contenido",
+            "Reservar",
+            "Explorar las casitas"
+          ]
+        },
+        "surfaces": {
+          "shadowStatic": 0,
+          "shadowOverlay": 0,
+          "shadowSamples": [],
+          "gradients": 0,
+          "scrims": 0,
+          "gradientSamples": [],
+          "gradientText": 0,
+          "hairlines": 0,
+          "hairlineSamples": [],
+          "outlinedBoxes": 0,
+          "dashed": 0,
+          "blurred": 0,
+          "roundedBoxes": 0,
+          "boxRadius": 0,
+          "squareMedia": 6,
+          "roundedMedia": 0,
+          "mediaRadius": 0,
+          "textShadow": 0,
+          "cardRows": [
+            {
+              "count": 3,
+              "iconTopped": false,
+              "rounded": false,
+              "top": 2633
+            }
+          ]
+        },
+        "heroMedia": [
+          {
+            "type": "img",
+            "ratio": 0.33
+          }
+        ],
+        "nav": {
+          "links": 3,
+          "fixed": false,
+          "height": 76,
+          "floatingPill": false,
+          "blur": false
+        },
+        "fontsLoaded": [
+          "cormorant garamond",
+          "manrope"
+        ]
+      }
+    }
+  ]
+}

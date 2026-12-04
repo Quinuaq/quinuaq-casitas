@@ -1,0 +1,1299 @@
+[
+  {
+    "width": 1440,
+    "height": 900,
+    "metrics": {
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "page": {
+        "height": 3942,
+        "screens": 4.4,
+        "words": 304,
+        "img": 7,
+        "video": 0,
+        "canvas": 0,
+        "svg": 15,
+        "sections": 6,
+        "horizontalOverflow": 0,
+        "overflowCulprits": [],
+        "uiFragments": 0,
+        "uiAbuse": false,
+        "realPictures": 4,
+        "videoCount": 0,
+        "uiPictures": 0,
+        "pictureSamples": [
+          "atardecer-quinuaq.png",
+          "terraza-quinuaq.jpg",
+          "mesa-quinuaq.jpg",
+          "detalles-quinuaq.jpg"
+        ],
+        "blendText": 0,
+        "sideScrollers": 0,
+        "brokenImages": [],
+        "emoji": []
+      },
+      "hero": {
+        "text": "Casitas QuinuaQ",
+        "words": 2,
+        "chars": 15,
+        "lines": 1,
+        "size": 72,
+        "vw": 5,
+        "font": "Cormorant Garamond",
+        "weight": 500,
+        "tracking": -0.025,
+        "leading": 1.05,
+        "upper": false,
+        "italic": false,
+        "mono": false,
+        "align": "left",
+        "position": "center",
+        "widthRatio": 0.89,
+        "top": 469,
+        "tag": "h1",
+        "kind": "heading"
+      },
+      "h1": {
+        "text": "Casitas QuinuaQ",
+        "words": 2,
+        "lines": 1,
+        "size": 72,
+        "font": "Cormorant Garamond"
+      },
+      "headings": [
+        {
+          "text": "Casitas QuinuaQ",
+          "words": 2,
+          "chars": 15,
+          "lines": 1,
+          "size": 72,
+          "vw": 5,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.05,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "center",
+          "widthRatio": 0.89,
+          "top": 469,
+          "tag": "h1",
+          "kind": "heading"
+        },
+        {
+          "text": "Tu estancia",
+          "words": 2,
+          "chars": 11,
+          "lines": 1,
+          "size": 30,
+          "vw": 2.1,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": 0,
+          "leading": 1.1,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.16,
+          "top": 743,
+          "tag": "p",
+          "kind": "statement"
+        },
+        {
+          "text": "Casitas y habitaciones",
+          "words": 3,
+          "chars": 22,
+          "lines": 1,
+          "size": 59.8,
+          "vw": 4.2,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.08,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.43,
+          "top": 981,
+          "tag": "h2",
+          "kind": "heading"
+        },
+        {
+          "text": "Casita Betsy",
+          "words": 2,
+          "chars": 12,
+          "lines": 1,
+          "size": 30,
+          "vw": 2.1,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.08,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.38,
+          "top": 1228,
+          "tag": "h3",
+          "kind": "heading"
+        },
+        {
+          "text": "Casita Kallen",
+          "words": 2,
+          "chars": 13,
+          "lines": 1,
+          "size": 30,
+          "vw": 2.1,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.08,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.38,
+          "top": 1333,
+          "tag": "h3",
+          "kind": "heading"
+        },
+        {
+          "text": "Habitación Matrimonial",
+          "words": 2,
+          "chars": 22,
+          "lines": 1,
+          "size": 30,
+          "vw": 2.1,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.08,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.38,
+          "top": 1438,
+          "tag": "h3",
+          "kind": "heading"
+        },
+        {
+          "text": "La cocina de QuinuaQ",
+          "words": 4,
+          "chars": 20,
+          "lines": 2,
+          "size": 59.8,
+          "vw": 4.2,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.08,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.31,
+          "top": 1844,
+          "tag": "h2",
+          "kind": "heading"
+        },
+        {
+          "text": "QuinuaQ y Mama Alice",
+          "words": 4,
+          "chars": 20,
+          "lines": 2,
+          "size": 59.8,
+          "vw": 4.2,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.08,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.31,
+          "top": 3002,
+          "tag": "h2",
+          "kind": "heading"
+        },
+        {
+          "text": "Planea tu estancia",
+          "words": 3,
+          "chars": 18,
+          "lines": 1,
+          "size": 48,
+          "vw": 3.3,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.08,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.64,
+          "top": 3325,
+          "tag": "h2",
+          "kind": "heading"
+        }
+      ],
+      "headingSummary": {
+        "count": 9,
+        "maxLines": 2,
+        "over2Lines": 0,
+        "statements": 1,
+        "centered": 0,
+        "medianWords": 3,
+        "mixedFontHeadings": 0
+      },
+      "type": {
+        "families": [
+          {
+            "family": "Manrope",
+            "share": 0.91,
+            "mono": false
+          },
+          {
+            "family": "Cormorant Garamond",
+            "share": 0.09,
+            "mono": false
+          }
+        ],
+        "familyCount": 2,
+        "sizes": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          30,
+          48,
+          60,
+          72
+        ],
+        "sizeCount": 9,
+        "notLoaded": [],
+        "body": {
+          "font": "Manrope",
+          "size": 16,
+          "leading": 1.75,
+          "weight": 400,
+          "tracking": 0,
+          "contrast": 12.5
+        },
+        "measureChars": 70,
+        "max": {
+          "size": 72,
+          "vw": 5,
+          "font": "Cormorant Garamond",
+          "text": "Casitas QuinuaQ"
+        },
+        "monoShare": 0,
+        "monoProseShare": 0,
+        "monoFamilies": [],
+        "monoSamples": [],
+        "microLabels": 0,
+        "microLabelShare": 0,
+        "microSamples": [],
+        "upperShare": 0,
+        "centerShare": 0.02,
+        "smallText": 0
+      },
+      "eyebrows": [],
+      "numbered": [],
+      "color": {
+        "bodyBg": "#08140e",
+        "bodyBgHsl": {
+          "h": 150,
+          "s": 0.43,
+          "l": 0.05
+        },
+        "dark": true,
+        "sectionBgs": [
+          {
+            "color": "#fcfcfa",
+            "top": 0,
+            "hsl": {
+              "h": 60,
+              "s": 0.25,
+              "l": 0.98
+            }
+          },
+          {
+            "color": "#173e32",
+            "top": 3513,
+            "hsl": {
+              "h": 162,
+              "s": 0.46,
+              "l": 0.17
+            }
+          }
+        ],
+        "textColors": [
+          {
+            "color": "#28352f",
+            "share": 0.41
+          },
+          {
+            "color": "#59635d",
+            "share": 0.34
+          },
+          {
+            "color": "#fcfcfa",
+            "share": 0.18
+          },
+          {
+            "color": "#ffffff",
+            "share": 0.05
+          },
+          {
+            "color": "#173e32",
+            "share": 0.01
+          }
+        ],
+        "button": {
+          "bg": "#173e32",
+          "hsl": {
+            "h": 162,
+            "s": 0.46,
+            "l": 0.17
+          },
+          "fg": "#fcfcfa"
+        },
+        "lowContrast": []
+      },
+      "buttons": {
+        "count": 6,
+        "inHero": 4,
+        "radius": 0,
+        "height": 52,
+        "withShadow": 0,
+        "withGradient": 0,
+        "mono": 0,
+        "upper": 0,
+        "heroLabels": [
+          "Saltar al contenido",
+          "Reservar",
+          "Elegir mi estancia",
+          "Buscar estancia"
+        ]
+      },
+      "surfaces": {
+        "shadowStatic": 0,
+        "shadowOverlay": 0,
+        "shadowSamples": [],
+        "gradients": 0,
+        "scrims": 0,
+        "gradientSamples": [],
+        "gradientText": 0,
+        "hairlines": 5,
+        "hairlineSamples": [
+          "section#fechas.qq-search-wrap 1440px",
+          "div.qq-trip-choices 712px",
+          "a.qq-pick-row 712px",
+          "a.qq-pick-row 712px",
+          "a.qq-pick-row 712px"
+        ],
+        "outlinedBoxes": 0,
+        "dashed": 0,
+        "blurred": 0,
+        "roundedBoxes": 0,
+        "boxRadius": 0,
+        "squareMedia": 5,
+        "roundedMedia": 0,
+        "mediaRadius": 0,
+        "textShadow": 0,
+        "cardRows": []
+      },
+      "heroMedia": [
+        {
+          "type": "img",
+          "ratio": 0.68
+        }
+      ],
+      "nav": {
+        "links": 6,
+        "fixed": true,
+        "height": 96,
+        "floatingPill": false,
+        "blur": false
+      },
+      "fontsLoaded": [
+        "cormorant garamond",
+        "manrope"
+      ]
+    }
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "metrics": {
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "page": {
+        "height": 4413,
+        "screens": 4.3,
+        "words": 293,
+        "img": 7,
+        "video": 0,
+        "canvas": 0,
+        "svg": 15,
+        "sections": 6,
+        "horizontalOverflow": 0,
+        "overflowCulprits": [],
+        "uiFragments": 0,
+        "uiAbuse": false,
+        "realPictures": 3,
+        "videoCount": 0,
+        "uiPictures": 0,
+        "pictureSamples": [
+          "atardecer-quinuaq.png",
+          "terraza-quinuaq.jpg",
+          "mesa-quinuaq.jpg"
+        ],
+        "blendText": 0,
+        "sideScrollers": 0,
+        "brokenImages": [],
+        "emoji": []
+      },
+      "hero": {
+        "text": "Casitas QuinuaQ",
+        "words": 2,
+        "chars": 15,
+        "lines": 1,
+        "size": 52,
+        "vw": 6.8,
+        "font": "Cormorant Garamond",
+        "weight": 500,
+        "tracking": -0.025,
+        "leading": 1.05,
+        "upper": false,
+        "italic": false,
+        "mono": false,
+        "align": "left",
+        "position": "center",
+        "widthRatio": 0.91,
+        "top": 495,
+        "tag": "h1",
+        "kind": "heading"
+      },
+      "h1": {
+        "text": "Casitas QuinuaQ",
+        "words": 2,
+        "lines": 1,
+        "size": 52,
+        "font": "Cormorant Garamond"
+      },
+      "headings": [
+        {
+          "text": "Casitas QuinuaQ",
+          "words": 2,
+          "chars": 15,
+          "lines": 1,
+          "size": 52,
+          "vw": 6.8,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.05,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "center",
+          "widthRatio": 0.91,
+          "top": 495,
+          "tag": "h1",
+          "kind": "heading"
+        },
+        {
+          "text": "Casitas y habitaciones",
+          "words": 3,
+          "chars": 22,
+          "lines": 1,
+          "size": 42,
+          "vw": 5.5,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.08,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.44,
+          "top": 1125,
+          "tag": "h2",
+          "kind": "heading"
+        },
+        {
+          "text": "Casita Betsy",
+          "words": 2,
+          "chars": 12,
+          "lines": 1,
+          "size": 28,
+          "vw": 3.6,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.08,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.32,
+          "top": 1378,
+          "tag": "h3",
+          "kind": "heading"
+        },
+        {
+          "text": "Casita Kallen",
+          "words": 2,
+          "chars": 13,
+          "lines": 1,
+          "size": 28,
+          "vw": 3.6,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.08,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.32,
+          "top": 1481,
+          "tag": "h3",
+          "kind": "heading"
+        },
+        {
+          "text": "Habitación Matrimonial",
+          "words": 2,
+          "chars": 22,
+          "lines": 2,
+          "size": 28,
+          "vw": 3.6,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.08,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.32,
+          "top": 1584,
+          "tag": "h3",
+          "kind": "heading"
+        },
+        {
+          "text": "La cocina de QuinuaQ",
+          "words": 4,
+          "chars": 20,
+          "lines": 2,
+          "size": 42,
+          "vw": 5.5,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.08,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.42,
+          "top": 1993,
+          "tag": "h2",
+          "kind": "heading"
+        },
+        {
+          "text": "QuinuaQ y Mama Alice",
+          "words": 4,
+          "chars": 20,
+          "lines": 2,
+          "size": 42,
+          "vw": 5.5,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.08,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.41,
+          "top": 3256,
+          "tag": "h2",
+          "kind": "heading"
+        },
+        {
+          "text": "Planea tu estancia",
+          "words": 3,
+          "chars": 18,
+          "lines": 1,
+          "size": 48,
+          "vw": 6.3,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.08,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.52,
+          "top": 3606,
+          "tag": "h2",
+          "kind": "heading"
+        }
+      ],
+      "headingSummary": {
+        "count": 8,
+        "maxLines": 2,
+        "over2Lines": 0,
+        "statements": 0,
+        "centered": 0,
+        "medianWords": 3,
+        "mixedFontHeadings": 0
+      },
+      "type": {
+        "families": [
+          {
+            "family": "Manrope",
+            "share": 0.92,
+            "mono": false
+          },
+          {
+            "family": "Cormorant Garamond",
+            "share": 0.08,
+            "mono": false
+          }
+        ],
+        "familyCount": 2,
+        "sizes": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          28,
+          42,
+          48,
+          52
+        ],
+        "sizeCount": 9,
+        "notLoaded": [],
+        "body": {
+          "font": "Manrope",
+          "size": 16,
+          "leading": 1.75,
+          "weight": 400,
+          "tracking": 0,
+          "contrast": 12.5
+        },
+        "measureChars": 40,
+        "max": {
+          "size": 52,
+          "vw": 6.8,
+          "font": "Cormorant Garamond",
+          "text": "Casitas QuinuaQ"
+        },
+        "monoShare": 0,
+        "monoProseShare": 0,
+        "monoFamilies": [],
+        "monoSamples": [],
+        "microLabels": 0,
+        "microLabelShare": 0,
+        "microSamples": [],
+        "upperShare": 0,
+        "centerShare": 0.02,
+        "smallText": 0
+      },
+      "eyebrows": [],
+      "numbered": [],
+      "color": {
+        "bodyBg": "#08140e",
+        "bodyBgHsl": {
+          "h": 150,
+          "s": 0.43,
+          "l": 0.05
+        },
+        "dark": true,
+        "sectionBgs": [
+          {
+            "color": "#fcfcfa",
+            "top": 0,
+            "hsl": {
+              "h": 60,
+              "s": 0.25,
+              "l": 0.98
+            }
+          },
+          {
+            "color": "#173e32",
+            "top": 3795,
+            "hsl": {
+              "h": 162,
+              "s": 0.46,
+              "l": 0.17
+            }
+          }
+        ],
+        "textColors": [
+          {
+            "color": "#28352f",
+            "share": 0.39
+          },
+          {
+            "color": "#59635d",
+            "share": 0.35
+          },
+          {
+            "color": "#fcfcfa",
+            "share": 0.19
+          },
+          {
+            "color": "#ffffff",
+            "share": 0.05
+          },
+          {
+            "color": "#173e32",
+            "share": 0.02
+          }
+        ],
+        "button": {
+          "bg": "#173e32",
+          "hsl": {
+            "h": 162,
+            "s": 0.46,
+            "l": 0.17
+          },
+          "fg": "#fcfcfa"
+        },
+        "lowContrast": []
+      },
+      "buttons": {
+        "count": 6,
+        "inHero": 4,
+        "radius": 0,
+        "height": 52,
+        "withShadow": 0,
+        "withGradient": 0,
+        "mono": 0,
+        "upper": 0,
+        "heroLabels": [
+          "Saltar al contenido",
+          "Reservar",
+          "Elegir mi estancia",
+          "Buscar estancia"
+        ]
+      },
+      "surfaces": {
+        "shadowStatic": 0,
+        "shadowOverlay": 0,
+        "shadowSamples": [],
+        "gradients": 0,
+        "scrims": 0,
+        "gradientSamples": [],
+        "gradientText": 0,
+        "hairlines": 5,
+        "hairlineSamples": [
+          "section#fechas.qq-search-wrap 768px",
+          "div.qq-trip-choices 389px",
+          "a.qq-pick-row 389px",
+          "a.qq-pick-row 389px",
+          "a.qq-pick-row 389px"
+        ],
+        "outlinedBoxes": 0,
+        "dashed": 0,
+        "blurred": 0,
+        "roundedBoxes": 0,
+        "boxRadius": 0,
+        "squareMedia": 4,
+        "roundedMedia": 0,
+        "mediaRadius": 0,
+        "textShadow": 0,
+        "cardRows": []
+      },
+      "heroMedia": [
+        {
+          "type": "img",
+          "ratio": 0.61
+        }
+      ],
+      "nav": {
+        "links": 3,
+        "fixed": true,
+        "height": 96,
+        "floatingPill": false,
+        "blur": false
+      },
+      "fontsLoaded": [
+        "cormorant garamond",
+        "manrope"
+      ]
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "metrics": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "height": 5053,
+        "screens": 6,
+        "words": 292,
+        "img": 7,
+        "video": 0,
+        "canvas": 0,
+        "svg": 15,
+        "sections": 6,
+        "horizontalOverflow": 0,
+        "overflowCulprits": [],
+        "uiFragments": 0,
+        "uiAbuse": false,
+        "realPictures": 2,
+        "videoCount": 0,
+        "uiPictures": 0,
+        "pictureSamples": [
+          "atardecer-quinuaq.png",
+          "terraza-quinuaq.jpg"
+        ],
+        "blendText": 0,
+        "sideScrollers": 0,
+        "brokenImages": [],
+        "emoji": []
+      },
+      "hero": {
+        "text": "Casitas QuinuaQ",
+        "words": 2,
+        "chars": 15,
+        "lines": 1,
+        "size": 42.9,
+        "vw": 11,
+        "font": "Cormorant Garamond",
+        "weight": 500,
+        "tracking": -0.025,
+        "leading": 1.05,
+        "upper": false,
+        "italic": false,
+        "mono": false,
+        "align": "left",
+        "position": "center",
+        "widthRatio": 0.9,
+        "top": 321,
+        "tag": "h1",
+        "kind": "heading"
+      },
+      "h1": {
+        "text": "Casitas QuinuaQ",
+        "words": 2,
+        "lines": 1,
+        "size": 42.9,
+        "font": "Cormorant Garamond"
+      },
+      "headings": [
+        {
+          "text": "Casitas QuinuaQ",
+          "words": 2,
+          "chars": 15,
+          "lines": 1,
+          "size": 42.9,
+          "vw": 11,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.05,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "center",
+          "widthRatio": 0.9,
+          "top": 321,
+          "tag": "h1",
+          "kind": "heading"
+        },
+        {
+          "text": "Casitas y habitaciones",
+          "words": 3,
+          "chars": 22,
+          "lines": 1,
+          "size": 42,
+          "vw": 10.8,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.08,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "center",
+          "widthRatio": 0.9,
+          "top": 884,
+          "tag": "h2",
+          "kind": "heading"
+        },
+        {
+          "text": "Casita Betsy",
+          "words": 2,
+          "chars": 12,
+          "lines": 1,
+          "size": 27,
+          "vw": 6.9,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.08,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.58,
+          "top": 1208,
+          "tag": "h3",
+          "kind": "heading"
+        },
+        {
+          "text": "Casita Kallen",
+          "words": 2,
+          "chars": 13,
+          "lines": 1,
+          "size": 27,
+          "vw": 6.9,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.08,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.58,
+          "top": 1309,
+          "tag": "h3",
+          "kind": "heading"
+        },
+        {
+          "text": "Habitación Matrimonial",
+          "words": 2,
+          "chars": 22,
+          "lines": 2,
+          "size": 27,
+          "vw": 6.9,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.08,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.58,
+          "top": 1410,
+          "tag": "h3",
+          "kind": "heading"
+        },
+        {
+          "text": "La cocina de QuinuaQ",
+          "words": 4,
+          "chars": 20,
+          "lines": 2,
+          "size": 42,
+          "vw": 10.8,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.08,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "center",
+          "widthRatio": 0.9,
+          "top": 2178,
+          "tag": "h2",
+          "kind": "heading"
+        },
+        {
+          "text": "QuinuaQ y Mama Alice",
+          "words": 4,
+          "chars": 20,
+          "lines": 2,
+          "size": 42,
+          "vw": 10.8,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.08,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "center",
+          "widthRatio": 0.9,
+          "top": 3503,
+          "tag": "h2",
+          "kind": "heading"
+        },
+        {
+          "text": "Planea tu estancia",
+          "words": 3,
+          "chars": 18,
+          "lines": 1,
+          "size": 42,
+          "vw": 10.8,
+          "font": "Cormorant Garamond",
+          "weight": 500,
+          "tracking": -0.025,
+          "leading": 1.08,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "center",
+          "widthRatio": 0.9,
+          "top": 3900,
+          "tag": "h2",
+          "kind": "heading"
+        }
+      ],
+      "headingSummary": {
+        "count": 8,
+        "maxLines": 2,
+        "over2Lines": 0,
+        "statements": 0,
+        "centered": 0,
+        "medianWords": 3,
+        "mixedFontHeadings": 0
+      },
+      "type": {
+        "families": [
+          {
+            "family": "Manrope",
+            "share": 0.92,
+            "mono": false
+          },
+          {
+            "family": "Cormorant Garamond",
+            "share": 0.08,
+            "mono": false
+          }
+        ],
+        "familyCount": 2,
+        "sizes": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          27,
+          42,
+          43
+        ],
+        "sizeCount": 8,
+        "notLoaded": [],
+        "body": {
+          "font": "Manrope",
+          "size": 13,
+          "leading": 1.6,
+          "weight": 400,
+          "tracking": 0,
+          "contrast": 6.1
+        },
+        "measureChars": 44,
+        "max": {
+          "size": 42.9,
+          "vw": 11,
+          "font": "Cormorant Garamond",
+          "text": "Casitas QuinuaQ"
+        },
+        "monoShare": 0,
+        "monoProseShare": 0,
+        "monoFamilies": [],
+        "monoSamples": [],
+        "microLabels": 0,
+        "microLabelShare": 0,
+        "microSamples": [],
+        "upperShare": 0,
+        "centerShare": 0.02,
+        "smallText": 0
+      },
+      "eyebrows": [
+        {
+          "text": "La terraza de QuinuaQ.",
+          "above": "La cocina de QuinuaQ",
+          "upper": false,
+          "tracked": false,
+          "mono": false,
+          "pill": false,
+          "size": 13,
+          "top": 2078
+        }
+      ],
+      "numbered": [],
+      "color": {
+        "bodyBg": "#08140e",
+        "bodyBgHsl": {
+          "h": 150,
+          "s": 0.43,
+          "l": 0.05
+        },
+        "dark": true,
+        "sectionBgs": [
+          {
+            "color": "#fcfcfa",
+            "top": 0,
+            "hsl": {
+              "h": 60,
+              "s": 0.25,
+              "l": 0.98
+            }
+          },
+          {
+            "color": "#f1f2ee",
+            "top": 3852,
+            "hsl": {
+              "h": 75,
+              "s": 0.13,
+              "l": 0.94
+            }
+          },
+          {
+            "color": "#173e32",
+            "top": 4197,
+            "hsl": {
+              "h": 162,
+              "s": 0.46,
+              "l": 0.17
+            }
+          }
+        ],
+        "textColors": [
+          {
+            "color": "#28352f",
+            "share": 0.39
+          },
+          {
+            "color": "#59635d",
+            "share": 0.35
+          },
+          {
+            "color": "#fcfcfa",
+            "share": 0.19
+          },
+          {
+            "color": "#ffffff",
+            "share": 0.05
+          },
+          {
+            "color": "#173e32",
+            "share": 0.02
+          }
+        ],
+        "button": {
+          "bg": "#173e32",
+          "hsl": {
+            "h": 162,
+            "s": 0.46,
+            "l": 0.17
+          },
+          "fg": "#fcfcfa"
+        },
+        "lowContrast": []
+      },
+      "buttons": {
+        "count": 6,
+        "inHero": 4,
+        "radius": 0,
+        "height": 55,
+        "withShadow": 0,
+        "withGradient": 0,
+        "mono": 0,
+        "upper": 0,
+        "heroLabels": [
+          "Saltar al contenido",
+          "Reservar",
+          "Elegir mi estancia",
+          "Buscar estancia"
+        ]
+      },
+      "surfaces": {
+        "shadowStatic": 0,
+        "shadowOverlay": 0,
+        "shadowSamples": [],
+        "gradients": 0,
+        "scrims": 0,
+        "gradientSamples": [],
+        "gradientText": 0,
+        "hairlines": 5,
+        "hairlineSamples": [
+          "section#fechas.qq-search-wrap 390px",
+          "div.qq-trip-choices 350px",
+          "a.qq-pick-row 350px",
+          "a.qq-pick-row 350px",
+          "a.qq-pick-row 350px"
+        ],
+        "outlinedBoxes": 0,
+        "dashed": 0,
+        "blurred": 0,
+        "roundedBoxes": 0,
+        "boxRadius": 0,
+        "squareMedia": 4,
+        "roundedMedia": 0,
+        "mediaRadius": 0,
+        "textShadow": 0,
+        "cardRows": []
+      },
+      "heroMedia": [
+        {
+          "type": "img",
+          "ratio": 0.5
+        }
+      ],
+      "nav": {
+        "links": 2,
+        "fixed": true,
+        "height": 76,
+        "floatingPill": false,
+        "blur": false
+      },
+      "fontsLoaded": [
+        "cormorant garamond",
+        "manrope"
+      ]
+    }
+  }
+]

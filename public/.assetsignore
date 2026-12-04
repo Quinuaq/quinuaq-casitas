@@ -1,0 +1,9 @@
+# Archivos que NO se publican en Cloudflare (límite de 25 MiB por archivo y material de trabajo)
+videos/*-raw.mp4
+videos/hero-quinuaq.mp4
+videos/hero-quinuaq2.mp4
+videos/test-frame-*.jpg
+videos/quinuaq2-sample-*.jpg
+videos/hero-poster.jpg
+images/atardecer-quinuaq.png
+logo-quinuaq-original.png

@@ -1,0 +1,37 @@
+{
+ "files": 7,
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "file": "src/components/site-nav.tsx",
+   "line": 157,
+   "match": "className=\"qq-eyebrow",
+   "message": "Eyebrow / kicker label above a heading."
+  },
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "file": "src/components/site-nav.tsx",
+   "line": 164,
+   "match": "className=\"qq-eyebrow",
+   "message": "Eyebrow / kicker label above a heading."
+  },
+  {
+   "level": "WARN",
+   "id": "h-screen",
+   "file": "src/hospitality-luxury.css",
+   "line": 13,
+   "match": "height: 100vh",
+   "message": "100vh jumps on mobile. Use 100svh / 100dvh."
+  },
+  {
+   "level": "FAIL",
+   "id": "gradient",
+   "file": "src/hospitality-luxury.css",
+   "line": 62,
+   "match": "linear-gradient(",
+   "message": "Gradient fill. Use a flat colour or a real image (a neutral scrim over a photo is the one exception)."
+  }
+ ]
+}

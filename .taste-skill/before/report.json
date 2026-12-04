@@ -1,0 +1,1420 @@
+{
+ "url": "http://127.0.0.1:3001",
+ "at": "2026-10-16T17:32:29.043Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 4,
+   "filled": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "motion": {
+    "elements": 1,
+    "css": 1,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 3276,
+     "screens": 3.6,
+     "words": 312,
+     "img": 4,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 2,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "atardecer-quinuaq.png",
+      "mesa-quinuaq.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": []
+    },
+    "hero": {
+     "text": "El lujo de tener tiempo para ti.",
+     "words": 7,
+     "chars": 32,
+     "lines": 2,
+     "size": 95,
+     "vw": 6.6,
+     "font": "Cormorant Garamond",
+     "weight": 500,
+     "tracking": -0.025,
+     "leading": 1,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.63,
+     "top": 450,
+     "mixedFonts": [
+      "Cormorant Garamond",
+      "Cormorant Garamond italic"
+     ],
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "El lujo de tener tiempo para ti.",
+     "words": 7,
+     "lines": 2,
+     "size": 95,
+     "font": "Cormorant Garamond"
+    },
+    "headings": [
+     {
+      "text": "El lujo de tener tiempo para ti.",
+      "words": 7,
+      "chars": 32,
+      "lines": 2,
+      "size": 95,
+      "vw": 6.6,
+      "font": "Cormorant Garamond",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.63,
+      "top": 450,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Prepara tu estancia.",
+      "words": 3,
+      "chars": 20,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Cormorant Garamond",
+      "weight": 500,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.21,
+      "top": 879,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Hay viajes que se miden en buenos momentos.",
+      "words": 8,
+      "chars": 43,
+      "lines": 2,
+      "size": 53.3,
+      "vw": 3.7,
+      "font": "Cormorant Garamond",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.35,
+      "top": 1073,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Encuentra tu lugar.",
+      "words": 3,
+      "chars": 19,
+      "lines": 1,
+      "size": 51.8,
+      "vw": 3.6,
+      "font": "Cormorant Garamond",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.25,
+      "top": 1365,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "La pausa compartida.",
+      "words": 3,
+      "chars": 20,
+      "lines": 2,
+      "size": 44,
+      "vw": 3.1,
+      "font": "Cormorant Garamond",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.28,
+      "top": 1577,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "El tiempo juntos.",
+      "words": 3,
+      "chars": 17,
+      "lines": 2,
+      "size": 44,
+      "vw": 3.1,
+      "font": "Cormorant Garamond",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.26,
+      "top": 1577,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Un viaje por recordar.",
+      "words": 4,
+      "chars": 22,
+      "lines": 2,
+      "size": 44,
+      "vw": 3.1,
+      "font": "Cormorant Garamond",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.26,
+      "top": 1577,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Del descanso a la buena mesa.",
+      "words": 6,
+      "chars": 29,
+      "lines": 2,
+      "size": 61.9,
+      "vw": 4.3,
+      "font": "Cormorant Garamond",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.38,
+      "top": 2117,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Hagamos sitio para tu próxima pausa.",
+      "words": 6,
+      "chars": 36,
+      "lines": 2,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Cormorant Garamond",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.33,
+      "top": 2687,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 9,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 7
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Manrope",
+       "share": 0.87,
+       "mono": false
+      },
+      {
+       "family": "Cormorant Garamond",
+       "share": 0.13,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      20,
+      28,
+      44,
+      52,
+      53,
+      62,
+      95
+     ],
+     "sizeCount": 13,
+     "notLoaded": [],
+     "body": {
+      "font": "Manrope",
+      "size": 17,
+      "leading": 1.7,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 5.3
+     },
+     "measureChars": 59,
+     "max": {
+      "size": 95,
+      "vw": 6.6,
+      "font": "Cormorant Garamond",
+      "text": "El lujo de tener"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 7,
+     "microLabelShare": 0.1,
+     "microSamples": [
+      "Casitas QuinuaQ · Ayacucho, Perú",
+      "Tu próxima pausa",
+      "A otro ritmo",
+      "Nuestras estancias",
+      "Un mismo lugar. Dos formas de disfrutarl",
+      "Hospitalidad sin intermediarios"
+     ],
+     "upperShare": 0.12,
+     "centerShare": 0.01,
+     "smallText": 13
+    },
+    "eyebrows": [
+     {
+      "text": "Casitas QuinuaQ · Ayacucho, Perú",
+      "above": "El lujo de tener tiempo para ti.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 409
+     },
+     {
+      "text": "Tu próxima pausa",
+      "above": "Prepara tu estancia.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 854
+     },
+     {
+      "text": "Nuestras estancias",
+      "above": "Encuentra tu lugar.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 1326
+     },
+     {
+      "text": "Para dos",
+      "above": "La pausa compartida.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 1539
+     },
+     {
+      "text": "En familia",
+      "above": "El tiempo juntos.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 1539
+     },
+     {
+      "text": "Entre amigos",
+      "above": "Un viaje por recordar.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 1539
+     },
+     {
+      "text": "Un mismo lugar. Dos formas de disfrutarlo.",
+      "above": "Del descanso a la buena mesa.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 2078
+     },
+     {
+      "text": "Hospitalidad sin intermediarios",
+      "above": "Hagamos sitio para tu próxima pausa.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 2648
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01",
+      "size": 13,
+      "top": 1485
+     },
+     {
+      "text": "02",
+      "size": 13,
+      "top": 1485
+     },
+     {
+      "text": "03",
+      "size": 13,
+      "top": 1485
+     }
+    ],
+    "color": {
+     "bodyBg": "#08140e",
+     "bodyBgHsl": {
+      "h": 150,
+      "s": 0.43,
+      "l": 0.05
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#f7f5ef",
+       "top": 0,
+       "hsl": {
+        "h": 45,
+        "s": 0.33,
+        "l": 0.95
+       }
+      },
+      {
+       "color": "#eaece1",
+       "top": 1933,
+       "hsl": {
+        "h": 71,
+        "s": 0.22,
+        "l": 0.9
+       }
+      },
+      {
+       "color": "#ede9df",
+       "top": 2583,
+       "hsl": {
+        "h": 43,
+        "s": 0.28,
+        "l": 0.9
+       }
+      },
+      {
+       "color": "#17392d",
+       "top": 2907,
+       "hsl": {
+        "h": 159,
+        "s": 0.43,
+        "l": 0.16
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#5c6860",
+       "share": 0.34
+      },
+      {
+       "color": "#203e33",
+       "share": 0.23
+      },
+      {
+       "color": "#946344",
+       "share": 0.09
+      },
+      {
+       "color": "#c8d1c8",
+       "share": 0.09
+      },
+      {
+       "color": "#f8f6f0",
+       "share": 0.08
+      }
+     ],
+     "button": {
+      "bg": "#203e33",
+      "hsl": {
+       "h": 158,
+       "s": 0.32,
+       "l": 0.18
+      },
+      "fg": "#f7f5ef"
+     },
+     "lowContrast": [
+      {
+       "text": "Hospitalidad sin intermediarios",
+       "ratio": 4.2,
+       "need": 4.5,
+       "size": 12,
+       "fg": "#946344",
+       "bg": "#ede9df"
+      },
+      {
+       "text": "Un mismo lugar. Dos formas de disfrutarl",
+       "ratio": 4.3,
+       "need": 4.5,
+       "size": 12,
+       "fg": "#946344",
+       "bg": "#eaece1"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 5,
+     "inHero": 4,
+     "radius": 0,
+     "height": 54,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Saltar al contenido",
+      "Reservar ↗",
+      "Descubre las casitas ↗",
+      "Elegir casita ↗"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 8,
+     "hairlineSamples": [
+      "header.qq-header 1440px",
+      "form.qq-stay-search 1328px",
+      "a.qq-text-link 244px",
+      "div.qq-stay-types 1328px",
+      "a.qq-stay-type 443px"
+     ],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 2,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.78
+     }
+    ],
+    "nav": {
+     "links": 6,
+     "fixed": true,
+     "height": 88,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "cormorant garamond",
+     "manrope"
+    ]
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "motion": {
+    "elements": 1,
+    "css": 1,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 4838,
+     "screens": 5.7,
+     "words": 289,
+     "img": 4,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 2,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "atardecer-quinuaq.png",
+      "mesa-quinuaq.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": []
+    },
+    "hero": {
+     "text": "El lujo de tener tiempo para ti.",
+     "words": 7,
+     "chars": 32,
+     "lines": 2,
+     "size": 52,
+     "vw": 13.3,
+     "font": "Cormorant Garamond",
+     "weight": 500,
+     "tracking": -0.025,
+     "leading": 1,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.89,
+     "top": 325,
+     "mixedFonts": [
+      "Cormorant Garamond",
+      "Cormorant Garamond italic"
+     ],
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "El lujo de tener tiempo para ti.",
+     "words": 7,
+     "lines": 2,
+     "size": 52,
+     "font": "Cormorant Garamond"
+    },
+    "headings": [
+     {
+      "text": "El lujo de tener tiempo para ti.",
+      "words": 7,
+      "chars": 32,
+      "lines": 2,
+      "size": 52,
+      "vw": 13.3,
+      "font": "Cormorant Garamond",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 325,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Prepara tu estancia.",
+      "words": 3,
+      "chars": 20,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Cormorant Garamond",
+      "weight": 500,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 727,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Hay viajes que se miden en buenos momentos.",
+      "words": 8,
+      "chars": 43,
+      "lines": 3,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Cormorant Garamond",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 1186,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Encuentra tu lugar.",
+      "words": 3,
+      "chars": 19,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Cormorant Garamond",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.72,
+      "top": 1617,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "La pausacompartida.",
+      "words": 2,
+      "chars": 19,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Cormorant Garamond",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 1868,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "El tiempojuntos.",
+      "words": 2,
+      "chars": 16,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Cormorant Garamond",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 2176,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Un viajepor recordar.",
+      "words": 3,
+      "chars": 21,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Cormorant Garamond",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 2483,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Del descanso a la buena mesa.",
+      "words": 6,
+      "chars": 29,
+      "lines": 2,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Cormorant Garamond",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 3265,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Hagamos sitio para tu próxima pausa.",
+      "words": 6,
+      "chars": 36,
+      "lines": 2,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Cormorant Garamond",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 3717,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 9,
+     "maxLines": 3,
+     "over2Lines": 1,
+     "statements": 1,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 7
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Manrope",
+       "share": 0.86,
+       "mono": false
+      },
+      {
+       "family": "Cormorant Garamond",
+       "share": 0.14,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      12,
+      13,
+      15,
+      16,
+      17,
+      20,
+      28,
+      40,
+      52
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Manrope",
+      "size": 17,
+      "leading": 1.7,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 5.3
+     },
+     "measureChars": 41,
+     "max": {
+      "size": 52,
+      "vw": 13.3,
+      "font": "Cormorant Garamond",
+      "text": "El lujo de tener"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 7,
+     "microLabelShare": 0.106,
+     "microSamples": [
+      "Casitas QuinuaQ · Ayacucho, Perú",
+      "Tu próxima pausa",
+      "A otro ritmo",
+      "Nuestras estancias",
+      "Un mismo lugar. Dos formas de disfrutarl",
+      "Hospitalidad sin intermediarios"
+     ],
+     "upperShare": 0.13,
+     "centerShare": 0.01,
+     "smallText": 11
+    },
+    "eyebrows": [
+     {
+      "text": "Casitas QuinuaQ · Ayacucho, Perú",
+      "above": "El lujo de tener tiempo para ti.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 285
+     },
+     {
+      "text": "Tu próxima pausa",
+      "above": "Prepara tu estancia.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 702
+     },
+     {
+      "text": "A otro ritmo",
+      "above": "Hay viajes que se miden en buenos moment",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 1143
+     },
+     {
+      "text": "Nuestras estancias",
+      "above": "Encuentra tu lugar.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 1578
+     },
+     {
+      "text": "Para dos",
+      "above": "La pausacompartida.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 1830
+     },
+     {
+      "text": "En familia",
+      "above": "El tiempojuntos.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 2138
+     },
+     {
+      "text": "Entre amigos",
+      "above": "Un viajepor recordar.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 2445
+     },
+     {
+      "text": "Un mismo lugar. Dos formas de disfrutarlo.",
+      "above": "Del descanso a la buena mesa.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 3207
+     },
+     {
+      "text": "Hospitalidad sin intermediarios",
+      "above": "Hagamos sitio para tu próxima pausa.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 3678
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01",
+      "size": 13,
+      "top": 1788
+     },
+     {
+      "text": "02",
+      "size": 13,
+      "top": 2096
+     },
+     {
+      "text": "03",
+      "size": 13,
+      "top": 2403
+     }
+    ],
+    "color": {
+     "bodyBg": "#08140e",
+     "bodyBgHsl": {
+      "h": 150,
+      "s": 0.43,
+      "l": 0.05
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#f7f5ef",
+       "top": 0,
+       "hsl": {
+        "h": 45,
+        "s": 0.33,
+        "l": 0.95
+       }
+      },
+      {
+       "color": "#eaece1",
+       "top": 2743,
+       "hsl": {
+        "h": 71,
+        "s": 0.22,
+        "l": 0.9
+       }
+      },
+      {
+       "color": "#ede9df",
+       "top": 3613,
+       "hsl": {
+        "h": 43,
+        "s": 0.28,
+        "l": 0.9
+       }
+      },
+      {
+       "color": "#17392d",
+       "top": 4081,
+       "hsl": {
+        "h": 159,
+        "s": 0.43,
+        "l": 0.16
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#5c6860",
+       "share": 0.36
+      },
+      {
+       "color": "#203e33",
+       "share": 0.24
+      },
+      {
+       "color": "#946344",
+       "share": 0.1
+      },
+      {
+       "color": "#c8d1c8",
+       "share": 0.09
+      },
+      {
+       "color": "#f8f6f0",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#203e33",
+      "hsl": {
+       "h": 158,
+       "s": 0.32,
+       "l": 0.18
+      },
+      "fg": "#f7f5ef"
+     },
+     "lowContrast": [
+      {
+       "text": "Hospitalidad sin intermediarios",
+       "ratio": 4.2,
+       "need": 4.5,
+       "size": 12,
+       "fg": "#946344",
+       "bg": "#ede9df"
+      },
+      {
+       "text": "Un mismo lugar. Dos formas de disfrutarl",
+       "ratio": 4.3,
+       "need": 4.5,
+       "size": 12,
+       "fg": "#946344",
+       "bg": "#eaece1"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 4,
+     "inHero": 2,
+     "radius": 0,
+     "height": 54,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Saltar al contenido",
+      "Descubre las casitas ↗"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 8,
+     "hairlineSamples": [
+      "header.qq-header 390px",
+      "form.qq-stay-search 346px",
+      "a.qq-text-link 244px",
+      "div.qq-stay-types 346px",
+      "a.qq-stay-type 346px"
+     ],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 2,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.68
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 76,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "cormorant garamond",
+     "manrope"
+    ]
+   },
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "mixed-font-headline",
+   "width": 1440,
+   "message": "7 headline(s) switch typeface or to italic mid-line (the \"one italic serif word\" move).",
+   "fix": "Set the whole headline in one face. Emphasis comes from the words.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "8 eyebrow/kicker label(s) above headings: \"Casitas QuinuaQ · Ayacucho, Perú\" above \"El lujo de tener tiempo para ti.\"; \"Tu próxima pausa\" above \"Prepara tu estancia.\"; \"Nuestras estancias\" above \"Encuentra tu lugar.\"; \"Para dos\" above \"La pausa compartida.\"; \"En familia\" above \"El tiempo juntos.\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "numbering",
+   "width": 1440,
+   "message": "Decorative index numbers: \"01\", \"02\", \"03\"",
+   "fix": "Remove them. If order truly matters, write it into the words (\"First, …\") or use a real <ol>.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "micro-label",
+   "width": 1440,
+   "message": "7 tiny uppercase letter-spaced labels (e.g. \"Casitas QuinuaQ · Ayacucho, Perú\", \"Tu próxima pausa\", \"A otro ritmo\", \"Nuestras estancias\").",
+   "fix": "Use sentence-case text at a readable size, or delete the label.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "hairline",
+   "width": 1440,
+   "message": "8 thin rule(s)/divider line(s): header.qq-header 1440px | form.qq-stay-search 1328px | a.qq-text-link 244px | div.qq-stay-types 1328px",
+   "fix": "Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (section #f7f5ef, section #ede9df, text #f8f6f0).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "contrast",
+   "width": 1440,
+   "message": "Low-contrast text: \"Hospitalidad sin intermediarios\" 4.2:1 needs 4.5:1; \"Un mismo lugar. Dos formas de disfrutarl\" 4.3:1 needs 4.5:1",
+   "fix": "Darken or lighten the text colour.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "13 different font sizes (12, 13, 14, 15, 16, 17, 20, 28, 44, 52, 53, 62, 95).",
+   "fix": "A page needs about five: display, heading, lead, body, small."
+  },
+  {
+   "level": "WARN",
+   "id": "grey-body",
+   "width": 1440,
+   "message": "The running text is a soft grey on its ground (5.3:1).",
+   "fix": "Set body copy in the full ink (7:1 or more). Keep the muted ink for secondary notes; pages read thin and unfinished when everything is grey.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "few-pictures",
+   "width": 1440,
+   "message": "Only 2 picture(s) on the page (2 photographs, footage or raster images, 0 interface fragments). Drawings in SVG do not count.",
+   "fix": "Find real pictures of the subject's world with scripts/assets.mjs (photographs, archival images, maps, engravings, footage), download them to assets/ and give them room: a hero picture, one per section that has a subject, a full-width band. At least four, usually six to twelve."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "FAIL",
+   "id": "small-text",
+   "width": 1440,
+   "message": "13 text blocks under 13px.",
+   "fix": "Nothing meant to be read goes below 13px.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "still-page",
+   "width": 1440,
+   "message": "Only 1 element(s) moved while the page loaded and scrolled.",
+   "fix": "Build the motion layer (SKILL.md step 9, references/motion.md): the signature move, an entrance for the parts of every section, feedback on every control, and one moving picture. Transform and opacity only, with a reduced-motion fallback."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 390,
+   "message": "1 headline(s) wrap past two lines at 390px: \"Hay viajes que se miden en buenos momentos.\" → 3 lines (8 words, 40px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 24px or less."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "F:\\PROYECTOS\\directorio\\Proyecto hotel QuinuaQ\\.taste-skill\\before\\desktop-fold.jpg",
+   "pages": [
+    "F:\\PROYECTOS\\directorio\\Proyecto hotel QuinuaQ\\.taste-skill\\before\\desktop-page-01.jpg"
+   ]
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "F:\\PROYECTOS\\directorio\\Proyecto hotel QuinuaQ\\.taste-skill\\before\\mobile-fold.jpg",
+   "pages": [
+    "F:\\PROYECTOS\\directorio\\Proyecto hotel QuinuaQ\\.taste-skill\\before\\mobile-page-01.jpg"
+   ]
+  }
+ ]
+}
