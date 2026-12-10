@@ -11,11 +11,11 @@ export function useScrollReveal() {
           }
         });
       },
-      { threshold: 0.08, rootMargin: "0px 0px -40px 0px" }
+      { threshold: 0.08, rootMargin: "0px 0px -40px 0px" },
     );
 
     const elements = document.querySelectorAll(
-      ".reveal, .reveal-l, .reveal-r, .reveal-left, .reveal-right, .reveal-scale"
+      ".reveal, .reveal-l, .reveal-r, .reveal-left, .reveal-right, .reveal-scale",
     );
     elements.forEach((el) => observer.observe(el));
 
@@ -45,7 +45,7 @@ export function useCountUp(target: number, duration = 2000) {
         };
         requestAnimationFrame(step);
       },
-      { threshold: 0.3 }
+      { threshold: 0.3 },
     );
     observerRef.current.observe(el);
 

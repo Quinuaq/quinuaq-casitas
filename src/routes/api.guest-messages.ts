@@ -11,7 +11,10 @@ import { createFileRoute } from "@tanstack/react-router";
 async function handle(request: Request): Promise<Response> {
   const secret = process.env.CRON_SECRET;
   if (!secret || !process.env.SUPABASE_SERVICE_ROLE_KEY) {
-    return Response.json({ error: "Configura CRON_SECRET y SUPABASE_SERVICE_ROLE_KEY en el servidor." }, { status: 503 });
+    return Response.json(
+      { error: "Configura CRON_SECRET y SUPABASE_SERVICE_ROLE_KEY en el servidor." },
+      { status: 503 },
+    );
   }
   if (request.headers.get("authorization") !== `Bearer ${secret}`) {
     return Response.json({ error: "No autorizado" }, { status: 401 });
@@ -25,7 +28,10 @@ async function handle(request: Request): Promise<Response> {
   if (error) return Response.json({ error: error.message }, { status: 500 });
 
   const results: { reservation: string; kind: string; sent: boolean; reason?: string }[] = [];
-  for (const item of (due ?? []) as { reservation_id: string; kind: "confirmacion" | "recordatorio" | "resena" }[]) {
+  for (const item of (due ?? []) as {
+    reservation_id: string;
+    kind: "confirmacion" | "recordatorio" | "resena";
+  }[]) {
     const r = await sendGuestEmail(db, item.reservation_id, item.kind);
     results.push({ reservation: item.reservation_id, kind: item.kind, ...r });
   }

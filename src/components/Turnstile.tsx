@@ -10,7 +10,8 @@ declare global {
   }
 }
 
-export const TURNSTILE_SITE_KEY = (import.meta.env.VITE_TURNSTILE_SITE_KEY as string | undefined) || "";
+export const TURNSTILE_SITE_KEY =
+  (import.meta.env.VITE_TURNSTILE_SITE_KEY as string | undefined) || "";
 
 /** Casilla anti-bots de Cloudflare. No se muestra si no hay clave configurada. */
 export function Turnstile({ onToken }: { onToken: (token: string | undefined) => void }) {

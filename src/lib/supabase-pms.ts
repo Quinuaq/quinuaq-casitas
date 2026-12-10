@@ -278,7 +278,11 @@ export async function getTodayOccupancy(): Promise<{
   };
 }
 
-export async function updateCasitaICalUrls(casitaId: string, airbnbUrl: string, bookingUrl: string) {
+export async function updateCasitaICalUrls(
+  casitaId: string,
+  airbnbUrl: string,
+  bookingUrl: string,
+) {
   for (const url of [airbnbUrl, bookingUrl]) {
     if (url && !/^https:\/\//i.test(url.trim())) {
       throw new Error("Los enlaces iCal deben empezar por https://");
@@ -319,7 +323,11 @@ export async function getDBCasitas(): Promise<
 }
 
 export async function getReservationById(id: string): Promise<Reservation | null> {
-  const { data, error } = await supabase.from("reservations").select("*").eq("id", id).maybeSingle();
+  const { data, error } = await supabase
+    .from("reservations")
+    .select("*")
+    .eq("id", id)
+    .maybeSingle();
   if (error) throw friendlyError(error, "No se pudo cargar la reserva.");
   return (data as Reservation) ?? null;
 }
@@ -354,7 +362,10 @@ export interface Complaint {
 }
 
 export async function getComplaints(): Promise<Complaint[]> {
-  const { data, error } = await supabase.from("complaints").select("*").order("created_at", { ascending: false });
+  const { data, error } = await supabase
+    .from("complaints")
+    .select("*")
+    .order("created_at", { ascending: false });
   if (error) throw friendlyError(error, "No se pudo cargar el Libro de Reclamaciones.");
   return (data as Complaint[]) ?? [];
 }
@@ -415,7 +426,9 @@ export interface CasitaRateRow {
 export async function getCasitaRates(): Promise<CasitaRateRow[]> {
   const { data, error } = await supabase
     .from("casitas")
-    .select("id, name, max_guests, price_weekday, price_weekend, price_holiday, extra_guest_fee, is_active, updated_at")
+    .select(
+      "id, name, max_guests, price_weekday, price_weekend, price_holiday, extra_guest_fee, is_active, updated_at",
+    )
     .order("name");
   if (error) throw friendlyError(error, "No se pudieron cargar las tarifas.");
   return (data ?? []).map((r: any) => ({
@@ -430,7 +443,15 @@ export async function getCasitaRates(): Promise<CasitaRateRow[]> {
 
 export async function updateCasitaRates(
   id: string,
-  rates: Pick<CasitaRateRow, "max_guests" | "price_weekday" | "price_weekend" | "price_holiday" | "extra_guest_fee" | "is_active">,
+  rates: Pick<
+    CasitaRateRow,
+    | "max_guests"
+    | "price_weekday"
+    | "price_weekend"
+    | "price_holiday"
+    | "extra_guest_fee"
+    | "is_active"
+  >,
 ): Promise<void> {
   const { error } = await supabase.from("casitas").update(rates).eq("id", id);
   if (error) throw friendlyError(error, "No se pudo guardar la tarifa.");
@@ -447,7 +468,9 @@ export async function getHolidayList(): Promise<{ holiday_date: string; name: st
 }
 
 export async function addHoliday(date: string, name: string): Promise<void> {
-  const { error } = await supabase.from("holidays").upsert({ holiday_date: date, name: name.trim() });
+  const { error } = await supabase
+    .from("holidays")
+    .upsert({ holiday_date: date, name: name.trim() });
   if (error) throw friendlyError(error, "No se pudo guardar el feriado.");
 }
 
@@ -481,7 +504,10 @@ export async function getGuestMessages(reservationId: string): Promise<GuestMess
 }
 
 /** Registra un mensaje enviado por WhatsApp desde el panel. */
-export async function logWhatsAppMessage(reservationId: string, kind: GuestMessageLog["kind"]): Promise<void> {
+export async function logWhatsAppMessage(
+  reservationId: string,
+  kind: GuestMessageLog["kind"],
+): Promise<void> {
   const { error } = await supabase
     .from("guest_messages")
     .insert({ reservation_id: reservationId, kind, channel: "whatsapp" });
@@ -489,7 +515,9 @@ export async function logWhatsAppMessage(reservationId: string, kind: GuestMessa
 }
 
 /** Mensajes que tocan hoy (recordatorios, reseñas y confirmaciones aún no enviadas). */
-export async function getDueGuestMessages(): Promise<{ kind: GuestMessageLog["kind"]; reservation: Reservation }[]> {
+export async function getDueGuestMessages(): Promise<
+  { kind: GuestMessageLog["kind"]; reservation: Reservation }[]
+> {
   const { data, error } = await supabase.rpc("admin_guest_messages_due");
   if (error) throw friendlyError(error, "No se pudieron cargar los mensajes pendientes.");
   const due = (data as { reservation_id: string; kind: GuestMessageLog["kind"] }[]) ?? [];
@@ -500,7 +528,9 @@ export async function getDueGuestMessages(): Promise<{ kind: GuestMessageLog["ki
     .in("id", [...new Set(due.map((d) => d.reservation_id))]);
   if (resErr) throw friendlyError(resErr, "No se pudieron cargar los mensajes pendientes.");
   const byId = new Map((res as Reservation[]).map((r) => [r.id, r]));
-  return due.filter((d) => byId.has(d.reservation_id)).map((d) => ({ kind: d.kind, reservation: byId.get(d.reservation_id)! }));
+  return due
+    .filter((d) => byId.has(d.reservation_id))
+    .map((d) => ({ kind: d.kind, reservation: byId.get(d.reservation_id)! }));
 }
 
 // -----------------------------------------------------------------------------
@@ -525,8 +555,16 @@ export async function addStaff(email: string, role: StaffRole): Promise<void> {
   const { error } = await supabase.rpc("add_staff", { p_email: email, p_role: role });
   if (error) throw friendlyError(error, "No se pudo añadir a la persona.");
 }
-export async function updateStaff(userId: string, role: StaffRole, requireMfa: boolean): Promise<void> {
-  const { error } = await supabase.rpc("update_staff", { p_user: userId, p_role: role, p_require_mfa: requireMfa });
+export async function updateStaff(
+  userId: string,
+  role: StaffRole,
+  requireMfa: boolean,
+): Promise<void> {
+  const { error } = await supabase.rpc("update_staff", {
+    p_user: userId,
+    p_role: role,
+    p_require_mfa: requireMfa,
+  });
   if (error) throw friendlyError(error, "No se pudo actualizar.");
 }
 export async function removeStaff(userId: string): Promise<void> {
@@ -599,7 +637,10 @@ export async function getMonthlyReport(months = 12): Promise<ReportMonth[]> {
 }
 
 /** Pagos de un periodo, para exportar. */
-export async function getPaymentsBetween(fromISO: string, toExclusiveISO: string): Promise<Payment[]> {
+export async function getPaymentsBetween(
+  fromISO: string,
+  toExclusiveISO: string,
+): Promise<Payment[]> {
   const { data, error } = await supabase
     .from("payments")
     .select("*")
@@ -611,7 +652,10 @@ export async function getPaymentsBetween(fromISO: string, toExclusiveISO: string
 }
 
 /** Reservas que tienen al menos una noche en el periodo, para exportar. */
-export async function getReservationsBetween(fromISO: string, toExclusiveISO: string): Promise<Reservation[]> {
+export async function getReservationsBetween(
+  fromISO: string,
+  toExclusiveISO: string,
+): Promise<Reservation[]> {
   const { data, error } = await supabase
     .from("reservations")
     .select("*")
@@ -628,7 +672,15 @@ export async function updateReservationDetails(
   changes: Partial<
     Pick<
       Reservation,
-      "casita_id" | "guest_name" | "guest_phone" | "guest_email" | "check_in" | "check_out" | "guests_count" | "total_price" | "notes"
+      | "casita_id"
+      | "guest_name"
+      | "guest_phone"
+      | "guest_email"
+      | "check_in"
+      | "check_out"
+      | "guests_count"
+      | "total_price"
+      | "notes"
     > & { arrival_time: string | null }
   >,
 ): Promise<void> {

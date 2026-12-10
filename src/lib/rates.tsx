@@ -32,7 +32,9 @@ async function loadRates(): Promise<LiveRate[] | null> {
   try {
     const { data, error } = await supabase
       .from("casitas")
-      .select("id, max_guests, price_weekday, price_weekend, price_holiday, extra_guest_fee, is_active");
+      .select(
+        "id, max_guests, price_weekday, price_weekend, price_holiday, extra_guest_fee, is_active",
+      );
     if (error || !data?.length) return null;
     return data.map((r: any) => ({
       id: r.id,
@@ -48,7 +50,10 @@ async function loadRates(): Promise<LiveRate[] | null> {
   }
 }
 
-export function applyRates(list: Casita[], rates: LiveRate[] | null): (Casita & { isActive: boolean })[] {
+export function applyRates(
+  list: Casita[],
+  rates: LiveRate[] | null,
+): (Casita & { isActive: boolean })[] {
   if (!rates) return list.map((c) => ({ ...c, isActive: true }));
   const byId = new Map(rates.map((r) => [r.id, r]));
   return list.map((c) => {
@@ -67,7 +72,13 @@ export function applyRates(list: Casita[], rates: LiveRate[] | null): (Casita & 
 
 const RatesContext = createContext<LiveRate[] | null>(null);
 
-export function RatesProvider({ rates, children }: { rates: LiveRate[] | null; children: ReactNode }) {
+export function RatesProvider({
+  rates,
+  children,
+}: {
+  rates: LiveRate[] | null;
+  children: ReactNode;
+}) {
   return <RatesContext.Provider value={rates}>{children}</RatesContext.Provider>;
 }
 

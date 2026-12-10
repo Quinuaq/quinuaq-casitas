@@ -2,7 +2,13 @@ import { ArrowIcon } from "@/components/arrow";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
 import { useMemo, useState, useEffect, useCallback } from "react";
-import { getCasita, buildWhatsAppLink, calculateQuote, getStartingNightlyPrice, WA_URL } from "@/lib/casitas";
+import {
+  getCasita,
+  buildWhatsAppLink,
+  calculateQuote,
+  getStartingNightlyPrice,
+  WA_URL,
+} from "@/lib/casitas";
 import { createReservation } from "@/lib/reservations.functions";
 import { getCasitaBlockedDates, getHolidays } from "@/lib/supabase-pms";
 import { SiteNav, SiteFooter } from "@/components/site-nav";
@@ -15,7 +21,9 @@ import { Turnstile, TURNSTILE_SITE_KEY } from "@/components/Turnstile";
 import { srcSetFor } from "@/lib/images";
 
 export const Route = createFileRoute("/casitas/$id")({
-  validateSearch: (search: Record<string, unknown>): { checkIn?: string; checkOut?: string; guests?: number } => ({
+  validateSearch: (
+    search: Record<string, unknown>,
+  ): { checkIn?: string; checkOut?: string; guests?: number } => ({
     checkIn:
       typeof search.checkIn === "string" && /^\d{4}-\d{2}-\d{2}$/.test(search.checkIn)
         ? search.checkIn
@@ -54,9 +62,21 @@ export const Route = createFileRoute("/casitas/$id")({
                 "@type": "HotelRoom",
                 name: c.name,
                 description: c.description,
-                occupancy: { "@type": "QuantitativeValue", maxValue: c.maxGuests, unitText: "personas" },
-                amenityFeature: c.amenities.map((name) => ({ "@type": "LocationFeatureSpecification", name, value: true })),
-                containedInPlace: { "@type": "LodgingBusiness", name: "QuinuaQ Casitas", url: SITE_URL },
+                occupancy: {
+                  "@type": "QuantitativeValue",
+                  maxValue: c.maxGuests,
+                  unitText: "personas",
+                },
+                amenityFeature: c.amenities.map((name) => ({
+                  "@type": "LocationFeatureSpecification",
+                  name,
+                  value: true,
+                })),
+                containedInPlace: {
+                  "@type": "LodgingBusiness",
+                  name: "QuinuaQ Casitas",
+                  url: SITE_URL,
+                },
                 offers: {
                   "@type": "Offer",
                   priceCurrency: "PEN",
@@ -257,7 +277,13 @@ function CasitaDetailPage() {
             </a>
           </div>
           <figure className="qq-detail-gallery">
-            <img src={photos[activeImg].src} srcSet={srcSetFor(photos[activeImg].src)} sizes="(max-width: 1024px) 100vw, 60vw" alt={photos[activeImg].alt} fetchPriority="high" />
+            <img
+              src={photos[activeImg].src}
+              srcSet={srcSetFor(photos[activeImg].src)}
+              sizes="(max-width: 1024px) 100vw, 60vw"
+              alt={photos[activeImg].alt}
+              fetchPriority="high"
+            />
             <div className="qq-gallery-controls">
               {photos.map((photo, index) => (
                 <button
@@ -544,7 +570,8 @@ function CasitaDetailPage() {
                     )}
                     {!casita.isActive && (
                       <p role="status" className="qq-form-warning">
-                        Esta casita no recibe solicitudes por ahora. Escríbenos por WhatsApp y te ayudamos.
+                        Esta casita no recibe solicitudes por ahora. Escríbenos por WhatsApp y te
+                        ayudamos.
                       </p>
                     )}
                     <label className="qq-consent" htmlFor="privacy-consent">
@@ -557,7 +584,10 @@ function CasitaDetailPage() {
                       />
                       <span>
                         Acepto que QuinuaQ use mis datos para gestionar esta solicitud, según el{" "}
-                        <Link to="/privacidad" target="_blank">aviso de privacidad</Link>.
+                        <Link to="/privacidad" target="_blank">
+                          aviso de privacidad
+                        </Link>
+                        .
                       </span>
                     </label>
                     <Turnstile onToken={handleTurnstile} />

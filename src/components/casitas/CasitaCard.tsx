@@ -2,7 +2,12 @@ import { Link } from "@tanstack/react-router";
 import { getStartingNightlyPrice, type Casita } from "@/lib/casitas";
 import type { CasitaAvailability } from "@/lib/supabase-pms";
 import { ArrowIcon } from "@/components/arrow";
-import { getCasitaTag, getGuestsLabel, getKeyAmenities, COVER_IS_REFERENCE } from "@/lib/casita-display";
+import {
+  getCasitaTag,
+  getGuestsLabel,
+  getKeyAmenities,
+  COVER_IS_REFERENCE,
+} from "@/lib/casita-display";
 import { srcSetFor } from "@/lib/images";
 
 interface CasitaCardProps {
@@ -14,16 +19,23 @@ interface CasitaCardProps {
   guests?: number;
 }
 
-
-export function CasitaCard({ casita, checkIn = "", checkOut = "", guests = 2, availability }: CasitaCardProps) {
+export function CasitaCard({
+  casita,
+  checkIn = "",
+  checkOut = "",
+  guests = 2,
+  availability,
+}: CasitaCardProps) {
   const tag = getCasitaTag(casita);
   const price = getStartingNightlyPrice(casita, guests);
   const guestsDisplay = getGuestsLabel(casita);
 
   return (
-    <article className={`group relative flex flex-col bg-white border border-[#1a1919]/20 hover:border-[#173e32] transition-colors duration-300 shadow-xs hover:shadow-md overflow-hidden min-w-0 ${availability && !availability.available ? "opacity-75" : ""}`}>
+    <article
+      className={`group relative flex flex-col bg-white border border-[#1a1919]/20 hover:border-[#173e32] transition-colors duration-300 shadow-xs hover:shadow-md overflow-hidden min-w-0 ${availability && !availability.available ? "opacity-75" : ""}`}
+    >
       {/* MLP-Style Protruding Ribbon Tag */}
-      <div 
+      <div
         className={`absolute top-3 left-3 z-20 px-3 py-1 text-xs font-sans font-bold uppercase tracking-wider text-white shadow-md ${
           tag.color === "forest" ? "bg-[#173e32]" : "bg-[#0b625c]"
         }`}
@@ -42,19 +54,19 @@ export function CasitaCard({ casita, checkIn = "", checkOut = "", guests = 2, av
           className="w-full h-full object-cover object-center transform transition-transform duration-700 ease-out group-hover:scale-105"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity duration-300" />
-                  {COVER_IS_REFERENCE && (
-                    <span className="absolute bottom-2 right-2 z-10 bg-black/60 px-2 py-0.5 text-[11px] font-sans text-white">
-                      Imagen referencial
-                    </span>
-                  )}
+        {COVER_IS_REFERENCE && (
+          <span className="absolute bottom-2 right-2 z-10 bg-black/60 px-2 py-0.5 text-[11px] font-sans text-white">
+            Imagen referencial
+          </span>
+        )}
       </div>
 
       {/* Top Info Band */}
       <div className="p-6 pb-4 flex flex-col justify-between flex-grow-0">
         <div className="flex flex-wrap items-start justify-between gap-x-4 gap-y-2">
           <h2 className="min-w-0 text-lg sm:text-xl [overflow-wrap:anywhere] font-sans font-extrabold uppercase tracking-tight text-[#1a1919] m-0">
-            <Link 
-              to="/casitas/$id" 
+            <Link
+              to="/casitas/$id"
               params={{ id: casita.id }}
               search={{ checkIn, checkOut, guests }}
               className="hover:text-[#BB5A3E] transition-colors duration-200"
@@ -65,7 +77,13 @@ export function CasitaCard({ casita, checkIn = "", checkOut = "", guests = 2, av
 
           {/* Capacity badge */}
           <div className="flex items-center gap-1.5 px-2.5 py-1 bg-[#FAF9F5] border border-[#E5E6DF] text-xs font-sans font-semibold text-[#59635d]">
-            <svg className="w-3.5 h-3.5 text-[#BB5A3E]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+            <svg
+              className="w-3.5 h-3.5 text-[#BB5A3E]"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+            >
               <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
               <circle cx="9" cy="7" r="4" />
               <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
@@ -92,7 +110,10 @@ export function CasitaCard({ casita, checkIn = "", checkOut = "", guests = 2, av
         {/* 3 Key Amenities */}
         <ul className="pt-2 space-y-2 border-t border-[#E5E6DF]/60">
           {getKeyAmenities(casita).map((amenity) => (
-            <li key={amenity} className="flex items-center gap-2.5 text-sm text-[#28352f] font-sans">
+            <li
+              key={amenity}
+              className="flex items-center gap-2.5 text-sm text-[#28352f] font-sans"
+            >
               <span aria-hidden="true" className="w-1.5 h-1.5 bg-[#BB5A3E] shrink-0" />
               <span>{amenity}</span>
             </li>

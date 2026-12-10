@@ -14,7 +14,10 @@ interface HeroVideoProps {
  * - Botón de pausa (WCAG 2.2.2: contenido en movimiento de más de 5 s).
  */
 const SOURCES = {
-  desktop: { video: "/videos/hero-casitas-desktop.mp4", poster: "/videos/hero-casitas-desktop.jpg" },
+  desktop: {
+    video: "/videos/hero-casitas-desktop.mp4",
+    poster: "/videos/hero-casitas-desktop.jpg",
+  },
   mobile: { video: "/videos/hero-casitas-mobile.mp4", poster: "/videos/hero-casitas-mobile.jpg" },
 };
 
@@ -28,7 +31,8 @@ export function HeroVideo(_props: HeroVideoProps) {
   useEffect(() => {
     const portrait = window.matchMedia("(max-aspect-ratio: 4/5)");
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
+    const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection
+      ?.saveData;
 
     const update = () => {
       setVariant(portrait.matches ? "mobile" : "desktop");
@@ -110,13 +114,20 @@ export function HeroVideo(_props: HeroVideoProps) {
         )}
       </div>
 
-      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/25 to-black/20 z-10 pointer-events-none" aria-hidden="true" />
+      <div
+        className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/25 to-black/20 z-10 pointer-events-none"
+        aria-hidden="true"
+      />
 
       <div className="relative z-20 w-full max-w-5xl mx-auto px-5 sm:px-6 text-center flex flex-col items-center gap-7 md:gap-10">
         <h1
           id="hero-main-title"
           className="text-white uppercase tracking-tight leading-[1.04] drop-shadow-2xl max-w-4xl text-balance [overflow-wrap:break-word]"
-          style={{ fontFamily: '"Manrope", system-ui, sans-serif', fontWeight: 900, fontSize: "clamp(1.7rem, 7.4vw, 4.75rem)" }}
+          style={{
+            fontFamily: '"Manrope", system-ui, sans-serif',
+            fontWeight: 900,
+            fontSize: "clamp(1.7rem, 7.4vw, 4.75rem)",
+          }}
         >
           Vive lo extraordinario en los Andes
         </h1>
@@ -134,9 +145,13 @@ export function HeroVideo(_props: HeroVideoProps) {
           className="absolute z-30 bottom-5 right-5 inline-flex items-center gap-2 px-3 py-2 bg-black/45 hover:bg-black/65 text-white text-xs font-sans font-semibold tracking-wider uppercase backdrop-blur-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-white"
         >
           {paused ? (
-            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z" /></svg>
+            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M7 4v16l13-8z" />
+            </svg>
           ) : (
-            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z" /></svg>
+            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M6 4h4v16H6zM14 4h4v16h-4z" />
+            </svg>
           )}
           {paused ? "Reproducir video" : "Pausar video"}
         </button>

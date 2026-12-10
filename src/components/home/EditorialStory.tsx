@@ -4,19 +4,21 @@ import { RESTAURANT_URL, REVIEWS_URL } from "@/lib/public-site";
 import { WA_URL } from "@/lib/casitas";
 import { srcSetFor } from "@/lib/images";
 
-
 export function EditorialStory() {
   return (
     <div className="w-full bg-[#FAF9F5] text-[#1a1919] space-y-24 lg:space-y-32 py-20 lg:py-28 overflow-hidden">
       {/* Story Block 1: La Cocina de QuinuaQ — MLP .b4 alternating style */}
-      <section className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12" aria-labelledby="kitchen-story-title">
+      <section
+        className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12"
+        aria-labelledby="kitchen-story-title"
+      >
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           {/* Text Left */}
           <div className="lg:col-span-5 space-y-6">
             <span className="text-[11px] font-sans font-bold tracking-[0.25em] text-[#BB5A3E] uppercase">
               Gastronomía de Altura · 3 Tenedores
             </span>
-            <h2 
+            <h2
               id="kitchen-story-title"
               className="text-3xl sm:text-4xl lg:text-5xl font-sans font-extrabold uppercase tracking-tight text-[#1a1919] leading-[1.1]"
             >
@@ -26,13 +28,13 @@ export function EditorialStory() {
               </span>
             </h2>
             <p className="text-base text-[#59635d] font-sans font-light leading-relaxed">
-              El restaurante de QuinuaQ no es solo un complemento de tu estancia; es el corazón del refugio. 
-              Cocina de raíces ayacuchanas horneada a la leña, trucha de altura, papas nativas de comunidades 
-              vecinas y hierbas aromáticas de nuestra propia huerta.
+              El restaurante de QuinuaQ no es solo un complemento de tu estancia; es el corazón del
+              refugio. Cocina de raíces ayacuchanas horneada a la leña, trucha de altura, papas
+              nativas de comunidades vecinas y hierbas aromáticas de nuestra propia huerta.
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-6">
-              <a 
-                href={RESTAURANT_URL} 
+              <a
+                href={RESTAURANT_URL}
                 className="inline-flex items-center justify-center gap-3 px-6 py-3.5 bg-[#BB5A3E] hover:bg-[#a64e34] text-white text-xs font-sans font-bold tracking-[0.18em] uppercase transition-all duration-300 shadow-md"
               >
                 <span>Conocer el Restaurante</span>
@@ -72,7 +74,10 @@ export function EditorialStory() {
       </section>
 
       {/* Story Block 2: Impacto Social Mama Alice — Inverted Row */}
-      <section className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12" aria-labelledby="mama-alice-title">
+      <section
+        className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12"
+        aria-labelledby="mama-alice-title"
+      >
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           {/* Photo Left */}
           <div className="lg:col-span-7 order-2 lg:order-1 overflow-hidden border border-[#1a1919]/15 shadow-lg group">
@@ -99,7 +104,7 @@ export function EditorialStory() {
             <span className="text-[11px] font-sans font-bold tracking-[0.25em] text-[#173e32] uppercase">
               Hospitalidad con Propósito Social
             </span>
-            <h2 
+            <h2
               id="mama-alice-title"
               className="text-3xl sm:text-4xl lg:text-5xl font-sans font-extrabold uppercase tracking-tight text-[#1a1919] leading-[1.1]"
             >
@@ -109,13 +114,14 @@ export function EditorialStory() {
               </span>
             </h2>
             <p className="text-base text-[#59635d] font-sans font-light leading-relaxed">
-              La calidez de nuestra atención tiene una historia detrás. En alianza con la fundación Mama Alice, 
-              QuinuaQ funciona como una escuela viva donde jóvenes de comunidades rurales de Ayacucho aprenden 
-              panadería, cocina, servicio al cliente y gestión de alojamientos, construyendo un futuro profesional sostenible.
+              La calidez de nuestra atención tiene una historia detrás. En alianza con la fundación
+              Mama Alice, QuinuaQ funciona como una escuela viva donde jóvenes de comunidades
+              rurales de Ayacucho aprenden panadería, cocina, servicio al cliente y gestión de
+              alojamientos, construyendo un futuro profesional sostenible.
             </p>
             <div className="pt-2">
-              <a 
-                href={RESTAURANT_URL.replace(/\/$/, "") + "/historia"} 
+              <a
+                href={RESTAURANT_URL.replace(/\/$/, "") + "/historia"}
                 className="inline-flex items-center justify-center gap-3 px-6 py-3.5 border border-[#173e32] hover:bg-[#173e32] hover:text-white text-[#173e32] text-xs font-sans font-bold tracking-[0.18em] uppercase transition-all duration-300"
               >
                 <span>Conocer la Historia</span>
@@ -128,7 +134,10 @@ export function EditorialStory() {
 
       {/* Testimonials Section — MLP .b5 'What our Travelers say' */}
       {/* Reseñas: se enlazan las reales en Google en lugar de mostrar testimonios escritos a mano */}
-      <section className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 pt-8" aria-labelledby="testimonials-heading">
+      <section
+        className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 pt-8"
+        aria-labelledby="testimonials-heading"
+      >
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-y border-[#E5E6DF] py-10">
           <div className="max-w-2xl">
             <span className="text-xs font-sans font-bold tracking-[0.22em] text-[#8a4330] uppercase">
@@ -144,8 +153,8 @@ export function EditorialStory() {
               </span>
             </h2>
             <p className="mt-4 text-base text-[#59635d] font-sans font-light leading-relaxed">
-              Las reseñas de QuinuaQ están publicadas en Google por nuestros visitantes. Léelas sin filtros antes de
-              elegir tu estancia.
+              Las reseñas de QuinuaQ están publicadas en Google por nuestros visitantes. Léelas sin
+              filtros antes de elegir tu estancia.
             </p>
           </div>
           <a
@@ -183,8 +192,8 @@ export function EditorialStory() {
               Vive el silencio andino con la calidez de un hogar
             </h2>
             <p className="text-base text-white/90 font-sans font-light max-w-xl mx-auto drop-shadow-sm">
-              Reserva con anticipación tu casita preferida. Disponemos de atención directa 
-              para planificar traslados, celebraciones o requerimientos gastronómicos especiales.
+              Reserva con anticipación tu casita preferida. Disponemos de atención directa para
+              planificar traslados, celebraciones o requerimientos gastronómicos especiales.
             </p>
             <div className="pt-4 flex flex-wrap items-center justify-center gap-4 sm:gap-6">
               <Link

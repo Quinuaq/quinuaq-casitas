@@ -1,9 +1,16 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { getCasita } from "./casitas";
-import { buildGuestMessage, type GuestMessageKind, type GuestMessageReservation } from "./guest-messages";
+import {
+  buildGuestMessage,
+  type GuestMessageKind,
+  type GuestMessageReservation,
+} from "./guest-messages";
 import { sendEmail } from "./notify.server";
 
-export type EmailResult = { sent: boolean; reason?: "sin_correo" | "sin_configuracion" | "ya_enviado" | "error" | "no_encontrada" };
+export type EmailResult = {
+  sent: boolean;
+  reason?: "sin_correo" | "sin_configuracion" | "ya_enviado" | "error" | "no_encontrada";
+};
 
 /**
  * Envía por correo un mensaje al huésped y lo registra en guest_messages.
@@ -16,7 +23,11 @@ export async function sendGuestEmail(
 ): Promise<EmailResult> {
   if (!process.env.RESEND_API_KEY) return { sent: false, reason: "sin_configuracion" };
 
-  const { data: r } = await db.from("reservations").select("*").eq("id", reservationId).maybeSingle();
+  const { data: r } = await db
+    .from("reservations")
+    .select("*")
+    .eq("id", reservationId)
+    .maybeSingle();
   if (!r) return { sent: false, reason: "no_encontrada" };
   if (!r.guest_email) return { sent: false, reason: "sin_correo" };
 

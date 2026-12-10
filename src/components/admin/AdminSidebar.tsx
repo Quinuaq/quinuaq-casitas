@@ -26,7 +26,14 @@ interface AdminSidebarProps {
   role?: "gerencia" | "recepcion";
 }
 
-export function AdminSidebar({ userEmail, onSignOut, mobileOpen = false, onNavigate, pendingCount = 0, role = "gerencia" }: AdminSidebarProps) {
+export function AdminSidebar({
+  userEmail,
+  onSignOut,
+  mobileOpen = false,
+  onNavigate,
+  pendingCount = 0,
+  role = "gerencia",
+}: AdminSidebarProps) {
   const routerState = useRouterState();
   const currentPath = routerState.location.pathname;
 
@@ -38,8 +45,18 @@ export function AdminSidebar({ userEmail, onSignOut, mobileOpen = false, onNavig
     { label: "Reservas & Pagos", to: "/admin/reservas", icon: Receipt },
     { label: "Reportes", to: "/admin/reportes", icon: BarChart3, managerOnly: true },
     { label: "Tarifas y feriados", to: "/admin/tarifas", icon: Tags, managerOnly: true },
-    { label: "Canales iCal (Airbnb/Booking)", to: "/admin/canales", icon: Radio, managerOnly: true },
-    { label: "Libro de Reclamaciones", to: "/admin/reclamaciones", icon: BookOpenCheck, managerOnly: true },
+    {
+      label: "Canales iCal (Airbnb/Booking)",
+      to: "/admin/canales",
+      icon: Radio,
+      managerOnly: true,
+    },
+    {
+      label: "Libro de Reclamaciones",
+      to: "/admin/reclamaciones",
+      icon: BookOpenCheck,
+      managerOnly: true,
+    },
     { label: "Equipo", to: "/admin/equipo", icon: Users, managerOnly: true },
     { label: "Seguridad de la cuenta", to: "/admin/seguridad", icon: KeyRound },
   ];
@@ -128,7 +145,9 @@ export function AdminSidebar({ userEmail, onSignOut, mobileOpen = false, onNavig
 
         {userEmail && (
           <div className="px-3 py-1">
-            <span className="block text-[11px] uppercase tracking-wider text-white/40">Conectado como</span>
+            <span className="block text-[11px] uppercase tracking-wider text-white/40">
+              Conectado como
+            </span>
             <p className="text-xs text-white/80 truncate font-mono">{userEmail}</p>
           </div>
         )}

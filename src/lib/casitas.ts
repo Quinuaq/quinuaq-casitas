@@ -37,7 +37,13 @@ export const casitas: Casita[] = [
       "Terraza privada con dos sillones de madera",
       "Chimenea eléctrica y calefacción",
     ],
-    amenities: ["Wi-Fi", "Baño privado con ducha caliente", "Desayuno andino incluido", "Amenities naturales", "Estacionamiento"],
+    amenities: [
+      "Wi-Fi",
+      "Baño privado con ducha caliente",
+      "Desayuno andino incluido",
+      "Amenities naturales",
+      "Estacionamiento",
+    ],
     prices: { weekday: 375, weekend: 390, holiday: 420 },
     extraGuestFee: 0,
     cover: heroValley,
@@ -57,7 +63,13 @@ export const casitas: Casita[] = [
       "Espacio para reuniones familiares",
       "Rodeada de queuñas centenarias",
     ],
-    amenities: ["Wi-Fi", "2 baños privados", "Desayuno andino incluido", "Chimenea", "Estacionamiento"],
+    amenities: [
+      "Wi-Fi",
+      "2 baños privados",
+      "Desayuno andino incluido",
+      "Chimenea",
+      "Estacionamiento",
+    ],
     prices: { weekday: 570, weekend: 600, holiday: 650 },
     extraGuestFee: 0,
     cover: roomImg,
@@ -117,7 +129,13 @@ export const casitas: Casita[] = [
       "Sofá cama adicional",
       "Ventanales dobles",
     ],
-    amenities: ["Wi-Fi", "Baño privado", "Desayuno andino incluido", "Calefacción", "Estacionamiento"],
+    amenities: [
+      "Wi-Fi",
+      "Baño privado",
+      "Desayuno andino incluido",
+      "Calefacción",
+      "Estacionamiento",
+    ],
     prices: { weekday: 300, weekend: 330, holiday: 360 },
     extraGuestFee: 50,
     extraNote: "Si son más de 2 personas, S/50 adicional por persona.",
@@ -229,4 +247,3 @@ export function buildWhatsAppLink(params: {
   ].filter(Boolean);
   return `${WA_URL}?text=${encodeURIComponent(lines.join("\n"))}`;
 }
-

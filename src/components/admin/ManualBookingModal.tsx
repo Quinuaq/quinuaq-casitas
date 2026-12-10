@@ -60,7 +60,10 @@ export function ManualBookingModal({
     getHolidays().then(setHolidays);
   }, [isOpen, initialCasitaId, initialDate]);
 
-  const selectedCasita = useMemo(() => casitas.find((c) => c.id === casitaId) || casitas[0], [casitaId, casitas]);
+  const selectedCasita = useMemo(
+    () => casitas.find((c) => c.id === casitaId) || casitas[0],
+    [casitaId, casitas],
+  );
 
   // No permitir más huéspedes que la capacidad de la casita elegida.
   useEffect(() => {
@@ -118,7 +121,9 @@ export function ManualBookingModal({
             notes: "Adelanto inicial al crear reserva manual",
           });
           if (guestEmail.trim()) {
-            sendConfirmation({ data: { reservationId: reservationCode, kind: "confirmacion" } }).catch(() => {});
+            sendConfirmation({
+              data: { reservationId: reservationCode, kind: "confirmacion" },
+            }).catch(() => {});
           }
         } catch (payErr: any) {
           onSuccess();

@@ -74,7 +74,8 @@ function AdminCalendarioPage() {
             Calendario Maestro
           </h1>
           <p className="text-xs text-[#6B635A] mt-1">
-            Visualiza todas las casitas, gestiona bloqueos y atiende reservas manuales en tiempo real.
+            Visualiza todas las casitas, gestiona bloqueos y atiende reservas manuales en tiempo
+            real.
           </p>
         </div>
 

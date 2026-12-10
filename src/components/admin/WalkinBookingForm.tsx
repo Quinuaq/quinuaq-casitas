@@ -76,13 +76,16 @@ export function WalkinBookingForm({ onSuccess }: { onSuccess: () => void }) {
         <h2 className="font-serif text-2xl text-[#1B1917]">Registrar Walk-in</h2>
       </div>
       <p className="text-xs text-[#6B635A]">
-        Ingresa los datos del huésped que llegó al local. La reserva se marcará como "En Estadía" inmediatamente.
+        Ingresa los datos del huésped que llegó al local. La reserva se marcará como "En Estadía"
+        inmediatamente.
       </p>
 
       <form onSubmit={handleSubmit} className="space-y-4">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs uppercase tracking-wider text-[#6b6358] mb-1">Huésped</label>
+            <label className="block text-xs uppercase tracking-wider text-[#6b6358] mb-1">
+              Huésped
+            </label>
             <input
               type="text"
               required
@@ -92,7 +95,9 @@ export function WalkinBookingForm({ onSuccess }: { onSuccess: () => void }) {
             />
           </div>
           <div>
-            <label className="block text-xs uppercase tracking-wider text-[#6b6358] mb-1">Teléfono</label>
+            <label className="block text-xs uppercase tracking-wider text-[#6b6358] mb-1">
+              Teléfono
+            </label>
             <input
               type="tel"
               required
@@ -105,18 +110,26 @@ export function WalkinBookingForm({ onSuccess }: { onSuccess: () => void }) {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs uppercase tracking-wider text-[#6b6358] mb-1">Casita Asignada</label>
+            <label className="block text-xs uppercase tracking-wider text-[#6b6358] mb-1">
+              Casita Asignada
+            </label>
             <select
               required
               value={form.casitaId}
               onChange={(e) => setForm({ ...form, casitaId: e.target.value })}
               className="w-full bg-[#F7F4EF] border border-[#1B1917]/10 px-3 py-2 text-xs focus:outline-none focus:border-[#9C7A3C]"
             >
-              {casitas.map(c => <option key={c.id} value={c.id}>{c.name}</option>)}
+              {casitas.map((c) => (
+                <option key={c.id} value={c.id}>
+                  {c.name}
+                </option>
+              ))}
             </select>
           </div>
           <div>
-            <label className="block text-xs uppercase tracking-wider text-[#6b6358] mb-1">Cantidad de Personas</label>
+            <label className="block text-xs uppercase tracking-wider text-[#6b6358] mb-1">
+              Cantidad de Personas
+            </label>
             <input
               type="number"
               min={1}
@@ -131,7 +144,9 @@ export function WalkinBookingForm({ onSuccess }: { onSuccess: () => void }) {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           <div>
-            <label className="block text-xs uppercase tracking-wider text-[#6b6358] mb-1">Check-in</label>
+            <label className="block text-xs uppercase tracking-wider text-[#6b6358] mb-1">
+              Check-in
+            </label>
             <input
               type="date"
               required
@@ -141,7 +156,9 @@ export function WalkinBookingForm({ onSuccess }: { onSuccess: () => void }) {
             />
           </div>
           <div>
-            <label className="block text-xs uppercase tracking-wider text-[#6b6358] mb-1">Check-out</label>
+            <label className="block text-xs uppercase tracking-wider text-[#6b6358] mb-1">
+              Check-out
+            </label>
             <input
               type="date"
               required
@@ -151,7 +168,9 @@ export function WalkinBookingForm({ onSuccess }: { onSuccess: () => void }) {
             />
           </div>
           <div>
-            <label className="block text-xs uppercase tracking-wider text-[#6b6358] mb-1">Hora Llegada</label>
+            <label className="block text-xs uppercase tracking-wider text-[#6b6358] mb-1">
+              Hora Llegada
+            </label>
             <input
               type="time"
               value={form.arrivalTime}
@@ -162,7 +181,9 @@ export function WalkinBookingForm({ onSuccess }: { onSuccess: () => void }) {
         </div>
 
         <div>
-          <label className="block text-xs uppercase tracking-wider text-[#6b6358] mb-1">Precio Total Acordado (S/)</label>
+          <label className="block text-xs uppercase tracking-wider text-[#6b6358] mb-1">
+            Precio Total Acordado (S/)
+          </label>
           <input
             type="number"
             required

@@ -18,7 +18,8 @@ export const Route = createFileRoute("/api/ical/$casitaId")({
         }
 
         const canal = new URL(request.url).searchParams.get("canal");
-        const exclude = canal === "airbnb" ? "airbnb_ical" : canal === "booking" ? "booking_ical" : null;
+        const exclude =
+          canal === "airbnb" ? "airbnb_ical" : canal === "booking" ? "booking_ical" : null;
 
         const db = createServerSupabase();
         const { data, error } = await db.rpc("get_ical_events", {

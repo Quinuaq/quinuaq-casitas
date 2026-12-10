@@ -1,6 +1,14 @@
 import { test, expect } from "@playwright/test";
 
-const PUBLIC = ["/", "/casitas", "/casitas/betsy", "/el-lugar", "/contacto", "/libro-de-reclamaciones", "/privacidad"];
+const PUBLIC = [
+  "/",
+  "/casitas",
+  "/casitas/betsy",
+  "/el-lugar",
+  "/contacto",
+  "/libro-de-reclamaciones",
+  "/privacidad",
+];
 
 for (const path of PUBLIC) {
   test(`${path}: carga, un h1, canonical y sin desborde`, async ({ page }) => {
@@ -10,7 +18,9 @@ for (const path of PUBLIC) {
     expect(res?.status()).toBe(200);
     await expect(page.locator("h1")).toHaveCount(1);
     await expect(page.locator('link[rel="canonical"]')).toHaveCount(1);
-    expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(1);
+    expect(
+      await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth),
+    ).toBeLessThanOrEqual(1);
     expect(errors).toEqual([]);
   });
 }

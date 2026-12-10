@@ -1,15 +1,7 @@
 import { useState, useMemo } from "react";
 import { casitas } from "@/lib/casitas";
 import type { Reservation, DateBlock } from "@/types/pms";
-import {
-  ChevronLeft,
-  ChevronRight,
-  Lock,
-  Plus,
-  Trash2,
-  CalendarDays,
-  User,
-} from "lucide-react";
+import { ChevronLeft, ChevronRight, Lock, Plus, Trash2, CalendarDays, User } from "lucide-react";
 import { deleteAdminDateBlock } from "@/lib/supabase-pms";
 import { limaTodayISO } from "@/lib/stay-dates";
 
@@ -43,8 +35,18 @@ export function MasterCalendarGrid({
   const month = currentDate.getMonth();
 
   const monthNames = [
-    "Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio",
-    "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"
+    "Enero",
+    "Febrero",
+    "Marzo",
+    "Abril",
+    "Mayo",
+    "Junio",
+    "Julio",
+    "Agosto",
+    "Septiembre",
+    "Octubre",
+    "Noviembre",
+    "Diciembre",
   ];
   const dayLetters = ["D", "L", "M", "M", "J", "V", "S"];
 
@@ -145,7 +147,11 @@ export function MasterCalendarGrid({
                   <th
                     key={dayNum}
                     className={`p-1.5 text-center min-w-[34px] border-r border-[#1B1917]/5 ${
-                      isToday ? "bg-[#9C7A3C]/15 font-bold text-[#1B1917]" : isWeekend ? "bg-[#EFE9DC]/60" : ""
+                      isToday
+                        ? "bg-[#9C7A3C]/15 font-bold text-[#1B1917]"
+                        : isWeekend
+                          ? "bg-[#EFE9DC]/60"
+                          : ""
                     }`}
                   >
                     <span className="block text-[9px] text-[#6b6358]">{dayLetter}</span>
@@ -161,7 +167,9 @@ export function MasterCalendarGrid({
                 <tr key={casita.id} className="border-b border-[#1B1917]/10 hover:bg-[#FCFAF6]/50">
                   {/* Sticky Casita Header Column */}
                   <td className="p-4 sticky left-0 bg-white z-10 border-r border-[#1B1917]/10 shadow-[2px_0_5px_rgba(0,0,0,0.02)]">
-                    <div className="font-serif text-sm text-[#1B1917] font-medium">{casita.name}</div>
+                    <div className="font-serif text-sm text-[#1B1917] font-medium">
+                      {casita.name}
+                    </div>
                     <span className="text-[10px] text-[#6b6358] block">{casita.capacity}</span>
                   </td>
 
@@ -176,7 +184,7 @@ export function MasterCalendarGrid({
                         r.casita_id === casita.id &&
                         r.status !== "cancelled" &&
                         dateStr >= r.check_in &&
-                        dateStr < r.check_out
+                        dateStr < r.check_out,
                     );
 
                     // Check if there is a manual block on this date
@@ -184,10 +192,10 @@ export function MasterCalendarGrid({
                       (b) =>
                         b.casita_id === casita.id &&
                         dateStr >= b.start_date &&
-                        dateStr <= b.end_date
+                        dateStr <= b.end_date,
                     );
 
-                    let cellBg = isToday ? "bg-[#9C7A3C]/10" : "";
+                    const cellBg = isToday ? "bg-[#9C7A3C]/10" : "";
 
                     return (
                       <td
@@ -208,14 +216,14 @@ export function MasterCalendarGrid({
                               res.source === "airbnb"
                                 ? "bg-sky-600"
                                 : res.source === "booking"
-                                ? "bg-indigo-600"
-                                : res.status === "confirmed"
-                                ? "bg-emerald-700"
-                                : res.status === "checked_in"
-                                ? "bg-blue-700"
-                                : res.status === "checked_out"
-                                ? "bg-gray-500"
-                                : "bg-amber-600"
+                                  ? "bg-indigo-600"
+                                  : res.status === "confirmed"
+                                    ? "bg-emerald-700"
+                                    : res.status === "checked_in"
+                                      ? "bg-blue-700"
+                                      : res.status === "checked_out"
+                                        ? "bg-gray-500"
+                                        : "bg-amber-600"
                             }`}
                           >
                             <span className="font-semibold truncate">{res.guest_name}</span>
@@ -235,8 +243,8 @@ export function MasterCalendarGrid({
                               {block.source.includes("airbnb")
                                 ? "Airbnb"
                                 : block.source.includes("booking")
-                                ? "Booking"
-                                : "Bloqueado"}
+                                  ? "Booking"
+                                  : "Bloqueado"}
                             </span>
                           </div>
                         ) : null}

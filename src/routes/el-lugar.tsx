@@ -31,8 +31,8 @@ function PlacePage() {
           </h1>
         </div>
         <p>
-          En Lorenzayocc, Quinua, nuestras casitas comparten el paisaje de Ayacucho
-          con las terrazas y la cocina del restaurante QuinuaQ.
+          En Lorenzayocc, Quinua, nuestras casitas comparten el paisaje de Ayacucho con las terrazas
+          y la cocina del restaurante QuinuaQ.
         </p>
       </section>
       <figure className="qq-wide-photo qq-wrap">

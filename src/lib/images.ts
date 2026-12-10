@@ -25,11 +25,16 @@ const SETS: Record<string, string> = {
   [hero_valley]: `${hero_valley_640} 640w, ${hero_valley_1280} 1280w, ${hero_valley} 1920w`,
   [quinua]: `${quinua_640} 640w, ${quinua_1280} 1280w, ${quinua} 1600w`,
   [room]: `${room_640} 640w, ${room_1280} 1280w, ${room} 1400w`,
-  "/images/mesa-quinuaq.jpg": "/images/opt/mesa-quinuaq-640.webp 640w, /images/mesa-quinuaq.jpg 1066w",
-  "/images/terraza-quinuaq.jpg": "/images/opt/terraza-quinuaq-640.webp 640w, /images/terraza-quinuaq.jpg 1200w",
-  "/images/escuela-quinuaq.jpg": "/images/opt/escuela-quinuaq-640.webp 640w, /images/opt/escuela-quinuaq-1280.webp 1280w, /images/escuela-quinuaq.jpg 1600w",
-  "/images/paisaje-quinuaq.jpg": "/images/opt/paisaje-quinuaq-640.webp 640w, /images/paisaje-quinuaq.jpg 1080w",
-  "/images/atardecer-quinuaq.jpg": "/images/opt/atardecer-quinuaq-640.webp 640w, /images/opt/atardecer-quinuaq-1280.webp 1280w, /images/atardecer-quinuaq.jpg 2048w",
+  "/images/mesa-quinuaq.jpg":
+    "/images/opt/mesa-quinuaq-640.webp 640w, /images/mesa-quinuaq.jpg 1066w",
+  "/images/terraza-quinuaq.jpg":
+    "/images/opt/terraza-quinuaq-640.webp 640w, /images/terraza-quinuaq.jpg 1200w",
+  "/images/escuela-quinuaq.jpg":
+    "/images/opt/escuela-quinuaq-640.webp 640w, /images/opt/escuela-quinuaq-1280.webp 1280w, /images/escuela-quinuaq.jpg 1600w",
+  "/images/paisaje-quinuaq.jpg":
+    "/images/opt/paisaje-quinuaq-640.webp 640w, /images/paisaje-quinuaq.jpg 1080w",
+  "/images/atardecer-quinuaq.jpg":
+    "/images/opt/atardecer-quinuaq-640.webp 640w, /images/opt/atardecer-quinuaq-1280.webp 1280w, /images/atardecer-quinuaq.jpg 2048w",
 };
 
 /** srcSet para una foto conocida (o undefined si no hay versiones reducidas). */

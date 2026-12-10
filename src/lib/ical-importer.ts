@@ -32,7 +32,8 @@ export function parseICalText(icalText: string): ParsedEvent[] {
 
   for (const chunk of unfolded.split("BEGIN:VEVENT").slice(1)) {
     const block = chunk.split("END:VEVENT")[0];
-    const field = (name: string) => block.match(new RegExp(`^${name}(?:;[^:\\n]*)?:(.*)$`, "m"))?.[1]?.trim();
+    const field = (name: string) =>
+      block.match(new RegExp(`^${name}(?:;[^:\\n]*)?:(.*)$`, "m"))?.[1]?.trim();
 
     if (field("STATUS")?.toUpperCase() === "CANCELLED") continue;
 
@@ -64,7 +65,8 @@ export async function syncOTAFeed(
 ): Promise<SyncResult> {
   const result: SyncResult = { casitaId, source, success: false, count: 0, conflicts: [] };
   try {
-    if (!/^https:\/\//i.test(feedUrl)) throw new Error("La URL del calendario debe empezar por https://");
+    if (!/^https:\/\//i.test(feedUrl))
+      throw new Error("La URL del calendario debe empezar por https://");
 
     const response = await fetch(feedUrl, {
       headers: { "User-Agent": "QuinuaQ-Hospitality-Bot/1.0", Accept: "text/calendar" },
@@ -73,7 +75,8 @@ export async function syncOTAFeed(
     if (!response.ok) throw new Error(`El canal respondió HTTP ${response.status}`);
 
     const text = await response.text();
-    if (!text.includes("BEGIN:VCALENDAR")) throw new Error("La URL no devolvió un calendario iCal válido");
+    if (!text.includes("BEGIN:VCALENDAR"))
+      throw new Error("La URL no devolvió un calendario iCal válido");
 
     const today = limaTodayISO();
     const events = parseICalText(text).filter((ev) => ev.endDate > today);
@@ -131,7 +134,10 @@ export async function syncOTAFeed(
     result.count = events.length;
   } catch (err: any) {
     console.error(`[syncOTAFeed] ${casitaId} ${source}:`, err);
-    result.error = err?.name === "TimeoutError" ? "El canal tardó demasiado en responder" : err?.message || "Error al sincronizar";
+    result.error =
+      err?.name === "TimeoutError"
+        ? "El canal tardó demasiado en responder"
+        : err?.message || "Error al sincronizar";
   }
 
   await db.from("sync_logs").insert({
@@ -150,16 +156,24 @@ export async function syncOTAFeed(
 }
 
 /** Sincroniza Airbnb y Booking de una casita (o de todas si no se indica). */
-export async function syncAllChannels(db: SupabaseClient, casitaId?: string): Promise<SyncResult[]> {
-  let query = db.from("casitas").select("id, airbnb_ical_url, booking_ical_url").eq("is_active", true);
+export async function syncAllChannels(
+  db: SupabaseClient,
+  casitaId?: string,
+): Promise<SyncResult[]> {
+  let query = db
+    .from("casitas")
+    .select("id, airbnb_ical_url, booking_ical_url")
+    .eq("is_active", true);
   if (casitaId) query = query.eq("id", casitaId);
   const { data: casitas, error } = await query;
   if (error) throw new Error(error.message);
 
   const results: SyncResult[] = [];
   for (const c of casitas ?? []) {
-    if (c.airbnb_ical_url) results.push(await syncOTAFeed(db, c.id, c.airbnb_ical_url, "airbnb_ical"));
-    if (c.booking_ical_url) results.push(await syncOTAFeed(db, c.id, c.booking_ical_url, "booking_ical"));
+    if (c.airbnb_ical_url)
+      results.push(await syncOTAFeed(db, c.id, c.airbnb_ical_url, "airbnb_ical"));
+    if (c.booking_ical_url)
+      results.push(await syncOTAFeed(db, c.id, c.booking_ical_url, "booking_ical"));
   }
   return results;
 }

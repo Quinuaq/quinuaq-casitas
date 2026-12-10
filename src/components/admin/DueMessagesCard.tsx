@@ -2,7 +2,12 @@ import { useEffect, useState } from "react";
 import { MessageCircle } from "lucide-react";
 import type { Reservation } from "@/types/pms";
 import { getCasita } from "@/lib/casitas";
-import { buildGuestMessage, guestWhatsAppLink, GUEST_MESSAGE_LABEL, type GuestMessageKind } from "@/lib/guest-messages";
+import {
+  buildGuestMessage,
+  guestWhatsAppLink,
+  GUEST_MESSAGE_LABEL,
+  type GuestMessageKind,
+} from "@/lib/guest-messages";
 import { getDueGuestMessages, logWhatsAppMessage } from "@/lib/supabase-pms";
 
 /**
@@ -36,17 +41,26 @@ export function DueMessagesCard() {
   };
 
   return (
-    <section className="bg-white border border-[#1B1917]/10 p-5 space-y-3" aria-labelledby="due-messages-title">
+    <section
+      className="bg-white border border-[#1B1917]/10 p-5 space-y-3"
+      aria-labelledby="due-messages-title"
+    >
       <h2 id="due-messages-title" className="font-serif text-xl flex items-center gap-2">
         <MessageCircle className="w-5 h-5 text-[#1f7a4d]" /> Mensajes para hoy
       </h2>
       {error && <p className="text-sm text-red-700">{error}</p>}
       <ul className="divide-y divide-[#1B1917]/10">
         {items.map(({ kind, reservation: r }) => (
-          <li key={`${r.id}-${kind}`} className="flex flex-wrap items-center justify-between gap-3 py-2.5 text-sm">
+          <li
+            key={`${r.id}-${kind}`}
+            className="flex flex-wrap items-center justify-between gap-3 py-2.5 text-sm"
+          >
             <div>
               <span className="font-medium">{r.guest_name}</span>
-              <span className="text-[#5f6b63]"> · {GUEST_MESSAGE_LABEL[kind]} · {r.id}</span>
+              <span className="text-[#5f6b63]">
+                {" "}
+                · {GUEST_MESSAGE_LABEL[kind]} · {r.id}
+              </span>
               <span className="block text-xs text-[#5f6b63]">
                 {getCasita(r.casita_id)?.name ?? r.casita_id} · {r.check_in} → {r.check_out}
               </span>
@@ -62,7 +76,8 @@ export function DueMessagesCard() {
         ))}
       </ul>
       <p className="text-xs text-[#5f6b63]">
-        Si configuras el envío de correos, a los huéspedes con correo se les envía automáticamente cada mañana.
+        Si configuras el envío de correos, a los huéspedes con correo se les envía automáticamente
+        cada mañana.
       </p>
     </section>
   );

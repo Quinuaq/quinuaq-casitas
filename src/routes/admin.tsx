@@ -2,7 +2,13 @@ import { createFileRoute, Outlet, useNavigate, useRouterState } from "@tanstack/
 import { useEffect, useState } from "react";
 import { supabase } from "@/lib/supabase-pms";
 import { AdminSidebar } from "@/components/admin/AdminSidebar";
-import { getAdminSession, isCurrentUserAdmin, signOutAdmin, needsMfaCode, getAdminAccountStatus } from "@/lib/auth";
+import {
+  getAdminSession,
+  isCurrentUserAdmin,
+  signOutAdmin,
+  needsMfaCode,
+  getAdminAccountStatus,
+} from "@/lib/auth";
 import { AdminRoleProvider, type AdminRole } from "@/components/admin/AdminRole";
 
 export const Route = createFileRoute("/admin")({
@@ -123,7 +129,17 @@ function AdminLayout() {
             aria-controls="admin-sidebar"
             className="inline-flex items-center gap-2 px-3 py-2 border border-white/20 rounded text-xs uppercase tracking-wider"
           >
-            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M3 6h18M3 12h18M3 18h18" /></svg>
+            <svg
+              aria-hidden="true"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+            >
+              <path d="M3 6h18M3 12h18M3 18h18" />
+            </svg>
             Menú
             {pendingCount > 0 && (
               <span className="px-1.5 rounded-full bg-[#c8361a] text-[11px]">{pendingCount}</span>

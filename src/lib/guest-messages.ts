@@ -79,7 +79,9 @@ export function buildGuestMessage(
         `Dirección: ${BUSINESS.address}`,
         `Ubicación en Google Maps: ${MAPS_URL}`,
         "En las noches hace frío en Quinua: trae abrigo.",
-        balance > 0 ? `Saldo pendiente al llegar: S/ ${balance} (Yape, Plin, transferencia o efectivo).` : "",
+        balance > 0
+          ? `Saldo pendiente al llegar: S/ ${balance} (Yape, Plin, transferencia o efectivo).`
+          : "",
         "",
         "¿A qué hora piensas llegar? Así te recibimos.",
         "",

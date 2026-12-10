@@ -13,18 +13,27 @@ export async function runScheduledTasks(options: { forceMessages?: boolean } = {
   const db = supabaseAdmin as any;
   const summary: Record<string, unknown> = {};
 
-  const { data: expired, error: expErr } = await db.rpc("expire_stale_web_requests", { p_hours: 48 });
+  const { data: expired, error: expErr } = await db.rpc("expire_stale_web_requests", {
+    p_hours: 48,
+  });
   summary.expired = expErr ? `error: ${expErr.message}` : expired;
 
   try {
     const results = await syncAllChannels(db);
-    summary.sync = { ok: results.filter((r) => r.success).length, failed: results.filter((r) => !r.success).length };
+    summary.sync = {
+      ok: results.filter((r) => r.success).length,
+      failed: results.filter((r) => !r.success).length,
+    };
   } catch (err: any) {
     summary.sync = `error: ${err?.message}`;
   }
 
   const limaHour = Number(
-    new Intl.DateTimeFormat("en-US", { timeZone: "America/Lima", hour: "numeric", hour12: false }).format(new Date()),
+    new Intl.DateTimeFormat("en-US", {
+      timeZone: "America/Lima",
+      hour: "numeric",
+      hour12: false,
+    }).format(new Date()),
   );
   if (options.forceMessages || limaHour === 9) {
     const { data: due, error } = await db.rpc("guest_messages_due");
@@ -33,7 +42,10 @@ export async function runScheduledTasks(options: { forceMessages?: boolean } = {
     } else {
       let sent = 0;
       let withoutEmail = 0;
-      for (const item of (due ?? []) as { reservation_id: string; kind: "confirmacion" | "recordatorio" | "resena" }[]) {
+      for (const item of (due ?? []) as {
+        reservation_id: string;
+        kind: "confirmacion" | "recordatorio" | "resena";
+      }[]) {
         const r = await sendGuestEmail(db, item.reservation_id, item.kind);
         if (r.sent) sent++;
         if (r.reason === "sin_correo") withoutEmail++;

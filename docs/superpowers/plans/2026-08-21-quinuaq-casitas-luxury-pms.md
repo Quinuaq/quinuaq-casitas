@@ -11,6 +11,7 @@
 ---
 
 ## Global Constraints
+
 - **Official Phone:** All contact, reservation requests, and WhatsApp links must use `+51 946 393 256` (`51946393256`).
 - **Domain Base:** Restaurant is `https://www.quinuaq.com`, Casitas is `https://casitas.quinuaq.com`.
 - **Styling Palette:** Andean luxury palette (Lino `#F7F4EF`, Piedra Carbón `#1B1917`, Oro Viejo `#9C7A3C`, Terracota `#8C5135`).
@@ -20,7 +21,9 @@
 ## Proposed Tasks
 
 ### Task 1: Supabase Database Schema & Type Definitions
+
 **Files:**
+
 - Create: `supabase/migrations/20260821_pms_schema.sql`
 - Create: `src/types/pms.ts`
 - Modify: `src/lib/casitas.ts`
@@ -38,7 +41,9 @@ git commit -m "feat(pms): define database schema, types and pricing rules"
 ---
 
 ### Task 2: Supabase Server Functions & Availability Logic
+
 **Files:**
+
 - Create: `src/lib/supabase-pms.ts`
 - Modify: `src/lib/reservations.functions.ts`
 
@@ -55,7 +60,9 @@ git commit -m "feat(pms): add availability queries and guest reservation server 
 ---
 
 ### Task 3: Luxury Guest Experience — Dedicated Catalog (`/casitas`)
+
 **Files:**
+
 - Create: `src/routes/casitas.index.tsx`
 - Create: `src/components/casitas/CasitasFilterBar.tsx`
 - Create: `src/components/casitas/CasitaCard.tsx`
@@ -75,7 +82,9 @@ git commit -m "feat(web): implement luxury casitas catalog with filters and pagi
 ---
 
 ### Task 4: Immersive Casita Detail (`/casitas/$id`) with Live Calendar & Booking Engine
+
 **Files:**
+
 - Modify: `src/routes/casitas.$id.tsx`
 - Create: `src/components/casitas/AvailabilityCalendar.tsx`
 
@@ -92,7 +101,9 @@ git commit -m "feat(web): add live calendar and instant booking quotation engine
 ---
 
 ### Task 5: Admin Authentication & Protected Layout (`/admin`)
+
 **Files:**
+
 - Create: `src/routes/admin.tsx`
 - Create: `src/routes/admin.login.tsx`
 - Create: `src/components/admin/AdminSidebar.tsx`
@@ -110,7 +121,9 @@ git commit -m "feat(admin): create admin authentication and layout"
 ---
 
 ### Task 6: Master Gantt Calendar & Date Blocking (`/admin/calendario`)
+
 **Files:**
+
 - Create: `src/routes/admin.calendario.tsx`
 - Create: `src/components/admin/MasterCalendarGrid.tsx`
 - Create: `src/components/admin/BlockDatesModal.tsx`
@@ -129,7 +142,9 @@ git commit -m "feat(admin): implement master Gantt calendar and one-click date b
 ---
 
 ### Task 7: Reservation Management & Payment Audit Ledger (`/admin/reservas` & `/admin/index.tsx`)
+
 **Files:**
+
 - Create: `src/routes/admin.index.tsx`
 - Create: `src/routes/admin.reservas.tsx`
 - Create: `src/components/admin/ReservationDetailModal.tsx`
@@ -149,7 +164,9 @@ git commit -m "feat(admin): implement reservations table, status management and 
 ---
 
 ### Task 8: Bidirectional iCal Synchronization (`/api/ical` & `/admin/canales`)
+
 **Files:**
+
 - Create: `src/routes/api/ical.$id.ts`
 - Create: `src/lib/ical-generator.ts`
 - Create: `src/lib/ical-importer.ts`
@@ -168,6 +185,7 @@ git commit -m "feat(ical): implement bidirectional Airbnb and Booking iCal synch
 ---
 
 ### Task 9: System Verification & Production Build
+
 - [ ] **Step 1: Run TypeScript compiler and Vite build check (`npm run build`)**
 - [ ] **Step 2: Verify all public luxury routes, admin workflows, and iCal endpoints**
 - [ ] **Step 3: Commit and push complete PMS system to GitHub**

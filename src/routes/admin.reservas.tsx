@@ -6,16 +6,7 @@ import { casitas, getCasita } from "@/lib/casitas";
 import type { Reservation, ReservationStatus } from "@/types/pms";
 import { ReservationDetailModal } from "@/components/admin/ReservationDetailModal";
 import { ManualBookingModal } from "@/components/admin/ManualBookingModal";
-import {
-  Receipt,
-  Search,
-  Plus,
-  RefreshCw,
-  Phone,
-  Eye,
-  Filter,
-  CreditCard,
-} from "lucide-react";
+import { Receipt, Search, Plus, RefreshCw, Phone, Eye, Filter, CreditCard } from "lucide-react";
 
 export const Route = createFileRoute("/admin/reservas")({
   head: () => ({
@@ -159,7 +150,10 @@ function AdminReservasPage() {
         </div>
 
         <div className="flex justify-between items-center text-xs text-[#6B635A] pt-2 border-t border-[#1B1917]/5">
-          <span>Mostrando <strong className="text-[#1B1917]">{filteredReservations.length}</strong> reservas</span>
+          <span>
+            Mostrando <strong className="text-[#1B1917]">{filteredReservations.length}</strong>{" "}
+            reservas
+          </span>
           {(searchQuery || statusFilter !== "all" || casitaFilter !== "all") && (
             <button
               onClick={() => {
@@ -235,23 +229,23 @@ function AdminReservasPage() {
                             res.status === "confirmed"
                               ? "bg-emerald-100 text-emerald-800"
                               : res.status === "checked_in"
-                              ? "bg-blue-100 text-blue-800"
-                              : res.status === "checked_out"
-                              ? "bg-gray-100 text-gray-800"
-                              : res.status === "cancelled"
-                              ? "bg-red-100 text-red-800"
-                              : "bg-amber-100 text-amber-800"
+                                ? "bg-blue-100 text-blue-800"
+                                : res.status === "checked_out"
+                                  ? "bg-gray-100 text-gray-800"
+                                  : res.status === "cancelled"
+                                    ? "bg-red-100 text-red-800"
+                                    : "bg-amber-100 text-amber-800"
                           }`}
                         >
                           {res.status === "confirmed"
                             ? "Confirmada"
                             : res.status === "checked_in"
-                            ? "Check-in"
-                            : res.status === "checked_out"
-                            ? "Finalizada"
-                            : res.status === "cancelled"
-                            ? "Cancelada"
-                            : "Pendiente"}
+                              ? "Check-in"
+                              : res.status === "checked_out"
+                                ? "Finalizada"
+                                : res.status === "cancelled"
+                                  ? "Cancelada"
+                                  : "Pendiente"}
                         </span>
                       </td>
                       <td className="p-4 text-right">

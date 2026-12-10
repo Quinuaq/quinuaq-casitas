@@ -3,7 +3,12 @@ import { Link } from "@tanstack/react-router";
 import { getStartingNightlyPrice, WA_URL } from "@/lib/casitas";
 import { useCasitas } from "@/lib/rates";
 import { ArrowIcon } from "@/components/arrow";
-import { getCasitaTag, getGuestsLabel, getKeyAmenities, COVER_IS_REFERENCE } from "@/lib/casita-display";
+import {
+  getCasitaTag,
+  getGuestsLabel,
+  getKeyAmenities,
+  COVER_IS_REFERENCE,
+} from "@/lib/casita-display";
 import { srcSetFor } from "@/lib/images";
 
 type CategoryFilter = "all" | "couples" | "family" | "groups";
@@ -14,7 +19,6 @@ const categories: { id: CategoryFilter; label: string; count: number }[] = [
   { id: "family", label: "En Familia", count: 2 },
   { id: "groups", label: "En Grupo", count: 1 },
 ];
-
 
 export function DiscoverCasitas() {
   const [selectedCategory, setSelectedCategory] = useState<CategoryFilter>("all");
@@ -30,8 +34,8 @@ export function DiscoverCasitas() {
   }, [selectedCategory, casitas]);
 
   return (
-    <section 
-      id="descubre-casitas" 
+    <section
+      id="descubre-casitas"
       className="w-full bg-[#FCFCFA] text-[#1a1919] py-20 lg:py-28 px-6 sm:px-10 lg:px-12 scroll-mt-20"
       aria-labelledby="discover-heading"
     >
@@ -42,8 +46,8 @@ export function DiscoverCasitas() {
             <span className="text-[11px] font-sans font-bold tracking-[0.25em] text-[#BB5A3E] uppercase">
               Alojamiento & Refugio en Quinua
             </span>
-            <h2 
-              id="discover-heading" 
+            <h2
+              id="discover-heading"
               className="text-3xl sm:text-5xl lg:text-6xl font-sans font-extrabold uppercase tracking-tight text-[#1a1919] leading-[1.08]"
             >
               Descubre{" "}
@@ -52,13 +56,18 @@ export function DiscoverCasitas() {
               </span>
             </h2>
             <p className="text-base text-[#59635d] font-sans font-light leading-relaxed">
-              Cada casita está construida con piedra local, madera andina y grandes ventanales 
-              orientados al atardecer sobre el valle de Ayacucho. Encuentra el refugio perfecto para tu estancia.
+              Cada casita está construida con piedra local, madera andina y grandes ventanales
+              orientados al atardecer sobre el valle de Ayacucho. Encuentra el refugio perfecto para
+              tu estancia.
             </p>
           </div>
 
           {/* Category Filter Pills */}
-          <div className="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filtrar por tipo de estancia">
+          <div
+            className="flex flex-wrap items-center gap-2"
+            role="tablist"
+            aria-label="Filtrar por tipo de estancia"
+          >
             {categories.map((cat) => {
               const active = selectedCategory === cat.id;
               return (
@@ -95,7 +104,7 @@ export function DiscoverCasitas() {
                 className="group relative flex flex-col bg-white border border-[#1a1919]/20 hover:border-[#173e32] transition-colors duration-400 overflow-visible"
               >
                 {/* MLP-Style Protruding Ribbon Tag (.b3Tag) */}
-                <div 
+                <div
                   className={`absolute top-3 left-3 z-20 px-3 py-1 text-xs font-sans font-bold uppercase tracking-wider text-white shadow-md ${
                     tag.color === "forest" ? "bg-[#173e32]" : "bg-[#0b625c]"
                   }`}
@@ -125,8 +134,8 @@ export function DiscoverCasitas() {
                 <div className="p-6 pb-4 flex flex-col justify-between flex-grow-0">
                   <div className="flex flex-wrap items-start justify-between gap-x-4 gap-y-2">
                     <h3 className="min-w-0 text-lg sm:text-xl [overflow-wrap:anywhere] font-sans font-extrabold uppercase tracking-tight text-[#1a1919]">
-                      <Link 
-                        to="/casitas/$id" 
+                      <Link
+                        to="/casitas/$id"
                         params={{ id: casita.id }}
                         className="hover:text-[#BB5A3E] transition-colors duration-200"
                       >
@@ -136,7 +145,13 @@ export function DiscoverCasitas() {
 
                     {/* Capacity badge with Icon */}
                     <div className="flex items-center gap-1.5 px-2.5 py-1 bg-[#FAF9F5] border border-[#E5E6DF] text-xs font-sans font-semibold text-[#59635d]">
-                      <svg className="w-3.5 h-3.5 text-[#BB5A3E]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <svg
+                        className="w-3.5 h-3.5 text-[#BB5A3E]"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                      >
                         <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
                         <circle cx="9" cy="7" r="4" />
                         <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
@@ -163,7 +178,10 @@ export function DiscoverCasitas() {
                   {/* 3 Key Amenities with Icons */}
                   <ul className="pt-2 space-y-2 border-t border-[#E5E6DF]/60">
                     {getKeyAmenities(casita).map((amenity) => (
-                      <li key={amenity} className="flex items-center gap-2.5 text-sm text-[#28352f] font-sans">
+                      <li
+                        key={amenity}
+                        className="flex items-center gap-2.5 text-sm text-[#28352f] font-sans"
+                      >
                         <span aria-hidden="true" className="w-1.5 h-1.5 bg-[#BB5A3E] shrink-0" />
                         <span>{amenity}</span>
                       </li>

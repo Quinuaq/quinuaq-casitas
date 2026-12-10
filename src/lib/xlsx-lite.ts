@@ -20,13 +20,16 @@ export interface XlsxSheet {
 const STYLE = { text: 0, header: 1, money: 2, percent: 3, date: 4, number: 0 } as const;
 
 function escapeXml(value: string): string {
-  return value
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    // Caracteres de control no válidos en XML
-    .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, "");
+  return (
+    value
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      // Caracteres de control no válidos en XML
+      // eslint-disable-next-line no-control-regex
+      .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, "")
+  );
 }
 
 function columnName(index: number): string {
@@ -62,7 +65,9 @@ function cellXml(ref: string, cell: XlsxCell, isHeader: boolean): string {
   if (value === null || value === "") return "";
   if (type === "date") {
     const serial = excelDate(String(value));
-    return serial === null ? cellXml(ref, String(value), false) : `<c r="${ref}" s="${STYLE.date}"><v>${serial}</v></c>`;
+    return serial === null
+      ? cellXml(ref, String(value), false)
+      : `<c r="${ref}" s="${STYLE.date}"><v>${serial}</v></c>`;
   }
   if (type === "text") return cellXml(ref, String(value), false);
   const n = Number(value);
@@ -72,12 +77,17 @@ function cellXml(ref: string, cell: XlsxCell, isHeader: boolean): string {
 
 function sheetXml(sheet: XlsxSheet): string {
   const cols = sheet.columns
-    .map((c, i) => `<col min="${i + 1}" max="${i + 1}" width="${c.width ?? Math.max(10, c.header.length + 2)}" customWidth="1"/>`)
+    .map(
+      (c, i) =>
+        `<col min="${i + 1}" max="${i + 1}" width="${c.width ?? Math.max(10, c.header.length + 2)}" customWidth="1"/>`,
+    )
     .join("");
   const allRows = [sheet.columns.map((c) => c.header) as XlsxCell[], ...sheet.rows];
   const rowsXml = allRows
     .map((row, r) => {
-      const cells = row.map((cell, c) => cellXml(`${columnName(c)}${r + 1}`, cell, r === 0)).join("");
+      const cells = row
+        .map((cell, c) => cellXml(`${columnName(c)}${r + 1}`, cell, r === 0))
+        .join("");
       return `<row r="${r + 1}">${cells}</row>`;
     })
     .join("");
@@ -187,7 +197,9 @@ function zip(files: { name: string; data: Uint8Array }[]): Uint8Array {
 /** Crea el archivo .xlsx en memoria. */
 export function buildXlsx(sheets: XlsxSheet[]): Uint8Array {
   const enc = new TextEncoder();
-  const safeNames = sheets.map((s, i) => (s.name.replace(/[\\/?*[\]:]/g, " ").slice(0, 31) || `Hoja ${i + 1}`));
+  const safeNames = sheets.map(
+    (s, i) => s.name.replace(/[\\/?*[\]:]/g, " ").slice(0, 31) || `Hoja ${i + 1}`,
+  );
 
   const files = [
     {
@@ -200,7 +212,10 @@ export function buildXlsx(sheets: XlsxSheet[]): Uint8Array {
           `<Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>` +
           `<Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>` +
           sheets
-            .map((_, i) => `<Override PartName="/xl/worksheets/sheet${i + 1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`)
+            .map(
+              (_, i) =>
+                `<Override PartName="/xl/worksheets/sheet${i + 1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`,
+            )
             .join("") +
           `</Types>`,
       ),
@@ -229,14 +244,20 @@ export function buildXlsx(sheets: XlsxSheet[]): Uint8Array {
         `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>` +
           `<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">` +
           sheets
-            .map((_, i) => `<Relationship Id="rId${i + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet${i + 1}.xml"/>`)
+            .map(
+              (_, i) =>
+                `<Relationship Id="rId${i + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet${i + 1}.xml"/>`,
+            )
             .join("") +
           `<Relationship Id="rId${sheets.length + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/>` +
           `</Relationships>`,
       ),
     },
     { name: "xl/styles.xml", data: enc.encode(STYLES_XML) },
-    ...sheets.map((s, i) => ({ name: `xl/worksheets/sheet${i + 1}.xml`, data: enc.encode(sheetXml(s)) })),
+    ...sheets.map((s, i) => ({
+      name: `xl/worksheets/sheet${i + 1}.xml`,
+      data: enc.encode(sheetXml(s)),
+    })),
   ];
   return zip(files);
 }
@@ -244,7 +265,9 @@ export function buildXlsx(sheets: XlsxSheet[]): Uint8Array {
 /** Descarga el libro en el navegador. */
 export function downloadXlsx(filename: string, sheets: XlsxSheet[]) {
   const bytes = buildXlsx(sheets);
-  const blob = new Blob([bytes as Uint8Array<ArrayBuffer>], { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" });
+  const blob = new Blob([bytes as Uint8Array<ArrayBuffer>], {
+    type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  });
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;

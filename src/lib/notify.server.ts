@@ -6,7 +6,11 @@
  *   - Webhook:   NOTIFY_WEBHOOK_URL (recibe JSON; útil para Make, Zapier o n8n)
  * Un fallo en el aviso nunca bloquea la reserva del huésped.
  */
-export async function notifyTeam(subject: string, lines: string[], payload: Record<string, unknown>) {
+export async function notifyTeam(
+  subject: string,
+  lines: string[],
+  payload: Record<string, unknown>,
+) {
   const text = [subject, "", ...lines].join("\n");
   const tasks: Promise<unknown>[] = [];
 
@@ -51,7 +55,9 @@ export async function notifyTeam(subject: string, lines: string[], payload: Reco
   }
 
   const results = await Promise.allSettled(
-    tasks.map((t) => Promise.race([t, new Promise((_, rej) => setTimeout(() => rej(new Error("timeout")), 8000))])),
+    tasks.map((t) =>
+      Promise.race([t, new Promise((_, rej) => setTimeout(() => rej(new Error("timeout")), 8000))]),
+    ),
   );
   results.forEach((r) => r.status === "rejected" && console.error("[notifyTeam]", r.reason));
 }

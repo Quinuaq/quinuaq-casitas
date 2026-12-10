@@ -62,7 +62,9 @@ function CasitasCatalogPage() {
   const casitas = useCasitas();
 
   // Disponibilidad real y precio total para las fechas elegidas (sin datos de huéspedes).
-  const datesValid = Boolean(filters.checkIn && filters.checkOut && filters.checkOut > filters.checkIn);
+  const datesValid = Boolean(
+    filters.checkIn && filters.checkOut && filters.checkOut > filters.checkIn,
+  );
   const [availability, setAvailability] = useState<Map<string, CasitaAvailability> | null>(null);
   const [availabilityState, setAvailabilityState] = useState<"idle" | "loading" | "error">("idle");
   useEffect(() => {
@@ -96,33 +98,38 @@ function CasitasCatalogPage() {
   }, [casitas]);
 
   const filteredCasitas = useMemo(() => {
-    return casitas.filter((casita) => {
-      // Category filter
-      if (filters.category === "couples" && casita.maxGuests > 2) return false;
-      if (filters.category === "family" && (casita.maxGuests < 3 || casita.maxGuests > 4))
-        return false;
-      if (filters.category === "groups" && casita.maxGuests < 5) return false;
+    return casitas
+      .filter((casita) => {
+        // Category filter
+        if (filters.category === "couples" && casita.maxGuests > 2) return false;
+        if (filters.category === "family" && (casita.maxGuests < 3 || casita.maxGuests > 4))
+          return false;
+        if (filters.category === "groups" && casita.maxGuests < 5) return false;
 
-      // Guests count filter
-      if (casita.maxGuests < filters.guests) return false;
+        // Guests count filter
+        if (casita.maxGuests < filters.guests) return false;
 
-      // Max price filter
-      if (getStartingNightlyPrice(casita, filters.guests) > filters.maxPrice) return false;
+        // Max price filter
+        if (getStartingNightlyPrice(casita, filters.guests) > filters.maxPrice) return false;
 
-      // Amenities filter
-      if (filters.selectedAmenities.length > 0) {
-        const hasAll = filters.selectedAmenities.every((req) =>
-          casita.amenities.some((a) => a.toLowerCase().includes(req.toLowerCase())),
+        // Amenities filter
+        if (filters.selectedAmenities.length > 0) {
+          const hasAll = filters.selectedAmenities.every((req) =>
+            casita.amenities.some((a) => a.toLowerCase().includes(req.toLowerCase())),
+          );
+          if (!hasAll) return false;
+        }
+
+        return true;
+      })
+      .sort((a, b) => {
+        // Con fechas, primero las casitas libres.
+        if (!availability) return 0;
+        return (
+          Number(Boolean(availability.get(b.id)?.available)) -
+          Number(Boolean(availability.get(a.id)?.available))
         );
-        if (!hasAll) return false;
-      }
-
-      return true;
-    }).sort((a, b) => {
-      // Con fechas, primero las casitas libres.
-      if (!availability) return 0;
-      return Number(Boolean(availability.get(b.id)?.available)) - Number(Boolean(availability.get(a.id)?.available));
-    });
+      });
   }, [filters, casitas, availability]);
 
   const freeCount = availability
@@ -144,9 +151,7 @@ function CasitasCatalogPage() {
           {/* Header Banner */}
           <div className="qq-catalog-heading">
             <div>
-              <h1>
-                Elige tu estancia.
-              </h1>
+              <h1>Elige tu estancia.</h1>
             </div>
             <p>
               Una escapada para dos, unos días en familia o tiempo entre amigos. Compara nuestras
@@ -194,7 +199,11 @@ function CasitasCatalogPage() {
               {filteredCasitas.length === 1 ? "opción que coincide" : "opciones que coinciden"} con
               tus preferencias
             </p>
-            <p>{availability ? "Precio total de tu estancia" : "Tarifas base por noche · Sujetas a fecha"}</p>
+            <p>
+              {availability
+                ? "Precio total de tu estancia"
+                : "Tarifas base por noche · Sujetas a fecha"}
+            </p>
           </div>
 
           {/* Casitas Grid */}

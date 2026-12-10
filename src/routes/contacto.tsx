@@ -26,13 +26,12 @@ function ContactPage() {
         <div>
           <h1>
             Ubicación
-            <br />
-            y contacto
+            <br />y contacto
           </h1>
         </div>
         <p>
-          Encuéntranos en Lorenzayocc, Quinua. Consulta tus fechas, disponibilidad y
-          detalles de tu alojamiento con nuestro equipo.
+          Encuéntranos en Lorenzayocc, Quinua. Consulta tus fechas, disponibilidad y detalles de tu
+          alojamiento con nuestro equipo.
         </p>
       </section>
       <section className="qq-contact-layout qq-wrap">
@@ -62,7 +61,12 @@ function ContactPage() {
           rel="noreferrer"
           aria-label="Abrir la ubicación de QuinuaQ en Google Maps"
         >
-          <img src="/images/atardecer-quinuaq.jpg" srcSet={srcSetFor("/images/atardecer-quinuaq.jpg")} sizes="(max-width: 768px) 100vw, 50vw" alt="El paisaje de QuinuaQ al atardecer" />
+          <img
+            src="/images/atardecer-quinuaq.jpg"
+            srcSet={srcSetFor("/images/atardecer-quinuaq.jpg")}
+            sizes="(max-width: 768px) 100vw, 50vw"
+            alt="El paisaje de QuinuaQ al atardecer"
+          />
           <span>
             Ver ubicación en Google Maps <ArrowIcon />
           </span>
@@ -85,7 +89,9 @@ function ContactPage() {
               Elige una casita y envía tu solicitud con tus fechas. El equipo confirmará
               disponibilidad, tarifa y condiciones de pago antes de formalizar la reserva.
             </p>
-            <Link to="/casitas">Ver las casitas <ArrowIcon /></Link>
+            <Link to="/casitas">
+              Ver las casitas <ArrowIcon />
+            </Link>
           </details>
           <details>
             <summary>

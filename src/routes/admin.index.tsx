@@ -60,12 +60,12 @@ function AdminDashboardPage() {
   // Computed Metrics
   const checkInsToday = useMemo(
     () => reservations.filter((r) => r.check_in === todayStr && r.status !== "cancelled"),
-    [reservations, todayStr]
+    [reservations, todayStr],
   );
 
   const checkOutsToday = useMemo(
     () => reservations.filter((r) => r.check_out === todayStr && r.status !== "cancelled"),
-    [reservations, todayStr]
+    [reservations, todayStr],
   );
 
   const stayingToday = useMemo(
@@ -74,14 +74,14 @@ function AdminDashboardPage() {
         (r) =>
           r.check_in <= todayStr &&
           r.check_out > todayStr &&
-          (r.status === "confirmed" || r.status === "checked_in")
+          (r.status === "confirmed" || r.status === "checked_in"),
       ),
-    [reservations, todayStr]
+    [reservations, todayStr],
   );
 
   const pendingConfirmation = useMemo(
     () => reservations.filter((r) => r.status === "pending"),
-    [reservations]
+    [reservations],
   );
 
   // Cobrado este mes según la fecha de cada pago (los reembolsos restan).
@@ -134,9 +134,7 @@ function AdminDashboardPage() {
             <span className="text-xs uppercase tracking-[0.2em]">Ocupación Hoy</span>
             <CalendarCheck className="w-5 h-5 text-[#7a5d26]" />
           </div>
-          <div className="font-serif text-4xl text-[#1B1917] font-medium">
-            {occupancyRate}%
-          </div>
+          <div className="font-serif text-4xl text-[#1B1917] font-medium">{occupancyRate}%</div>
           <p className="text-xs text-[#6B635A]">
             {stayingToday.length} de {casitas.length} casitas ocupadas
           </p>
@@ -205,9 +203,15 @@ function AdminDashboardPage() {
                   </div>
                   <h4 className="font-serif text-lg text-[#1B1917]">{res.guest_name}</h4>
                   <div className="text-xs text-[#6B635A] space-y-1">
-                    <p>Casita: <strong>{c?.name || res.casita_id}</strong></p>
-                    <p>Fechas: {res.check_in} al {res.check_out}</p>
-                    <p>Total: <strong>S/ {res.total_price}</strong></p>
+                    <p>
+                      Casita: <strong>{c?.name || res.casita_id}</strong>
+                    </p>
+                    <p>
+                      Fechas: {res.check_in} al {res.check_out}
+                    </p>
+                    <p>
+                      Total: <strong>S/ {res.total_price}</strong>
+                    </p>
                   </div>
                 </div>
               );
@@ -287,9 +291,7 @@ function AdminDashboardPage() {
                       <h4 className="font-serif text-base text-[#1B1917] font-medium">
                         {res.guest_name}
                       </h4>
-                      <span className="text-xs text-[#6B635A] block">
-                        {c?.name} · Salida hoy
-                      </span>
+                      <span className="text-xs text-[#6B635A] block">{c?.name} · Salida hoy</span>
                     </div>
                     <div className="text-right">
                       <span className="text-xs font-mono text-[#8C5135]">

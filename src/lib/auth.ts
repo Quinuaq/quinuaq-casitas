@@ -49,8 +49,12 @@ export async function verifyMfaCode(code: string): Promise<void> {
   if (error) throw new Error(error.message);
   const totp = factors.totp.find((f) => f.status === "verified");
   if (!totp) throw new Error("Esta cuenta no tiene la verificación en dos pasos activada.");
-  const { error: verifyErr } = await supabase.auth.mfa.challengeAndVerify({ factorId: totp.id, code: code.trim() });
-  if (verifyErr) throw new Error("Código incorrecto o vencido. Inténtalo con el código actual de tu app.");
+  const { error: verifyErr } = await supabase.auth.mfa.challengeAndVerify({
+    factorId: totp.id,
+    code: code.trim(),
+  });
+  if (verifyErr)
+    throw new Error("Código incorrecto o vencido. Inténtalo con el código actual de tu app.");
 }
 
 export async function listMfaFactors() {
@@ -77,7 +81,8 @@ export async function startMfaEnrollment() {
 /** Paso 2 de la activación: confirma con el primer código de la app. */
 export async function confirmMfaEnrollment(factorId: string, code: string): Promise<void> {
   const { error } = await supabase.auth.mfa.challengeAndVerify({ factorId, code: code.trim() });
-  if (error) throw new Error("El código no coincide. Revisa la hora de tu teléfono e inténtalo otra vez.");
+  if (error)
+    throw new Error("El código no coincide. Revisa la hora de tu teléfono e inténtalo otra vez.");
 }
 
 export async function removeMfaFactor(factorId: string): Promise<void> {

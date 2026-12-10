@@ -11,12 +11,17 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Casitas QuinuaQ | Refugio de Montaña & Alojamiento en Quinua, Ayacucho" },
-      { 
-        name: "description", 
-        content: "Casitas de campo y habitaciones independientes en Lorenzayocc, Quinua, Ayacucho. Chimeneas a leña, vistas al valle, alta cocina ayacuchana y el proyecto social de Mama Alice." 
+      {
+        name: "description",
+        content:
+          "Casitas de campo y habitaciones independientes en Lorenzayocc, Quinua, Ayacucho. Chimeneas a leña, vistas al valle, alta cocina ayacuchana y el proyecto social de Mama Alice.",
       },
       { property: "og:title", content: "Casitas QuinuaQ | Refugio de Montaña en Quinua, Ayacucho" },
-      { property: "og:description", content: "Alojamiento boutique de campo, chimenea a leña, cocina de tres tenedores y vistas panorámicas a los Andes." },
+      {
+        property: "og:description",
+        content:
+          "Alojamiento boutique de campo, chimenea a leña, cocina de tres tenedores y vistas panorámicas a los Andes.",
+      },
     ],
     links: [{ rel: "canonical", href: `${SITE_URL}/` }],
     scripts: [
@@ -35,7 +40,7 @@ export const Route = createFileRoute("/")({
           checkoutTime: "12:00",
           address: {
             "@type": "PostalAddress",
-            streetAddress: "Lorenzayocc s/n",
+            streetAddress: "Jr. 9 de Diciembre s/n, Lorenzayocc",
             addressLocality: "Quinua",
             addressRegion: "Ayacucho",
             addressCountry: "PE",

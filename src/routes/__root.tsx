@@ -18,7 +18,13 @@ function ErrorShell({ title, children }: { title: string; children: ReactNode })
   return (
     <div className="qq-public min-h-screen flex items-center justify-center bg-[#FAF9F5] px-6 text-[#1a1919]">
       <div className="max-w-md text-center space-y-5">
-        <img src="/logo-casitas.png" alt="QuinuaQ Casitas" width={120} height={60} className="mx-auto h-auto w-28" />
+        <img
+          src="/logo-casitas.png"
+          alt="QuinuaQ Casitas"
+          width={120}
+          height={60}
+          className="mx-auto h-auto w-28"
+        />
         <h1 className="font-serif text-4xl">{title}</h1>
         {children}
       </div>
@@ -33,8 +39,12 @@ function NotFoundComponent() {
         Es posible que el enlace haya cambiado. Puedes volver al inicio o ver todas las casitas.
       </p>
       <div className="flex flex-wrap justify-center gap-3">
-        <Link to="/" className="qq-button">Ir al inicio</Link>
-        <Link to="/casitas" className="qq-button qq-button-secondary">Ver las casitas</Link>
+        <Link to="/" className="qq-button">
+          Ir al inicio
+        </Link>
+        <Link to="/casitas" className="qq-button qq-button-secondary">
+          Ver las casitas
+        </Link>
       </div>
     </ErrorShell>
   );
@@ -50,8 +60,8 @@ function ErrorComponent({ error, reset }: { error: unknown; reset: () => void })
   return (
     <ErrorShell title="No pudimos cargar esta página">
       <p className="text-base text-[#59635d]">
-        Algo falló de nuestro lado. Intenta de nuevo; si el problema sigue, escríbenos por WhatsApp al
-        +51 946 393 256.
+        Algo falló de nuestro lado. Intenta de nuevo; si el problema sigue, escríbenos por WhatsApp
+        al +51 946 393 256.
       </p>
       <div className="flex flex-wrap justify-center gap-3">
         <button
@@ -64,7 +74,9 @@ function ErrorComponent({ error, reset }: { error: unknown; reset: () => void })
         >
           Intentar de nuevo
         </button>
-        <a href="/" className="qq-button qq-button-secondary">Ir al inicio</a>
+        <a href="/" className="qq-button qq-button-secondary">
+          Ir al inicio
+        </a>
       </div>
     </ErrorShell>
   );

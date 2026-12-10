@@ -39,6 +39,7 @@ manuales hacen falta para activarlo en producción.
 ## Qué cambió
 
 ### Base de datos (migración)
+
 - Solo los usuarios de `admin_users` leen o modifican reservas, pagos, bloqueos, logs y
   las URLs privadas de iCal. El público ya no puede leer datos de huéspedes.
 - La web pública usa tres funciones: `get_occupied_dates` (solo fechas),
@@ -55,11 +56,13 @@ manuales hacen falta para activarlo en producción.
 - Se quitó el BOM invisible que hacía fallar `20260821_pms_schema.sql`.
 
 ### Convención de fechas
+
 - `reservations.check_out`: día de salida (exclusivo).
 - `date_blocks.end_date`: última noche bloqueada (inclusivo). El panel lo muestra como
   "Hasta (noche incluida)" y la web pública ahora respeta esa última noche.
 
 ### Panel
+
 - `/admin` exige sesión de un administrador; si no, redirige al login.
 - Las reservas web, manuales y walk-in muestran el error real si fallan (antes se perdían
   en silencio).
@@ -70,6 +73,7 @@ manuales hacen falta para activarlo en producción.
   posible overbooking.
 
 ## Pendiente (no cubierto aquí)
+
 - Los precios siguen escritos en `src/lib/casitas.ts` para mostrarlos en la web; el precio
   que se cobra sale de la tabla `casitas`. Si cambias una tarifa, cámbiala en ambos sitios.
 - Las solicitudes web "pendientes" bloquean las fechas hasta que alguien las cancele.

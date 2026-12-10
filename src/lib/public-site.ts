@@ -8,16 +8,12 @@ export const MAPS_URL =
 /** Dominio público, para enlaces absolutos (redes sociales, sitemap, datos estructurados). */
 export const SITE_URL = "https://casitas.quinuaq.com";
 
-/**
- * Datos legales del negocio. COMPLETAR con los datos reales de SUNAT:
- * mientras `ruc` o `legalName` estén vacíos, la web no los muestra
- * (antes aparecía un RUC de ejemplo, 20601234567).
- */
+/** Datos legales oficiales verificados en SUNAT (QUINUAQ S.A.C., activo y habido). */
 export const BUSINESS = {
   tradeName: "QuinuaQ Casitas",
-  legalName: "", // Razón social, p. ej. "Asociación ... S.A.C."
-  ruc: "", // 11 dígitos
-  address: "Lorenzayocc s/n, Distrito de Quinua, Huamanga, Ayacucho, Perú",
+  legalName: "QUINUAQ S.A.C.",
+  ruc: "20604003734",
+  address: "Jr. 9 de Diciembre s/n, Lorenzayocc, Quinua, Huamanga, Ayacucho, Perú",
   email: "info.quinuaq@gmail.com",
   phone: "+51 946 393 256",
 };

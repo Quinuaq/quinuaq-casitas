@@ -13,8 +13,8 @@ function Brand({ light = false }: { light?: boolean }) {
       aria-label="QuinuaQ, inicio"
     >
       <span className="qq-brand-image">
-        <img 
-          src="/logo-casitas.png" 
+        <img
+          src="/logo-casitas.png"
           alt="QuinuaQ"
           style={{
             filter: light ? "brightness(0) invert(1)" : "none",
@@ -95,7 +95,7 @@ export function SiteNav({ variant = "solid" }: { variant?: "overlay" | "solid" }
       <a className="qq-skip" href="#contenido">
         Saltar al contenido
       </a>
-      <header 
+      <header
         className={`qq-header ${
           isOverlay ? `qq-header-overlay ${isScrolled ? "qq-header-scrolled" : ""}` : ""
         }`}
@@ -169,7 +169,10 @@ export function SiteNav({ variant = "solid" }: { variant?: "overlay" | "solid" }
 
 export function SiteFooter() {
   return (
-    <footer className="qq-luxury-footer bg-[#08140E] text-[#FBF8F1] border-t border-white/10" aria-label="Pie de página">
+    <footer
+      className="qq-luxury-footer bg-[#08140E] text-[#FBF8F1] border-t border-white/10"
+      aria-label="Pie de página"
+    >
       {/* Main Multi-Column Footer Grid */}
       <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 py-16 sm:py-20">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 sm:gap-12 lg:gap-12 items-start">
@@ -177,7 +180,7 @@ export function SiteFooter() {
           <div className="lg:col-span-4 space-y-5">
             <Brand light={true} />
             <p className="text-sm font-sans font-light text-white/70 leading-relaxed max-w-sm">
-              Refugio de montaña & cocina ayacuchana en Lorenzayocc, Quinua. Espacios de silencio, 
+              Refugio de montaña & cocina ayacuchana en Lorenzayocc, Quinua. Espacios de silencio,
               chimeneas a leña y hospitalidad formativa con propósito social.
             </p>
 
@@ -204,22 +207,38 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
-                <Link to="/casitas/$id" params={{ id: "betsy" }} className="hover:text-white transition-colors">
+                <Link
+                  to="/casitas/$id"
+                  params={{ id: "betsy" }}
+                  className="hover:text-white transition-colors"
+                >
                   Casita Betsy · Parejas
                 </Link>
               </li>
               <li>
-                <Link to="/casitas/$id" params={{ id: "kallen-4" }} className="hover:text-white transition-colors">
+                <Link
+                  to="/casitas/$id"
+                  params={{ id: "kallen-4" }}
+                  className="hover:text-white transition-colors"
+                >
                   Casita Kallen · Familiar
                 </Link>
               </li>
               <li>
-                <Link to="/casitas/$id" params={{ id: "duplex" }} className="hover:text-white transition-colors">
+                <Link
+                  to="/casitas/$id"
+                  params={{ id: "duplex" }}
+                  className="hover:text-white transition-colors"
+                >
                   Habitación Dúplex · Grupos
                 </Link>
               </li>
               <li>
-                <Link to="/casitas/$id" params={{ id: "matrimonial" }} className="hover:text-white transition-colors">
+                <Link
+                  to="/casitas/$id"
+                  params={{ id: "matrimonial" }}
+                  className="hover:text-white transition-colors"
+                >
                   Habitación Matrimonial
                 </Link>
               </li>
@@ -238,16 +257,19 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
-                <a href={RESTAURANT_URL} className="hover:text-white transition-colors inline-flex items-center gap-1.5">
+                <a
+                  href={RESTAURANT_URL}
+                  className="hover:text-white transition-colors inline-flex items-center gap-1.5"
+                >
                   <span>Cocina 3 Tenedores</span>
                   <ArrowIcon />
                 </a>
               </li>
               <li>
-                <a 
-                  href="https://mamaalice.org/" 
-                  target="_blank" 
-                  rel="noreferrer" 
+                <a
+                  href="https://mamaalice.org/"
+                  target="_blank"
+                  rel="noreferrer"
                   className="hover:text-white transition-colors inline-flex items-center gap-1.5 text-[#E2B94E]/90 hover:text-[#E2B94E]"
                 >
                   <span>Mama Alice</span>
@@ -269,15 +291,23 @@ export function SiteFooter() {
             </h2>
             <div className="space-y-3 text-sm font-sans text-white/70">
               <p className="leading-relaxed">
-                Lorenzayocc s/n, Distrito de Quinua, Huamanga, Ayacucho · Perú.
+                Jr. 9 de Diciembre s/n, Lorenzayocc, Quinua, Huamanga, Ayacucho · Perú.
               </p>
               <p>
-                <a href={WA_URL} target="_blank" rel="noreferrer" className="text-white hover:text-[#E2B94E] transition-colors font-medium">
+                <a
+                  href={WA_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-white hover:text-[#E2B94E] transition-colors font-medium"
+                >
                   WhatsApp: +51 946 393 256
                 </a>
               </p>
               <p>
-                <a href="mailto:info.quinuaq@gmail.com" className="text-white/80 hover:text-white transition-colors">
+                <a
+                  href="mailto:info.quinuaq@gmail.com"
+                  className="text-white/80 hover:text-white transition-colors"
+                >
                   info.quinuaq@gmail.com
                 </a>
               </p>
@@ -294,7 +324,8 @@ export function SiteFooter() {
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-xs font-sans text-white/55">
           <div>
             <p>
-              © {new Date().getFullYear()} {BUSINESS.legalName || BUSINESS.tradeName} · Todos los derechos reservados
+              © {new Date().getFullYear()} {BUSINESS.legalName || BUSINESS.tradeName} · Todos los
+              derechos reservados
               {BUSINESS.ruc ? ` · RUC ${BUSINESS.ruc}` : ""}
             </p>
           </div>
@@ -302,18 +333,31 @@ export function SiteFooter() {
           <div className="flex flex-wrap items-center gap-6">
             <span>
               Alianza con{" "}
-              <a 
-                href="https://mamaalice.org/" 
-                target="_blank" 
-                rel="noreferrer" 
+              <a
+                href="https://mamaalice.org/"
+                target="_blank"
+                rel="noreferrer"
                 className="text-[#E2B94E] hover:underline underline-offset-4"
               >
                 Mama Alice
               </a>
             </span>
             <span className="text-white/20">|</span>
-            <Link to="/libro-de-reclamaciones" className="hover:text-white transition-colors inline-flex items-center gap-1.5">
-              <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M4 4h12l4 4v12H4z M8 11h8 M8 15h6" /></svg>
+            <Link
+              to="/libro-de-reclamaciones"
+              className="hover:text-white transition-colors inline-flex items-center gap-1.5"
+            >
+              <svg
+                aria-hidden="true"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+              >
+                <path d="M4 4h12l4 4v12H4z M8 11h8 M8 15h6" />
+              </svg>
               <span>Libro de Reclamaciones</span>
             </Link>
             <span className="text-white/20">|</span>

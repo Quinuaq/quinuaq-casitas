@@ -18,12 +18,15 @@ export function PaymentRecordModal({
   onSuccess,
   reservation,
 }: PaymentRecordModalProps) {
-  const balanceDue = Math.max(0, Number(reservation.total_price) - Number(reservation.paid_amount || 0));
+  const balanceDue = Math.max(
+    0,
+    Number(reservation.total_price) - Number(reservation.paid_amount || 0),
+  );
   const suggestedAmount = balanceDue > 0 ? balanceDue : 0;
 
   const [amount, setAmount] = useState<number>(suggestedAmount);
   const [paymentType, setPaymentType] = useState<PaymentType>(
-    Number(reservation.paid_amount) > 0 ? "saldo_checkin" : "adelanto_50"
+    Number(reservation.paid_amount) > 0 ? "saldo_checkin" : "adelanto_50",
   );
   const [paymentMethod, setPaymentMethod] = useState<PaymentMethod>("yape");
   const [transactionRef, setTransactionRef] = useState("");
@@ -68,7 +71,9 @@ export function PaymentRecordModal({
       // El primer pago confirma la reserva: correo automático al huésped (si tiene correo
       // y el envío está configurado). No bloquea ni muestra error si no se puede.
       if (reservation.status === "pending" && paymentType !== "reembolso") {
-        sendConfirmation({ data: { reservationId: reservation.id, kind: "confirmacion" } }).catch(() => {});
+        sendConfirmation({ data: { reservationId: reservation.id, kind: "confirmacion" } }).catch(
+          () => {},
+        );
       }
 
       setLoading(false);
@@ -98,7 +103,8 @@ export function PaymentRecordModal({
           <div>
             <h3 className="font-serif text-2xl text-[#1B1917]">Registrar Pago / Abono</h3>
             <p className="text-xs text-[#6B635A]">
-              Reserva: <strong className="text-[#1B1917]">{reservation.id}</strong> — {reservation.guest_name}
+              Reserva: <strong className="text-[#1B1917]">{reservation.id}</strong> —{" "}
+              {reservation.guest_name}
             </p>
           </div>
         </div>

@@ -21,7 +21,10 @@ export function StayInvitation() {
       <div className="qq-wrap">
         <div>
           <h2>Planea tu estancia</h2>
-          <p>Elige tu alojamiento y tus fechas. Si necesitas ayuda, nuestro equipo puede orientarte por WhatsApp.</p>
+          <p>
+            Elige tu alojamiento y tus fechas. Si necesitas ayuda, nuestro equipo puede orientarte
+            por WhatsApp.
+          </p>
         </div>
         <div className="qq-actions">
           <Link to="/casitas" className="qq-button">

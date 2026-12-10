@@ -1,5 +1,11 @@
 /** Aviso visible cuando una carga de datos del panel falla (antes fallaba en silencio). */
-export function AdminLoadError({ message, onRetry }: { message: string | null; onRetry?: () => void }) {
+export function AdminLoadError({
+  message,
+  onRetry,
+}: {
+  message: string | null;
+  onRetry?: () => void;
+}) {
   if (!message) return null;
   return (
     <div

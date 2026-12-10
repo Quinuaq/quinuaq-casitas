@@ -24,7 +24,12 @@ type ChannelConfig = {
   statusKind: "ok" | "warning" | "error" | "";
 };
 
-const EMPTY_CONFIG: ChannelConfig = { airbnb_url: "", booking_url: "", statusMessage: "", statusKind: "" };
+const EMPTY_CONFIG: ChannelConfig = {
+  airbnb_url: "",
+  booking_url: "",
+  statusMessage: "",
+  statusKind: "",
+};
 
 function formatSyncTime(iso: string) {
   return new Date(iso).toLocaleString("es-PE", {
@@ -44,7 +49,8 @@ function AdminCanalesPage() {
   const [syncingId, setSyncingId] = useState<string | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
 
-  const baseUrl = typeof window !== "undefined" ? window.location.origin : "https://casitas.quinuaq.com";
+  const baseUrl =
+    typeof window !== "undefined" ? window.location.origin : "https://casitas.quinuaq.com";
 
   const load = useCallback(async () => {
     setLoadError(null);
@@ -77,7 +83,11 @@ function AdminCanalesPage() {
     setTimeout(() => setCopiedKey(null), 2000);
   };
 
-  const setStatus = (casitaId: string, statusKind: ChannelConfig["statusKind"], statusMessage: string) =>
+  const setStatus = (
+    casitaId: string,
+    statusKind: ChannelConfig["statusKind"],
+    statusMessage: string,
+  ) =>
     setConfigs((prev) => ({
       ...prev,
       [casitaId]: { ...(prev[casitaId] ?? EMPTY_CONFIG), statusKind, statusMessage },
@@ -115,7 +125,11 @@ function AdminCanalesPage() {
           `Sincronizado (${imported} fechas externas), pero hay posible overbooking con: ${conflicts.join(", ")}. Revisa el calendario.`,
         );
       } else {
-        setStatus(casitaId, "ok", `Sincronizado correctamente: ${imported} reservas o bloqueos externos importados.`);
+        setStatus(
+          casitaId,
+          "ok",
+          `Sincronizado correctamente: ${imported} reservas o bloqueos externos importados.`,
+        );
       }
       await load();
     } catch (e: any) {
@@ -139,7 +153,8 @@ function AdminCanalesPage() {
             Sincronización iCal (Airbnb & Booking.com)
           </h1>
           <p className="text-xs text-[#6B635A] mt-1">
-            Conecta tus calendarios para bloquear fechas automáticamente y evitar reservas duplicadas sin pagar comisiones extras.
+            Conecta tus calendarios para bloquear fechas automáticamente y evitar reservas
+            duplicadas sin pagar comisiones extras.
           </p>
         </div>
       </div>
@@ -149,24 +164,30 @@ function AdminCanalesPage() {
         <div className="bg-white border border-[#1B1917]/10 p-6 space-y-3 shadow-sm">
           <div className="flex items-center gap-2 text-emerald-800">
             <CalendarSync className="w-5 h-5" />
-            <h3 className="font-serif text-lg font-medium text-[#1B1917]">1. Exportar a Airbnb y Booking</h3>
+            <h3 className="font-serif text-lg font-medium text-[#1B1917]">
+              1. Exportar a Airbnb y Booking
+            </h3>
           </div>
           <p className="text-xs text-[#6B635A] leading-relaxed">
-            Cada casita tiene <strong>un enlace para Airbnb y otro para Booking</strong>. Pega cada uno en la sección{" "}
-            <em>"Importar calendario"</em> del canal correspondiente. Las reservas confirmadas de tu web y tus
-            bloqueos se cerrarán allí. Los enlaces no incluyen datos de huéspedes.
+            Cada casita tiene <strong>un enlace para Airbnb y otro para Booking</strong>. Pega cada
+            uno en la sección <em>"Importar calendario"</em> del canal correspondiente. Las reservas
+            confirmadas de tu web y tus bloqueos se cerrarán allí. Los enlaces no incluyen datos de
+            huéspedes.
           </p>
         </div>
 
         <div className="bg-white border border-[#1B1917]/10 p-6 space-y-3 shadow-sm">
           <div className="flex items-center gap-2 text-blue-800">
             <Radio className="w-5 h-5" />
-            <h3 className="font-serif text-lg font-medium text-[#1B1917]">2. Importar desde Airbnb y Booking</h3>
+            <h3 className="font-serif text-lg font-medium text-[#1B1917]">
+              2. Importar desde Airbnb y Booking
+            </h3>
           </div>
           <p className="text-xs text-[#6B635A] leading-relaxed">
-            Copia el enlace de <em>"Exportar calendario (.ics)"</em> de Airbnb o Booking, pégalo abajo y pulsa{" "}
-            <strong>Guardar & Sincronizar</strong>. Esas fechas quedarán bloqueadas en tu web. Para que se actualice
-            sola, configura la sincronización automática (ver guía en el README).
+            Copia el enlace de <em>"Exportar calendario (.ics)"</em> de Airbnb o Booking, pégalo
+            abajo y pulsa <strong>Guardar & Sincronizar</strong>. Esas fechas quedarán bloqueadas en
+            tu web. Para que se actualice sola, configura la sincronización automática (ver guía en
+            el README).
           </p>
         </div>
       </div>
@@ -177,14 +198,21 @@ function AdminCanalesPage() {
           const exportBase = `${baseUrl}/api/ical/${casita.id}.ics`;
           const exportLinks = [
             { key: `${casita.id}-airbnb`, label: "Para Airbnb", url: `${exportBase}?canal=airbnb` },
-            { key: `${casita.id}-booking`, label: "Para Booking.com", url: `${exportBase}?canal=booking` },
+            {
+              key: `${casita.id}-booking`,
+              label: "Para Booking.com",
+              url: `${exportBase}?canal=booking`,
+            },
           ];
           const cfg = configs[casita.id] ?? EMPTY_CONFIG;
           const isSyncing = syncingId === casita.id;
           const casitaLogs = logs.filter((l) => l.casita_id === casita.id).slice(0, 4);
 
           return (
-            <div key={casita.id} className="bg-white border border-[#1B1917]/10 p-6 md:p-8 shadow-sm space-y-6">
+            <div
+              key={casita.id}
+              className="bg-white border border-[#1B1917]/10 p-6 md:p-8 shadow-sm space-y-6"
+            >
               <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#1B1917]/10 pb-4">
                 <div>
                   <h3 className="font-serif text-2xl text-[#1B1917]">{casita.name}</h3>
@@ -192,7 +220,8 @@ function AdminCanalesPage() {
                 </div>
                 {casitaLogs[0] && (
                   <span className="text-xs text-[#6B635A]">
-                    Última sincronización: <strong>{formatSyncTime(casitaLogs[0].synced_at)}</strong>
+                    Última sincronización:{" "}
+                    <strong>{formatSyncTime(casitaLogs[0].synced_at)}</strong>
                   </span>
                 )}
               </div>
@@ -216,7 +245,11 @@ function AdminCanalesPage() {
                       onClick={() => handleCopy(link.key, link.url)}
                       className="px-4 py-2.5 bg-[#10271C] hover:bg-[#9C7A3C] text-white text-xs uppercase tracking-wider rounded font-medium flex items-center gap-1.5 transition-colors shrink-0"
                     >
-                      {copiedKey === link.key ? <Check className="w-4 h-4 text-emerald-400" /> : <Copy className="w-4 h-4" />}
+                      {copiedKey === link.key ? (
+                        <Check className="w-4 h-4 text-emerald-400" />
+                      ) : (
+                        <Copy className="w-4 h-4" />
+                      )}
                       <span>{copiedKey === link.key ? "¡Copiado!" : "Copiar"}</span>
                     </button>
                   </div>
@@ -227,15 +260,18 @@ function AdminCanalesPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
                 <div>
                   <label className="block text-[11px] uppercase tracking-[0.25em] text-[#6b6358] mb-1.5 font-medium flex items-center gap-1.5">
-                    <span className="w-2 h-2 rounded-full bg-sky-500" />
-                    ← Enlace de Calendario Airbnb (.ics)
+                    <span className="w-2 h-2 rounded-full bg-sky-500" />← Enlace de Calendario
+                    Airbnb (.ics)
                   </label>
                   <input
                     type="url"
                     placeholder="https://www.airbnb.com/calendar/ical/..."
                     value={cfg.airbnb_url}
                     onChange={(e) =>
-                      setConfigs((prev) => ({ ...prev, [casita.id]: { ...cfg, airbnb_url: e.target.value } }))
+                      setConfigs((prev) => ({
+                        ...prev,
+                        [casita.id]: { ...cfg, airbnb_url: e.target.value },
+                      }))
                     }
                     className="w-full bg-[#F7F4EF] border border-[#1B1917]/10 px-3.5 py-2 text-xs text-[#1B1917] focus:outline-none focus:border-[#9C7A3C]"
                   />
@@ -243,15 +279,18 @@ function AdminCanalesPage() {
 
                 <div>
                   <label className="block text-[11px] uppercase tracking-[0.25em] text-[#6b6358] mb-1.5 font-medium flex items-center gap-1.5">
-                    <span className="w-2 h-2 rounded-full bg-indigo-500" />
-                    ← Enlace de Calendario Booking.com (.ics)
+                    <span className="w-2 h-2 rounded-full bg-indigo-500" />← Enlace de Calendario
+                    Booking.com (.ics)
                   </label>
                   <input
                     type="url"
                     placeholder="https://admin.booking.com/hotel/hoteladmin/ical.html?..."
                     value={cfg.booking_url}
                     onChange={(e) =>
-                      setConfigs((prev) => ({ ...prev, [casita.id]: { ...cfg, booking_url: e.target.value } }))
+                      setConfigs((prev) => ({
+                        ...prev,
+                        [casita.id]: { ...cfg, booking_url: e.target.value },
+                      }))
                     }
                     className="w-full bg-[#F7F4EF] border border-[#1B1917]/10 px-3.5 py-2 text-xs text-[#1B1917] focus:outline-none focus:border-[#9C7A3C]"
                   />
@@ -281,7 +320,13 @@ function AdminCanalesPage() {
                   {casitaLogs.map((log) => (
                     <li key={log.id} className="flex flex-wrap gap-x-2">
                       <span className="text-[#6b6358]">{formatSyncTime(log.synced_at)}</span>
-                      <span>{log.source === "airbnb_ical" ? "Airbnb" : log.source === "booking_ical" ? "Booking" : log.source}</span>
+                      <span>
+                        {log.source === "airbnb_ical"
+                          ? "Airbnb"
+                          : log.source === "booking_ical"
+                            ? "Booking"
+                            : log.source}
+                      </span>
                       <span
                         className={
                           log.status === "error"
@@ -291,7 +336,11 @@ function AdminCanalesPage() {
                               : "text-emerald-700"
                         }
                       >
-                        {log.status === "error" ? "Error" : log.status === "warning" ? "Aviso" : "OK"}
+                        {log.status === "error"
+                          ? "Error"
+                          : log.status === "warning"
+                            ? "Aviso"
+                            : "OK"}
                         {log.status !== "error" ? ` · ${log.events_count ?? 0} eventos` : ""}
                       </span>
                       {log.error_message && <span>— {log.error_message}</span>}

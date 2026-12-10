@@ -39,3 +39,6 @@ dist-ssr
 # pruebas
 /test-results/
 /playwright-report/
+
+# Supabase CLI temporal
+/supabase/.temp/

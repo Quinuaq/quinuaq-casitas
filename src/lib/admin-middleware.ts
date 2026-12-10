@@ -15,10 +15,12 @@ export const requireAdmin = createMiddleware({ type: "function" }).server(async 
 
   const db = createServerSupabase(token);
   const { data: userData, error: userErr } = await db.auth.getUser(token);
-  if (userErr || !userData.user) throw new Error("Sesión inválida o expirada. Vuelve a iniciar sesión.");
+  if (userErr || !userData.user)
+    throw new Error("Sesión inválida o expirada. Vuelve a iniciar sesión.");
 
   const { data: isAdmin, error: adminErr } = await db.rpc("is_admin");
-  if (adminErr || isAdmin !== true) throw new Error("Tu cuenta no tiene permisos de administración.");
+  if (adminErr || isAdmin !== true)
+    throw new Error("Tu cuenta no tiene permisos de administración.");
 
   return next({ context: { db, user: userData.user } });
 });

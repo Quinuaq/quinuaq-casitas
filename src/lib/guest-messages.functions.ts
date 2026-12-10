@@ -6,10 +6,12 @@ import { requireAdmin } from "./admin-middleware";
 export const sendGuestEmailFn = createServerFn({ method: "POST" })
   .middleware([requireAdmin])
   .validator((data: unknown) =>
-    z.object({
-      reservationId: z.string().min(3).max(40),
-      kind: z.enum(["confirmacion", "recordatorio", "resena"]),
-    }).parse(data),
+    z
+      .object({
+        reservationId: z.string().min(3).max(40),
+        kind: z.enum(["confirmacion", "recordatorio", "resena"]),
+      })
+      .parse(data),
   )
   .handler(async ({ data, context }) => {
     const { sendGuestEmail } = await import("./guest-messages.server");

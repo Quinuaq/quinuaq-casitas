@@ -25,7 +25,10 @@ const complaintSchema = z.object({
 
 export type ComplaintInput = z.infer<typeof complaintSchema>;
 
-export interface ComplaintReceipt extends Omit<ComplaintInput, "privacyAccepted" | "turnstileToken"> {
+export interface ComplaintReceipt extends Omit<
+  ComplaintInput,
+  "privacyAccepted" | "turnstileToken"
+> {
   code: string;
   createdAt: string;
   dueDate: string;
@@ -58,7 +61,8 @@ export const submitComplaint = createServerFn({ method: "POST" })
       p_detail: data.detail,
       p_request: data.request,
     });
-    if (error) throw new Error(error.message || "No se pudo registrar la hoja. Inténtalo de nuevo.");
+    if (error)
+      throw new Error(error.message || "No se pudo registrar la hoja. Inténtalo de nuevo.");
     const row = Array.isArray(rows) ? rows[0] : rows;
 
     const { privacyAccepted: _p, turnstileToken: _t, ...fields } = data;
@@ -79,7 +83,11 @@ export const submitComplaint = createServerFn({ method: "POST" })
     );
     await notifyTeam(
       `Nueva hoja de reclamación ${receipt.code} (${receipt.type})`,
-      [`${receipt.name} · ${receipt.email}`, `Responder antes del ${receipt.dueDate}`, "Panel: https://casitas.quinuaq.com/admin/reclamaciones"],
+      [
+        `${receipt.name} · ${receipt.email}`,
+        `Responder antes del ${receipt.dueDate}`,
+        "Panel: https://casitas.quinuaq.com/admin/reclamaciones",
+      ],
       { type: "complaint", code: receipt.code },
     );
     return receipt;

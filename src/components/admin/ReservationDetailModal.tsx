@@ -107,7 +107,7 @@ export function ReservationDetailModal({
 
   const cleanPhone = reservation.guest_phone.replace(/\D/g, "");
   const waChatUrl = `https://wa.me/${cleanPhone}?text=${encodeURIComponent(
-    `Hola ${reservation.guest_name}, te escribimos de QuinuaQ Casitas sobre tu reserva ${reservation.id}.`
+    `Hola ${reservation.guest_name}, te escribimos de QuinuaQ Casitas sobre tu reserva ${reservation.id}.`,
   )}`;
 
   return (
@@ -132,44 +132,48 @@ export function ReservationDetailModal({
                   reservation.status === "confirmed"
                     ? "bg-emerald-100 text-emerald-800"
                     : reservation.status === "checked_in"
-                    ? "bg-blue-100 text-blue-800"
-                    : reservation.status === "checked_out"
-                    ? "bg-gray-100 text-gray-800"
-                    : reservation.status === "cancelled"
-                    ? "bg-red-100 text-red-800"
-                    : "bg-amber-100 text-amber-800"
+                      ? "bg-blue-100 text-blue-800"
+                      : reservation.status === "checked_out"
+                        ? "bg-gray-100 text-gray-800"
+                        : reservation.status === "cancelled"
+                          ? "bg-red-100 text-red-800"
+                          : "bg-amber-100 text-amber-800"
                 }`}
               >
                 {reservation.status === "confirmed"
                   ? "Confirmada"
                   : reservation.status === "checked_in"
-                  ? "En Estadía (Check-in)"
-                  : reservation.status === "checked_out"
-                  ? "Finalizada"
-                  : reservation.status === "cancelled"
-                  ? "Cancelada"
-                  : "Pendiente de Pago"}
+                    ? "En Estadía (Check-in)"
+                    : reservation.status === "checked_out"
+                      ? "Finalizada"
+                      : reservation.status === "cancelled"
+                        ? "Cancelada"
+                        : "Pendiente de Pago"}
               </span>
             </div>
             <h2 className="font-serif text-2xl md:text-3xl text-[#1B1917] mt-1">
               {reservation.guest_name}
             </h2>
             <p className="text-xs text-[#6B635A]">
-              Casita: <strong className="text-[#1B1917]">{casita?.name || reservation.casita_id}</strong>
+              Casita:{" "}
+              <strong className="text-[#1B1917]">{casita?.name || reservation.casita_id}</strong>
             </p>
           </div>
 
           <div className="flex flex-wrap gap-2">
-            {reservation.status !== "cancelled" && reservation.source !== "airbnb" && reservation.source !== "booking" && !editing && (
-              <button
-                type="button"
-                onClick={() => setEditing(true)}
-                className="inline-flex items-center gap-1.5 px-4 py-2 border border-[#10271C] text-[#10271C] text-xs font-medium uppercase tracking-wider rounded"
-              >
-                <FileText className="w-3.5 h-3.5" />
-                Editar
-              </button>
-            )}
+            {reservation.status !== "cancelled" &&
+              reservation.source !== "airbnb" &&
+              reservation.source !== "booking" &&
+              !editing && (
+                <button
+                  type="button"
+                  onClick={() => setEditing(true)}
+                  className="inline-flex items-center gap-1.5 px-4 py-2 border border-[#10271C] text-[#10271C] text-xs font-medium uppercase tracking-wider rounded"
+                >
+                  <FileText className="w-3.5 h-3.5" />
+                  Editar
+                </button>
+              )}
             <a
               href={waChatUrl}
               target="_blank"
@@ -254,15 +258,21 @@ export function ReservationDetailModal({
 
           <div className="grid grid-cols-3 gap-3 p-4 bg-[#F7F4EF] border border-[#1B1917]/5 text-center">
             <div>
-              <span className="text-[11px] uppercase tracking-wider text-[#6b6358] block">Total</span>
+              <span className="text-[11px] uppercase tracking-wider text-[#6b6358] block">
+                Total
+              </span>
               <div className="font-serif text-xl text-[#1B1917] font-medium">S/ {total}</div>
             </div>
             <div>
-              <span className="text-[11px] uppercase tracking-wider text-[#6b6358] block">Abonado</span>
+              <span className="text-[11px] uppercase tracking-wider text-[#6b6358] block">
+                Abonado
+              </span>
               <div className="font-serif text-xl text-emerald-700 font-medium">S/ {paid}</div>
             </div>
             <div>
-              <span className="text-[11px] uppercase tracking-wider text-[#6b6358] block">Saldo</span>
+              <span className="text-[11px] uppercase tracking-wider text-[#6b6358] block">
+                Saldo
+              </span>
               <div className="font-serif text-xl text-[#8C5135] font-medium">S/ {balance}</div>
             </div>
           </div>
@@ -280,7 +290,9 @@ export function ReservationDetailModal({
                     className="p-3 bg-[#F7F4EF]/60 border border-[#1B1917]/5 flex items-center justify-between text-xs"
                   >
                     <div>
-                      <span className="font-medium text-[#1B1917] uppercase">{p.payment_method}</span>
+                      <span className="font-medium text-[#1B1917] uppercase">
+                        {p.payment_method}
+                      </span>
                       <span className="text-[#6B635A] ml-2">({p.payment_type})</span>
                       {p.transaction_ref && (
                         <span className="text-[11px] text-[#6b6358] block">
@@ -317,9 +329,9 @@ export function ReservationDetailModal({
           </div>
         )}
 
-        {reservation.status !== "cancelled" && reservation.source !== "airbnb" && reservation.source !== "booking" && (
-          <GuestMessagesPanel reservation={reservation} />
-        )}
+        {reservation.status !== "cancelled" &&
+          reservation.source !== "airbnb" &&
+          reservation.source !== "booking" && <GuestMessagesPanel reservation={reservation} />}
 
         {error && (
           <div className="p-3 bg-red-50 border border-red-200 text-red-700 text-xs rounded">

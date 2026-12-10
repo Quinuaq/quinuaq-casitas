@@ -5,8 +5,10 @@ import type { Casita } from "./casitas";
  * Antes había etiquetas sin respaldo como "Más solicitada" o "Suite privada".
  */
 export function getCasitaTag(casita: Casita): { text: string; color: "forest" | "teal" } {
-  if (casita.maxGuests >= 5) return { text: `Grupos · hasta ${casita.maxGuests} personas`, color: "forest" };
-  if (casita.maxGuests >= 3) return { text: `Familias · hasta ${casita.maxGuests} personas`, color: "forest" };
+  if (casita.maxGuests >= 5)
+    return { text: `Grupos · hasta ${casita.maxGuests} personas`, color: "forest" };
+  if (casita.maxGuests >= 3)
+    return { text: `Familias · hasta ${casita.maxGuests} personas`, color: "forest" };
   return { text: "Para una o dos personas", color: "teal" };
 }
 

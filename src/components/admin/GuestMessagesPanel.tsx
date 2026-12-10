@@ -3,7 +3,12 @@ import { useServerFn } from "@tanstack/react-start";
 import { MessageCircle, Mail } from "lucide-react";
 import type { Reservation } from "@/types/pms";
 import { getCasita } from "@/lib/casitas";
-import { buildGuestMessage, guestWhatsAppLink, GUEST_MESSAGE_LABEL, type GuestMessageKind } from "@/lib/guest-messages";
+import {
+  buildGuestMessage,
+  guestWhatsAppLink,
+  GUEST_MESSAGE_LABEL,
+  type GuestMessageKind,
+} from "@/lib/guest-messages";
 import { getGuestMessages, logWhatsAppMessage, type GuestMessageLog } from "@/lib/supabase-pms";
 import { sendGuestEmailFn } from "@/lib/guest-messages.functions";
 
@@ -30,7 +35,8 @@ export function GuestMessagesPanel({ reservation }: { reservation: Reservation }
     refresh();
   }, [reservation.id]);
 
-  const lastSent = (kind: GuestMessageKind) => log.find((m) => m.kind === kind && m.status === "sent");
+  const lastSent = (kind: GuestMessageKind) =>
+    log.find((m) => m.kind === kind && m.status === "sent");
 
   const openWhatsApp = async (kind: GuestMessageKind) => {
     const { text } = buildGuestMessage(kind, reservation, casitaName);
@@ -49,7 +55,11 @@ export function GuestMessagesPanel({ reservation }: { reservation: Reservation }
     setNote(null);
     try {
       const result = await sendEmail({ data: { reservationId: reservation.id, kind } });
-      setNote(result.sent ? `Correo enviado a ${reservation.guest_email}.` : EMAIL_REASON[result.reason ?? "error"]);
+      setNote(
+        result.sent
+          ? `Correo enviado a ${reservation.guest_email}.`
+          : EMAIL_REASON[result.reason ?? "error"],
+      );
       refresh();
     } catch (err: any) {
       setNote(err?.message || "No se pudo enviar el correo.");
@@ -60,12 +70,17 @@ export function GuestMessagesPanel({ reservation }: { reservation: Reservation }
 
   return (
     <div className="space-y-3">
-      <h4 className="text-xs uppercase tracking-wider text-[#5f6b63] font-medium">Mensajes al huésped</h4>
+      <h4 className="text-xs uppercase tracking-wider text-[#5f6b63] font-medium">
+        Mensajes al huésped
+      </h4>
       <ul className="divide-y divide-[#1B1917]/10 border border-[#1B1917]/10">
         {KINDS.map((kind) => {
           const sent = lastSent(kind);
           return (
-            <li key={kind} className="flex flex-wrap items-center justify-between gap-3 px-3 py-2.5 text-sm">
+            <li
+              key={kind}
+              className="flex flex-wrap items-center justify-between gap-3 px-3 py-2.5 text-sm"
+            >
               <div>
                 <span className="font-medium">{GUEST_MESSAGE_LABEL[kind]}</span>
                 <span className="block text-xs text-[#5f6b63]">
@@ -97,7 +112,11 @@ export function GuestMessagesPanel({ reservation }: { reservation: Reservation }
           );
         })}
       </ul>
-      {note && <p role="status" className="text-xs text-[#5f6b63]">{note}</p>}
+      {note && (
+        <p role="status" className="text-xs text-[#5f6b63]">
+          {note}
+        </p>
+      )}
     </div>
   );
 }
