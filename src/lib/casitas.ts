@@ -13,6 +13,11 @@ import matVistaValleImg from "@/assets/habitaciones/habitacion-matrimonial/vista
 import matInteriorNocheImg from "@/assets/habitaciones/habitacion-matrimonial/interior-noche.jpg";
 import matBalconImg from "@/assets/habitaciones/habitacion-matrimonial/balcon-exterior.jpg";
 import matBanoImg from "@/assets/habitaciones/habitacion-matrimonial/bano.jpg";
+import munayExteriorNocheImg from "@/assets/habitaciones/suite-munay-wasi/exterior-noche.jpg";
+import munayDormitorioImg from "@/assets/habitaciones/suite-munay-wasi/dormitorio.jpg";
+import munayBanoTinaImg from "@/assets/habitaciones/suite-munay-wasi/bano-tina.jpg";
+import munayCamaDetalleImg from "@/assets/habitaciones/suite-munay-wasi/cama-detalle.jpg";
+import munayTinaDetalleImg from "@/assets/habitaciones/suite-munay-wasi/tina-detalle.jpg";
 
 export type Casita = {
   id: string;
@@ -55,8 +60,14 @@ export const casitas: Casita[] = [
     ],
     prices: { weekday: 375, weekend: 390, holiday: 420 },
     extraGuestFee: 0,
-    cover: heroValley,
-    gallery: [heroValley, roomImg, fogataImg, quinuaImg],
+    cover: munayExteriorNocheImg,
+    gallery: [
+      munayExteriorNocheImg,
+      munayDormitorioImg,
+      munayBanoTinaImg,
+      munayCamaDetalleImg,
+      munayTinaDetalleImg,
+    ],
   },
   {
     id: "kallen-4",
