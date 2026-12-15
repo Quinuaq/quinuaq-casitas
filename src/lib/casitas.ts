@@ -72,16 +72,16 @@ export const casitas: Casita[] = [
   {
     id: "kallen-4",
     name: "Suite Samay Wasi · 4 personas",
-    tagline: "Suite familiar entre queuñas",
+    tagline: "Casita completa familiar entre queuñas",
     capacity: "hasta 4 personas",
     maxGuests: 4,
     description:
-      "Espaciosa casita de dos ambientes ideal para familias o grupos de amigos. Sala común con vista al valle y dos dormitorios independientes rodeados de árboles de queuña.",
+      "Espaciosa suite familiar de casita completa, ideal para familias o grupos de amigos. Acogedora sala de estar con vista al valle, dos dormitorios independientes (principal con cama king), baño con ducha lluvia XL y tina de baño de lujo, y terraza privada.",
     virtues: [
-      "2 dormitorios independientes",
-      "Sala común con mirador al valle",
-      "Espacio para reuniones familiares",
-      "Rodeada de queuñas centenarias",
+      "Uso de la casita completa (2 dormitorios, principal con cama king)",
+      "Acogedora sala de estar con vista al valle",
+      "Baño con ducha lluvia XL y tina de baño de lujo",
+      "Terraza privada al valle",
     ],
     amenities: [
       "Wi-Fi",
@@ -98,16 +98,16 @@ export const casitas: Casita[] = [
   {
     id: "kallen-2",
     name: "Suite Samay Wasi · 2 personas",
-    tagline: "La misma Suite Samay Wasi en modalidad pareja",
+    tagline: "Dormitorio principal con cama king para dos personas",
     capacity: "1 a 2 personas",
     maxGuests: 2,
     description:
-      "Configuración para dos huéspedes de la Suite Samay Wasi. Toda la privacidad y confort de una suite completa, con el paisaje andino como escenario.",
+      "Configuración para dos huéspedes de la Suite Samay Wasi: dormitorio principal con cama king, baño con ducha lluvia XL y tina de baño de lujo, acogedora sala de estar y terraza privada frente al valle.",
     virtues: [
-      "Uso exclusivo de la casita completa",
-      "Sala amplia con vista al valle",
-      "Dormitorio principal con cama queen",
-      "Terraza con vista",
+      "Dormitorio principal con cama king",
+      "Baño con ducha lluvia XL y tina de baño de lujo",
+      "Acogedora sala de estar",
+      "Terraza privada al valle",
     ],
     amenities: ["Wi-Fi", "Baño privado", "Desayuno andino incluido", "Chimenea", "Estacionamiento"],
     prices: { weekday: 400, weekend: 430, holiday: 520 },
