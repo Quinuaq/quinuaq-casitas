@@ -15,7 +15,7 @@ const trips = [
     id: "family" as const,
     label: "En familia",
     guests: 4,
-    description: "Casita Kallen en su modalidad para cuatro personas.",
+    description: "Suite Samay Wasi en su modalidad para cuatro personas.",
   },
   {
     id: "groups" as const,

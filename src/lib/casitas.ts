@@ -4,6 +4,15 @@ import fogataImg from "@/assets/fogata.jpg";
 import alpacasImg from "@/assets/alpacas.jpg";
 import cocinaImg from "@/assets/cocina.jpg";
 import quinuaImg from "@/assets/quinua.jpg";
+import samayExteriorImg from "@/assets/habitaciones/suite-samay-wasi/exterior-terraza.jpg";
+import samayBanoImg from "@/assets/habitaciones/suite-samay-wasi/bano-tina.jpg";
+import matCamaAtardecerImg from "@/assets/habitaciones/habitacion-matrimonial/cama-terraza-atardecer.jpg";
+import matTerrazaMesaImg from "@/assets/habitaciones/habitacion-matrimonial/terraza-mesa.jpg";
+import matInteriorDiaImg from "@/assets/habitaciones/habitacion-matrimonial/interior-dia.jpg";
+import matVistaValleImg from "@/assets/habitaciones/habitacion-matrimonial/vista-valle.jpg";
+import matInteriorNocheImg from "@/assets/habitaciones/habitacion-matrimonial/interior-noche.jpg";
+import matBalconImg from "@/assets/habitaciones/habitacion-matrimonial/balcon-exterior.jpg";
+import matBanoImg from "@/assets/habitaciones/habitacion-matrimonial/bano.jpg";
 
 export type Casita = {
   id: string;
@@ -25,12 +34,12 @@ export type Casita = {
 export const casitas: Casita[] = [
   {
     id: "betsy",
-    name: "Casita Betsy",
-    tagline: "Casita para una o dos personas",
+    name: "Suite Munay Wasi",
+    tagline: "Suite para una o dos personas",
     capacity: "1 a 2 personas",
     maxGuests: 2,
     description:
-      "Nuestra casita más íntima, pensada para parejas y viajeros solitarios que buscan silencio absoluto. Grandes ventanas enmarcan el valle y una chimenea eléctrica acompaña las noches frías de Quinua.",
+      "Nuestra suite más íntima, pensada para parejas y viajeros solitarios que buscan silencio absoluto. Grandes ventanas enmarcan el valle y una chimenea eléctrica acompaña las noches frías de Quinua.",
     virtues: [
       "Cama queen con ropa de cama de algodón peruano",
       "Ventanales panorámicos hacia el valle",
@@ -51,8 +60,8 @@ export const casitas: Casita[] = [
   },
   {
     id: "kallen-4",
-    name: "Casita Kallen · 4 personas",
-    tagline: "Casita familiar entre queuñas",
+    name: "Suite Samay Wasi · 4 personas",
+    tagline: "Suite familiar entre queuñas",
     capacity: "hasta 4 personas",
     maxGuests: 4,
     description:
@@ -72,17 +81,17 @@ export const casitas: Casita[] = [
     ],
     prices: { weekday: 570, weekend: 600, holiday: 650 },
     extraGuestFee: 0,
-    cover: roomImg,
-    gallery: [roomImg, heroValley, cocinaImg, alpacasImg],
+    cover: samayExteriorImg,
+    gallery: [samayExteriorImg, samayBanoImg, roomImg, heroValley, cocinaImg],
   },
   {
     id: "kallen-2",
-    name: "Casita Kallen · 2 personas",
-    tagline: "La misma casa Kallen en modalidad pareja",
+    name: "Suite Samay Wasi · 2 personas",
+    tagline: "La misma Suite Samay Wasi en modalidad pareja",
     capacity: "1 a 2 personas",
     maxGuests: 2,
     description:
-      "Configuración para dos huéspedes de la casita Kallen. Toda la privacidad y confort de una casita completa, con el paisaje andino como escenario.",
+      "Configuración para dos huéspedes de la Suite Samay Wasi. Toda la privacidad y confort de una suite completa, con el paisaje andino como escenario.",
     virtues: [
       "Uso exclusivo de la casita completa",
       "Sala amplia con vista al valle",
@@ -92,8 +101,8 @@ export const casitas: Casita[] = [
     amenities: ["Wi-Fi", "Baño privado", "Desayuno andino incluido", "Chimenea", "Estacionamiento"],
     prices: { weekday: 400, weekend: 430, holiday: 520 },
     extraGuestFee: 0,
-    cover: quinuaImg,
-    gallery: [quinuaImg, roomImg, heroValley, fogataImg],
+    cover: samayExteriorImg,
+    gallery: [samayExteriorImg, samayBanoImg, quinuaImg, roomImg, heroValley],
   },
   {
     id: "matrimonial",
@@ -112,8 +121,16 @@ export const casitas: Casita[] = [
     amenities: ["Wi-Fi", "Baño privado", "Desayuno andino incluido", "Calefacción"],
     prices: { weekday: 270, weekend: 300, holiday: 320 },
     extraGuestFee: 0,
-    cover: fogataImg,
-    gallery: [fogataImg, roomImg, heroValley, quinuaImg],
+    cover: matCamaAtardecerImg,
+    gallery: [
+      matCamaAtardecerImg,
+      matTerrazaMesaImg,
+      matVistaValleImg,
+      matInteriorDiaImg,
+      matInteriorNocheImg,
+      matBalconImg,
+      matBanoImg,
+    ],
   },
   {
     id: "duplex",

@@ -215,7 +215,7 @@ export function SiteFooter() {
                   params={{ id: "betsy" }}
                   className="hover:text-white transition-colors"
                 >
-                  Casita Betsy · Parejas
+                  Suite Munay Wasi · Parejas
                 </Link>
               </li>
               <li>
@@ -224,7 +224,7 @@ export function SiteFooter() {
                   params={{ id: "kallen-4" }}
                   className="hover:text-white transition-colors"
                 >
-                  Casita Kallen · Familiar
+                  Suite Samay Wasi · Familiar
                 </Link>
               </li>
               <li>

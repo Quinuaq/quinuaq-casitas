@@ -270,7 +270,7 @@ function ComplaintsBookPage() {
                   required
                   minLength={3}
                   maxLength={500}
-                  placeholder="Ej. Estancia en Casita Betsy, 12 al 14 de diciembre"
+                  placeholder="Ej. Estancia en Suite Munay Wasi, 12 al 14 de diciembre"
                   value={form.itemDescription}
                   onChange={(e) => set("itemDescription", e.target.value)}
                 />
