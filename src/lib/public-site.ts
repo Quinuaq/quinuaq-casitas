@@ -2,6 +2,8 @@ export const RESTAURANT_URL =
   import.meta.env.VITE_RESTAURANT_URL ??
   (import.meta.env.DEV ? "http://localhost:3000" : "https://www.quinuaq.com");
 
+export const EVENTS_URL = "https://eventos.quinuaq.com";
+
 export const MAPS_URL =
   "https://www.google.com/maps/place/QUINUAQ/@-13.0439825,-74.1452178,17z/data=!3m1!4b1!4m6!3m5!1s0x910d7f3044eba9bb:0x5931bb2f0d546d2c!8m2!3d-13.0439825!4d-74.1452178!16s%2Fg%2F11h9158_xm?entry=ttu";
 

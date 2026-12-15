@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { WA_URL } from "@/lib/casitas";
 import { PublicMotion } from "./public-motion";
 import { ArrowIcon } from "./arrow";
-import { RESTAURANT_URL, BUSINESS } from "@/lib/public-site";
+import { RESTAURANT_URL, EVENTS_URL, BUSINESS } from "@/lib/public-site";
 
 function Brand({ light = false }: { light?: boolean }) {
   return (
@@ -83,6 +83,9 @@ export function SiteNav({ variant = "solid" }: { variant?: "overlay" | "solid" }
       >
         Planea tu visita
       </Link>
+      <a href={EVENTS_URL} onClick={() => setOpen(false)}>
+        Eventos
+      </a>
     </>
   );
 
