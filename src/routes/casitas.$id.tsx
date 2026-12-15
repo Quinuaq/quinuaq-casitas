@@ -13,7 +13,6 @@ import { createReservation } from "@/lib/reservations.functions";
 import { getCasitaBlockedDates, getHolidays } from "@/lib/supabase-pms";
 import { SiteNav, SiteFooter } from "@/components/site-nav";
 import { AvailabilityCalendar } from "@/components/casitas/AvailabilityCalendar";
-import roomImage from "@/assets/room.jpg";
 import { todayISO, nextDateISO } from "@/lib/stay-dates";
 import { SITE_URL } from "@/lib/public-site";
 import { useCasita } from "@/lib/rates";
@@ -241,19 +240,12 @@ function CasitaDetailPage() {
     }
   };
 
-  const photos = [
-    {
-      src: roomImage,
-      alt: "Ambientación referencial de un dormitorio; no corresponde a una casita específica",
-      caption:
-        "Imagen de ambientación referencial. Solicita fotografías de la casita antes de reservar.",
-    },
-    {
-      src: "/images/atardecer-quinuaq.jpg",
-      alt: "Atardecer sobre el valle desde QuinuaQ",
-      caption: "El entorno de QuinuaQ · fotografía del paisaje.",
-    },
-  ];
+  const photos = casita.gallery.map((src, index) => ({
+    src,
+    alt: `${casita.name} — fotografía ${index + 1}`,
+    caption: `${casita.name} · fotografía ${index + 1} de ${casita.gallery.length}`,
+  }));
+  const currentPhoto = photos[activeImg] ?? photos[0];
   return (
     <div className="qq-public">
       <SiteNav variant="solid" />
@@ -278,25 +270,25 @@ function CasitaDetailPage() {
           </div>
           <figure className="qq-detail-gallery">
             <img
-              src={photos[activeImg].src}
-              srcSet={srcSetFor(photos[activeImg].src)}
+              src={currentPhoto.src}
+              srcSet={srcSetFor(currentPhoto.src)}
               sizes="(max-width: 1024px) 100vw, 60vw"
-              alt={photos[activeImg].alt}
+              alt={currentPhoto.alt}
               fetchPriority="high"
             />
             <div className="qq-gallery-controls">
               {photos.map((photo, index) => (
                 <button
-                  key={photo.src}
+                  key={`${photo.src}-${index}`}
                   type="button"
                   aria-pressed={index === activeImg}
                   onClick={() => setActiveImg(index)}
                 >
-                  {index === 0 ? "Ambientación referencial" : "El entorno de QuinuaQ"}
+                  Foto {index + 1}
                 </button>
               ))}
             </div>
-            <figcaption>{photos[activeImg].caption}</figcaption>
+            <figcaption>{currentPhoto.caption}</figcaption>
           </figure>
           <div className="qq-detail-layout">
             <div className="qq-detail-description">
