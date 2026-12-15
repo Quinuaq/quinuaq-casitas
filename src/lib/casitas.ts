@@ -46,7 +46,7 @@ export const casitas: Casita[] = [
     description:
       "Nuestra suite más íntima, pensada para parejas y viajeros solitarios que buscan silencio absoluto. Grandes ventanas enmarcan el valle y una chimenea eléctrica acompaña las noches frías de Quinua.",
     virtues: [
-      "Cama queen con ropa de cama de algodón peruano",
+      "Cama king con ropa de cama de algodón peruano",
       "Ventanales panorámicos hacia el valle",
       "Terraza privada con dos sillones de madera",
       "Chimenea eléctrica y calefacción",
